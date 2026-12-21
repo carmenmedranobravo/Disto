@@ -197,3 +197,10 @@ Cada cambio nuevo se añade al final de la fase en la que estés (o en una fase 
 - ✅ Discos en móvil: la pila de portadas va centrada, más grande y menos girada; en horizontal la portada va a la izquierda y el texto a la derecha. Se puede arrastrar con el dedo.
 - ✅ Galería en móvil: el título y los datos de cada disco se ven oscuros siempre (en móvil no hay «pasar el ratón»).
 - Comprobado en capturas a 393×852, 820×1180, 844×390 y 1440×900 (escritorio sin cambios).
+
+## Fase 25 · Galería recta con vinilo al pasar el ratón (21 dic 2026)
+
+- ✅ **Carmen:** «la galeria esta movida y rara, ponme todas las portadas rectas y que hagan alguna animacion cuando pasa el raton».
+- ✅ El mosaico por columnas pasa a ser una cuadrícula recta: portadas cuadradas, alineadas por filas (4 columnas en escritorio, 3 en pantallas medianas, 2 en móvil).
+- ✅ Al pasar el ratón la portada sube y se aparta un poco a la izquierda con sombra, y por la derecha asoma su vinilo girando, con la portada en la etiqueta central.
+- Nota técnica: la clase `.fr` ya existía en disto.css (marco con borde), por eso el contenedor se llama `.marco`.

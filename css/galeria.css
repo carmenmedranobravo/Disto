@@ -3,18 +3,35 @@
 /* Disto · galeria · estilos propios de la página */
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 #pg{background:#fff}
-.gal{display:flex;gap:18px;align-items:flex-start;padding:18px var(--gr) 48px 18px}
-.col{flex:1;min-width:0;display:flex;flex-direction:column;gap:30px}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:44px 28px;padding:28px var(--gr) 56px 28px;align-items:start}
+@media(max-width:1250px){.gal{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* IA · fase 25: portadas rectas, todas cuadradas y alineadas por filas */
 .card{display:block;color:inherit;text-decoration:none}
-.card .im{border-radius:10px;overflow:hidden;background:#EEEDE8}
-.card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
-.card:hover img{transform:scale(1.035)}
-.card h2{font:600 15px/1.25 'Bricolage Grotesque',sans-serif;letter-spacing:0;text-transform:uppercase;color:#8E8D88;margin-top:12px;transition:color .2s}
+.marco{position:relative;aspect-ratio:1}
+.card .im{position:relative;z-index:2;width:100%;height:100%;overflow:hidden;background:#EEEDE8;box-shadow:0 0 0 rgba(11,11,11,0);transition:transform .5s cubic-bezier(.3,1.4,.5,1),box-shadow .5s}
+.card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s cubic-bezier(.2,.8,.2,1),filter .4s}
+/* vinilo escondido detrás de la portada */
+.vin{position:absolute;z-index:1;top:4%;left:4%;width:92%;height:92%;border-radius:50%;
+  background:repeating-radial-gradient(circle,#111 0 2px,#1d1d1d 2px 4px);
+  transition:transform .6s cubic-bezier(.3,1.3,.5,1)}
+.vin i{position:absolute;top:33%;left:33%;width:34%;height:34%;border-radius:50%;background-size:cover;background-position:center;border:3px solid #111}
+.vin::after{content:'';position:absolute;top:48.5%;left:48.5%;width:3%;height:3%;border-radius:50%;background:#fff}
+@media(hover:hover){
+  .card:hover .im{transform:translate(-6%,-4%);box-shadow:0 22px 40px rgba(11,11,11,.28)}
+  .card:hover .vin{transform:translateX(30%) rotate(200deg);box-shadow:0 8px 20px rgba(11,11,11,.25)}
+  .card:hover img{transform:scale(1.06)}
+}
+@media(prefers-reduced-motion:reduce){.card:hover .vin{transform:translateX(30%)}}
+.card h2{font:600 15px/1.25 'Bricolage Grotesque',sans-serif;letter-spacing:0;text-transform:uppercase;color:#8E8D88;margin-top:14px;transition:color .2s}
 .card p{font:500 14px/1.35 'Bricolage Grotesque',sans-serif;color:#B9B8B2;margin-top:3px;transition:color .2s}
 .card:hover h2{color:var(--ink)}.card:hover p{color:#6C6A64}
 .card:focus-visible{outline:2px solid var(--acc);outline-offset:4px;border-radius:12px}
 html.dark #pg{background:#fff}
 
+/* IA · móvil: dos columnas */
+.is-mobile .gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 16px;padding:16px 16px 48px}
+@media (orientation:landscape){.is-mobile .gal{grid-template-columns:repeat(3,minmax(0,1fr))}}
 /* IA · fase 24: en móvil no hay ratón, así que el texto de las fichas se ve oscuro siempre */
 .is-mobile .card h2{color:var(--ink)}
 .is-mobile .card p{color:var(--mute)}
+html.dark .vin i{filter:invert(1) hue-rotate(180deg)}
