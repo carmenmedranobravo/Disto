@@ -40,7 +40,8 @@
   /* IA · corregido: en móvil vertical el menú lateral se escalaba por la altura
      y ocupaba casi toda la pantalla. Ahora, por debajo de 760px de ancho
      (o en pantallas bajas y estrechas), el menú se esconde y se abre con el botón "Menú". */
-  var mq = matchMedia('(max-width: 760px), (max-height: 500px) and (max-width: 1000px)');
+  /* IA · fase 24: también las tablets en vertical (p. ej. iPad, 820 px) usan el menú de móvil */
+  var mq = matchMedia('(max-width: 760px), (max-height: 500px) and (max-width: 1000px), (max-width: 1100px) and (orientation: portrait)');
   DR.isMobile = function () { return mq.matches; };
 
   function updBar() {

@@ -14,3 +14,7 @@
 .card:hover h2{color:var(--ink)}.card:hover p{color:#6C6A64}
 .card:focus-visible{outline:2px solid var(--acc);outline-offset:4px;border-radius:12px}
 html.dark #pg{background:#fff}
+
+/* IA · fase 24: en móvil no hay ratón, así que el texto de las fichas se ve oscuro siempre */
+.is-mobile .card h2{color:var(--ink)}
+.is-mobile .card p{color:var(--mute)}

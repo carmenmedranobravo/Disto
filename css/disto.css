@@ -152,3 +152,14 @@ html.dark.is-mobile #mbtn{background:var(--acc);color:var(--ink)}
 /* IA · móvil: en las páginas con scroll el contenido empieza debajo del botón "Menú"
    y el pie deja sitio a los botones flotantes */
 .is-mobile body:not([data-noscroll]):not([data-hscroll]) #pg{padding-top:60px}
+
+/* IA · fase 24 · responsive móvil y tablet vertical:
+   franja superior fija con el logo (izquierda) y el botón Menú (derecha),
+   para que el contenido no pase por debajo del botón al hacer scroll */
+#mlogo{display:none}
+.is-mobile #mlogo{display:block;position:fixed;z-index:85;top:max(16px,env(safe-area-inset-top));left:16px;width:88px}
+.is-mobile #mlogo img{display:block;width:100%;height:auto}
+.is-mobile body:not([data-noscroll]):not([data-hscroll])::before{content:'';position:fixed;z-index:70;top:0;left:0;right:0;height:64px;background:var(--paper);box-shadow:0 1px 0 var(--line)}
+.is-mobile body:not([data-noscroll]):not([data-hscroll]) #pg{padding-top:76px}
+html.dark.is-mobile body::before{background:#000;box-shadow:0 1px 0 #333}
+html.dark #mlogo img{filter:invert(1)}

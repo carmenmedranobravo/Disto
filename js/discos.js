@@ -5,7 +5,7 @@
 (function(){
   var BACK=2,AHEAD=26,SLOTS=BACK+AHEAD+1;
   var cvs=document.getElementById('cvs'),stage=document.querySelector('.stage');
-  var SW=1,SP=1;function measure(){SW=stage.clientWidth;SP=Math.max(34,SW*.045)}
+  var SW=1,SP=1,MOV=false;function measure(){SW=stage.clientWidth;MOV=DR.isMobile();SP=MOV?Math.max(16,SW*.045):Math.max(34,SW*.045)}
   measure();addEventListener('resize',function(){measure();render()});
   var L=DR.discs.slice();
   var pos=0,target=0,shown=null,els=[];
@@ -13,9 +13,12 @@
   function mod(a,n){return((a%n)+n)%n}
   function place(e,o){
     var x,y,z,op,f;
-    if(o>=0){x=-SW*.03+o*SP;y=-o*2.6;z=-o*70;op=o>AHEAD-3?Math.max(0,(AHEAD-o)/3):1;f=Math.min(.7,o*.045)}
-    else{x=-SW*.03+o*SW*.22;y=-o*1.5;z=o*-90;op=Math.max(0,1+o*1.1);f=0}
-    e.style.transform='translate3d('+x+'px,'+y+'vh,'+z+'px) rotateY(-38deg)';
+    /* IA · fase 24: en móvil la portada actual va centrada y la pila sube menos */
+    var LAND=innerWidth>innerHeight,cw=e.offsetWidth||200;
+    var x0=MOV?(LAND?SW*.04:SW*.5-cw*.62):-SW*.03,ky=MOV?1.6:2.6,ry=MOV?-30:-38;
+    if(o>=0){x=x0+o*SP;y=-o*ky;z=-o*70;op=o>AHEAD-3?Math.max(0,(AHEAD-o)/3):1;f=Math.min(.7,o*.045)}
+    else{x=x0+o*SW*.22;y=-o*1.5;z=o*-90;op=Math.max(0,1+o*1.1);f=0}
+    e.style.transform='translate3d('+x+'px,'+y+'vh,'+z+'px) rotateY('+ry+'deg)';
     e.style.opacity=op;e.style.setProperty('--f',f);e.style.zIndex=Math.round(300-o*10);
     e.style.pointerEvents=(o<-.5||op<.3)?'none':'auto';e.classList.toggle('cur',Math.abs(o)<.5)}
   function render(){
@@ -30,10 +33,11 @@
     setTimeout(function(){t.textContent=d.t;t.style.opacity=1},120);
     document.getElementById('ify').textContent=d.num+' · '+d.s;
     document.getElementById('ifa').textContent=d.a+' — '+d.ty+', '+d.dt+(d.mes?' · Disco del mes':'');
-    var g=document.getElementById('go');if(d.mes){g.href='disco-del-mes.html';g.removeAttribute('target')}else{g.href=d.url;g.target='_blank';g.rel='noopener'}
-    g.setAttribute('aria-label',d.mes?'Ver el disco del mes':'Escuchar '+d.t+' en YouTube');
+    /* IA · fase 21: «Ver disco» abre la ficha del disco (disco.html) */
+    var g=document.getElementById('go');g.href='disco.html?d='+d.img.split('/').pop().replace(/\.[a-z]+$/,'');g.removeAttribute('target');
+    g.setAttribute('aria-label','Ver la ficha de '+d.t);
     document.getElementById('cnt').textContent=String(c+1).padStart(2,'0')+' / '+String(n).padStart(2,'0');
-    document.title='Disto — '+d.t+' · '+d.a}
+    }
   var raf=null;
   function loop(){var d=target-pos;if(Math.abs(d)<.0005){pos=target;render();raf=null;return}
     pos+=d*.12;render();raf=requestAnimationFrame(loop)}

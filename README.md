@@ -25,6 +25,7 @@ Abre `index.html` en el navegador. Para que carguen bien las máscaras del logo 
 | Galería | `galeria.html` | Mosaico de portadas con la ficha de cada disco. |
 | Vídeo | `video.html` | Videoclips y directos (YouTube se carga solo al pulsar) y cómo curamos los discos. |
 | Del mes | `disco-del-mes.html` | El disco del mes (*9 months & 50 hours*, LATIN MAFIA y Fred again..): candidatos, tracklist, vídeos y fotos. |
+| Ficha de disco | `disco.html?d=…` | Resumen de cada disco (portada, datos y texto), con anterior y siguiente. Se abre desde «Ver disco» y desde Galería. |
 
 Todas comparten la misma **cabecera** (menú lateral con el logo, la navegación y la cartelera que cambia de palabra al pasar el ratón) y el mismo **pie** (tres pegatinas: Disto, Instagram y email).
 

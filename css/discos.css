@@ -67,3 +67,18 @@ html.dark #pg .dh .c img{filter:none}
   .dfoot.mini{left:16px;transform:none;bottom:28px}
   .dfoot.mini .d-mail{display:none}
 }
+
+/* IA · fase 24 · Discos en móvil y tablet vertical: la pila de portadas se centra,
+   se aprieta y gira menos, y la ficha de texto queda abajo sin chocar con el pie */
+.is-mobile .stage{perspective:1400px;perspective-origin:50% 30%;touch-action:none}
+.is-mobile .dh{left:16px;right:16px;top:16px}
+.is-mobile .dh .l,.is-mobile .dh .r{display:none}
+.is-mobile .dh .c{position:static;transform:none;width:88px}
+.is-mobile .it{top:max(110px,25vh);width:min(62vw,420px)}
+@media (orientation:landscape){.is-mobile .it{top:22vh;width:min(36vw,52vh)}.is-mobile .info{left:auto;max-width:52vw;bottom:84px}.is-mobile .info h2{font-size:clamp(28px,6vh,48px)}}
+.is-mobile .info{left:16px;right:16px;bottom:96px;max-width:none;align-items:flex-end}
+.is-mobile .info h2{font-size:clamp(34px,9vw,60px)}
+.is-mobile .goo{width:min(200px,52vw)}
+.is-mobile .ttl{display:none}
+.is-mobile .dfoot.mini{left:16px;transform:none;bottom:28px}
+.is-mobile .dfoot.mini .d-mail{display:none}

@@ -7,7 +7,7 @@
   var gal=document.getElementById('gal'),last=0;
   function card(d,i){
     var tags=[d.s,d.ty+' · '+d.dt,d.mes?'Disco del mes':null,d.num].filter(Boolean).join(' | ');
-    var href=d.mes?'disco-del-mes.html':d.url,tg=d.mes?'':' target="_blank" rel="noopener"';
+    var href='disco.html?d='+d.img.split('/').pop().replace(/\.[a-z]+$/,''),tg=''; /* IA · fase 21: cada portada abre su ficha */
     return '<a class="card" href="'+href+'"'+tg+' title="'+DR.esc(d.nota).replace(/"/g,'&quot;')+'"><div class="im" style="aspect-ratio:'+R[i%R.length]+'"><img src="'+d.img+'" data-fb="'+d.fb+'" alt="Portada de '+DR.esc(d.t)+'" loading="lazy"></div>'
       +'<h2>'+DR.esc(d.t)+'</h2><p>'+DR.esc(d.a)+'<br>'+DR.esc(tags)+'</p></a>'}
   function build(){

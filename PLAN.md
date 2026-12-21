@@ -173,3 +173,27 @@ Cada cambio nuevo se añade al final de la fase en la que estés (o en una fase 
 - ℹ️ Correcciones: «Hijos de la Ruina, Vol. 3» es de Natos y Waor (Hijos de la Ruina es la saga); el EP de Cruz Cafuné se titula «☉cáncer ↑capricornio ☾virgo» (2021). Los enlaces llevan a la búsqueda del disco en YouTube, salvo Daisy y 9 months & 50 hours, que van al vídeo.
 - ℹ️ El atardecer rosa del inicio es la portada de Rosa&Rojo (D. Valentino), no la de Infancia mal calibrada: corregido el texto alternativo.
 - ✅ Carmen añade 4 discos más (Gorillaz, Lana Del Rey, The Fray y TLC): van al final del catálogo, con sus portadas en `assets/discos/`. Ahora son 25.
+
+## Fase 21 · Ficha de cada disco (21 dic 2026)
+
+- ✅ **Carmen:** «Ver disco» tiene que llevar a una página con un resumen de cada disco.
+- ✅ Nueva página `disco.html` (con `css/disco.css` y `js/disco.js`). Es una sola plantilla: lee el disco de la dirección (`disco.html?d=<portada>`) y muestra portada, título, artista, etiquetas, un resumen de dos párrafos, datos (canciones, fecha, sello, producción, sencillos…), botón a YouTube y enlaces al disco anterior y siguiente (también con las flechas del teclado).
+- ✅ Los resúmenes están en `js/fichas.js`, uno por disco (25). Escritos con IA a partir de lo buscado en la web; los de discos muy conocidos (Nirvana, Arctic Monkeys, Tyler, Gorillaz, Lana Del Rey, The Fray, TLC, Drake) se escribieron sin buscarlos y conviene revisarlos.
+- ✅ «Ver disco» (Discos) y cada portada de Galería abren ahora la ficha. La ficha de 9 months & 50 hours tiene además un botón al disco del mes.
+
+## Fase 22 · Favicon (21 dic 2026)
+
+- ✅ **Carmen:** favicon con la D del logo. Se recorta la D de `assets/logo-disto.png`, con un borde blanco de pegatina para que se vea en pestañas claras y oscuras: `favicon.ico`, `assets/favicon.png` y `assets/apple-touch-icon.png`, enlazados en las seis páginas.
+
+## Fase 23 · Título de pestaña (21 dic 2026)
+
+- ✅ **Carmen:** no quiere «Disto — Home» en la pestaña, solo «Disto» con el favicon. Todas las páginas (y las fichas de disco) muestran ahora solo «Disto».
+
+## Fase 24 · Responsive en móvil y tablet (21 dic 2026)
+
+- ✅ **Carmen:** «arregla para que sea buen responsive en el movil» (capturas de Discos y Galería en móvil y de un iPad).
+- ✅ Las tablets en vertical (hasta 1100 px) usan también el menú de móvil; antes salía el menú lateral enorme y el contenido cortado.
+- ✅ Franja superior fija en móvil con el logo a la izquierda y el botón Menú a la derecha (Galería, Vídeo, Del mes y fichas de disco).
+- ✅ Discos en móvil: la pila de portadas va centrada, más grande y menos girada; en horizontal la portada va a la izquierda y el texto a la derecha. Se puede arrastrar con el dedo.
+- ✅ Galería en móvil: el título y los datos de cada disco se ven oscuros siempre (en móvil no hay «pasar el ratón»).
+- Comprobado en capturas a 393×852, 820×1180, 844×390 y 1440×900 (escritorio sin cambios).
