@@ -204,3 +204,22 @@ Cada cambio nuevo se añade al final de la fase en la que estés (o en una fase 
 - ✅ El mosaico por columnas pasa a ser una cuadrícula recta: portadas cuadradas, alineadas por filas (4 columnas en escritorio, 3 en pantallas medianas, 2 en móvil).
 - ✅ Al pasar el ratón la portada sube y se aparta un poco a la izquierda con sombra, y por la derecha asoma su vinilo girando, con la portada en la etiqueta central.
 - Nota técnica: la clase `.fr` ya existía en disto.css (marco con borde), por eso el contenedor se llama `.marco`.
+
+## Fase 26 · Flechas de Remix Icon (21 dic 2026)
+
+- ✅ **Carmen:** no le gustan las flechas de texto (↗ → ←), que en Windows se ven como emoji de WhatsApp; pide iconos tipo Remix Icon.
+- ✅ Todas las flechas de texto se cambian por los SVG de Remix Icon (arrow-right-up-line, arrow-right-line, arrow-left-line; licencia Apache 2.0), puestos dentro del HTML con la clase `.ri` (en css/disto.css), para que no dependan de ninguna fuente externa.
+- Dónde: «Ver en YouTube» (Vídeo y Del mes), «Escuchar en YouTube», «Todos los discos» y anterior/siguiente en las fichas de disco, y «scroll» del inicio.
+
+## Fase 27 · Vídeo con vídeos propios y portadas (21 dic 2026)
+
+- ✅ **Carmen:** la página Vídeo tiene que tener portadas de discos y los vídeos que ella descargue (de momento los dos de rusowsky).
+- ✅ Fuera las miniaturas de YouTube, los directos y los carteles inventados. La página se pinta sola con JS: los vídeos de `js/videos.js` (mp4 de `media/`, en bucle y sin sonido) intercalados con las portadas de los 25 discos del catálogo, en filas de 2 vídeos y de 3 portadas. Con un número impar de vídeos, el último va en una fila portada · vídeo · portada.
+- ✅ Cada vídeo y cada portada abre la ficha de su disco. Se mantiene la sección «Cómo curamos».
+- Para añadir un vídeo: copiar el .mp4 en `media/` y añadir una línea en `js/videos.js` (instrucciones en el propio archivo).
+
+## Fase 28 · Vídeo con menos portadas (21 dic 2026)
+
+- ✅ **Carmen:** no quiere todos los discos en Vídeo; mañana descargará más vídeos.
+- ✅ Solo salen 6 portadas, elegidas en `window.DISTO_VIDEO_PORTADAS` (js/videos.js): Daisy, 9 months & 50 hours, Infancia mal calibrada, ☉cáncer ↑capricornio ☾virgo, Rosa&Rojo y Supernova.
+- ⏳ Pendiente: añadir los vídeos que Carmen descargue.

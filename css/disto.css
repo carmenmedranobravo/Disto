@@ -163,3 +163,7 @@ html.dark.is-mobile #mbtn{background:var(--acc);color:var(--ink)}
 .is-mobile body:not([data-noscroll]):not([data-hscroll]) #pg{padding-top:76px}
 html.dark.is-mobile body::before{background:#000;box-shadow:0 1px 0 #333}
 html.dark #mlogo img{filter:invert(1)}
+
+/* IA · fase 26: flechas de Remix Icon (remixicon.com, licencia Apache 2.0) en SVG dentro del HTML,
+   en lugar de los caracteres ↗ → ← que Windows pinta como emoji */
+.ri{display:inline-block;width:1.05em;height:1.05em;vertical-align:-.18em;fill:currentColor;flex:none}

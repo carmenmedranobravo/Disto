@@ -8,6 +8,35 @@
   un.querySelectorAll('.un-t').forEach(function(t){t.addEventListener('mouseenter',function(){on(t)});t.addEventListener('focus',function(){on(t)});t.addEventListener('blur',off)});
   un.addEventListener('mouseleave',off)})();
 
+/* IA · fase 27: la página se pinta con los vídeos descargados (js/videos.js)
+   y las portadas del catálogo (js/catalogo.js), alternando filas */
+(function(){
+  var box=document.getElementById('rows');if(!box)return;
+  function clave(d){return d.img.split('/').pop().replace(/\.[a-z]+$/,'')}
+  var P=window.DISTO_VIDEO_PORTADAS,covers=P?P.map(function(k){return DR.discs.filter(function(d){return clave(d)===k})[0]}).filter(Boolean):DR.discs.slice(),vids=(window.DISTO_VIDEOS||[]).slice();
+  function vTile(v){
+    var poster=v.d?'assets/discos/'+v.d+'.jpg':'',href=v.d?'disco.html?d='+v.d:v.src;
+    return '<figure class="t" data-c="Vídeo"><a class="vid local" href="'+href+'" aria-label="'+DR.esc(v.t+' · '+v.a)+'">'
+      +'<video src="'+v.src+'"'+(poster?' poster="'+poster+'"':'')+' autoplay muted loop playsinline preload="metadata"></video>'
+      +'<span class="tag">Vídeo</span></a><div class="cap"><b>'+DR.esc(v.t)+'</b><span>'+DR.esc(v.a)+'</span></div></figure>'}
+  function cTile(d,sq){
+    return '<figure class="t" data-c="Portada"><a class="st'+(sq?' sq':'')+'" href="disco.html?d='+clave(d)+'">'
+      +'<img class="cv" src="'+d.img+'" data-fb="'+d.fb+'" alt="Portada de '+DR.esc(d.t)+'" loading="lazy"></a>'
+      +'<div class="cap"><b>'+DR.esc(d.t)+'</b><span>'+DR.esc(d.a)+' · '+DR.esc(d.ty)+', '+DR.esc(String(d.dt).slice(-4))+'</span></div></figure>'}
+  function vRow(){
+    if(vids.length>=2)return '<div class="row r2">'+vTile(vids.shift())+vTile(vids.shift())+'</div>';
+    if(vids.length===1){var a=covers.shift(),b=covers.shift(),h='<div class="row rm">';
+      h+=(a?cTile(a,true):'<span></span>')+vTile(vids.shift())+(b?cTile(b,true):'<span></span>');return h+'</div>'}
+    return ''}
+  var html=vRow();
+  while(covers.length){
+    html+='<div class="row r3 nov">'+covers.splice(0,3).map(function(d){return cTile(d)}).join('')+'</div>';
+    html+=vRow()}
+  html+=vRow();
+  box.innerHTML=html;
+  box.querySelectorAll('video').forEach(function(v){var p=v.play();if(p&&p.catch)p.catch(function(){})});
+})();
+
 /* Al pasar el ratón cada pieza se mueve: se inclina hacia el cursor, la imagen se desplaza en sentido contrario
    y los vídeos se ponen en marcha con un barrido lento */
 (function(){
