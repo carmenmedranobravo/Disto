@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Disto — Galería</title>
+<meta name="description" content="Disto, una galería de discos dedicada a LATIN MAFIA: portadas, discografía, videoclips y el disco del mes, la mixtape 9 months &amp; 50 hours con Fred again... Collage editorial con pegatinas, carrusel 3D de portadas y vídeos de YouTube.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Azeret+Mono:wght@400;500;600&display=swap">
+<script src="js/respaldo.js"></script>
+<script>/* tema guardado: se aplica antes de pintar para que no parpadee */try{if(localStorage.dr==='dark')document.documentElement.classList.add('dark')}catch(e){}</script>
+<link rel="stylesheet" href="css/disto.css">
+<link rel="stylesheet" href="css/galeria.css">
+</head>
+<body data-page="galeria">
+<!-- IA · cabecera común (menú lateral). Antes se generaba con JavaScript; ahora es HTML estático para que funcione sin JS y sea más fácil de revisar. -->
+<header id="sb">
+  <aside class="card">
+    <div class="m sb-top"><a href="index.html">Inicio</a><a href="mailto:hola@disto.com">Email</a></div>
+    <a class="sb-logo" href="index.html" aria-label="Disto, ir al inicio"><img class="lg" src="assets/logo-disto.png" alt="Disto" width="1200" height="274"></a>
+    <p class="sb-sub">Galería de discos</p>
+    <nav class="sb-nav" aria-label="Principal">
+      <a class="nv" data-t="Discos" href="discos.html">Discos</a>
+      <a class="nv" data-t="Galería" href="galeria.html">Galería</a>
+      <a class="nv" data-t="Vídeo" href="video.html">Vídeo</a>
+      <a class="nv" data-t="Del mes" href="disco-del-mes.html">Del mes</a>
+    </nav>
+    <div class="m sb-hint"><span>Pasa el ratón</span><span>Ir a</span></div>
+    <div id="wall"><img src="assets/edificio.jpg" alt="Edificio con una cartelera en blanco"><div id="wt"><span>✦</span></div></div>
+    <div class="sb-mail">hola@disto.com</div>
+    <div class="sb-bc" aria-hidden="true"></div>
+    <p class="sb-lema">Se mira, no se escucha</p>
+    <div class="m sb-soc"><span>Instagram</span><span>Bandcamp</span></div>
+  </aside>
+</header>
+<!-- IA · botón de menú para móvil (solo se ve en pantallas estrechas) -->
+<button id="mbtn" class="pill on" aria-controls="sb" aria-expanded="false"><span class="mb-ico" aria-hidden="true"><i></i><i></i><i></i></span>Menú</button>
+<div id="mveil" hidden></div>
+<main id="pg">
+  <h1 class="sr">Galería</h1>
+  <div class="gal" id="gal"></div>
+<!-- IA · pie común: tres pegatinas, igual en todas las páginas -->
+<footer class="dfoot" aria-label="Pie de página"><a class="d-big" href="discos.html" aria-label="Disto, ver los discos"><span class="d-lg"></span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></a><a class="d-circ" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="#fff" stroke="none"/></svg></a><a class="d-mail" href="mailto:hola@disto.com">hola@disto.com</a></footer>
+</main>
+<div id="bar" aria-hidden="true"><div id="thumb"></div></div>
+<div id="fabs">
+  <button class="fab" id="th" aria-label="Cambiar tema" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="#0B0B0B" stroke-width="2"/><path d="M12 4a8 8 0 0 1 0 16z" fill="#0B0B0B"/></svg></button>
+  <button class="fab" id="bk" aria-label="Subir"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="#0B0B0B" stroke-width="2"/></svg></button>
+</div>
+<script src="js/catalogo.js"></script>
+<script src="js/disto.js"></script>
+<script src="js/galeria.js"></script>
+</body></html>

@@ -1,0 +1,24 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*~
+
+# Dependencias y servidores locales (no se usan, pero por si acaso)
+node_modules/
+.cache/
+
+# Archivos temporales y exportaciones
+*.tmp
+*.log
+_borrador/
+*.zip
+
+# Claude / herramientas de IA (ajustes locales)
+.claude/settings.local.json

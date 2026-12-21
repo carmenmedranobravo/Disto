@@ -1,0 +1,175 @@
+# PLAN · Historial del proyecto Disto
+
+Registro de todo lo que se ha hecho en el proyecto, en orden. Cada entrada dice **quién** lo pidió o lo hizo (Carmen o un agente de IA, ver [AGENTS.md](AGENTS.md)), **qué** se hizo y **qué decisión** se tomó.
+
+Leyenda: ✅ hecho · 🔄 en curso · ⏳ pendiente
+
+---
+
+## Fase 0 · Antes de la IA (PEC 1–5, trabajo manual)
+
+- ✅ **PEC 1–2 · Investigación y arquitectura.** Idea de Disto como «galería de discos»: una web para mirar portadas. Cinco páginas: Inicio, Discos, Galería, Vídeo y Disco del mes.
+- ✅ **PEC 2 · Wireframe.** Inicio como collage horizontal, Discos como carrusel 3D, Galería en mosaico, Vídeo y Disco del mes.
+- ✅ **PEC 3 · Diseño visual en Figma.** Blanco y negro con naranja (`#FF5A1F`), tipografías *Bricolage Grotesque* y *Azeret Mono*, botones en forma de gota (eco del logo), pegatinas, cartelera en el menú lateral. Enlace: [PENDIENTE · Figma]
+- ✅ **PEC 4–5 · Maquetación e interacción** del proyecto manual (proyecto final, aparte de esta versión).
+
+## Fase 1 · Primera versión con IA (14 dic 2026)
+
+- ✅ Carmen pide a la IA el desarrollo completo de la web a partir del wireframe, con imágenes, información de los discos y vídeos. *(Agente de desarrollo)*
+- ✅ Se generan las 5 páginas en HTML/CSS/JS, con un catálogo de 12 discos, el disco del mes con tracklist y 7 vídeos de YouTube.
+- ✅ Problema técnico: las imágenes remotas (Deezer, YouTube) no siempre cargan. Solución: cada imagen remota lleva una copia local de respaldo (`data-fb`).
+- ✅ Se genera también una versión en un solo archivo para la vista previa.
+
+## Fase 2 · Correcciones de contenido (dic 2026)
+
+- ✅ **Corrección de Carmen:** Disto no es solo de LATIN MAFIA; mezcla artistas (Barry B, rusowsky, D. Valentino, Cruz Cafuné, Ralphie Choo…).
+- ✅ Se identifica cada portada del wireframe con su disco (hoja numerada `portadas-del-catalogo.jpg`). Carmen permite que la IA proponga el disco de cada portada.
+- ✅ Catálogo final de 12 discos en `js/catalogo.js`.
+
+## Fase 3 · Rediseño del inicio (21 dic 2026)
+
+- ✅ Carmen sube elementos nuevos (ojo, ojos, cámara, cóctel, pantone, dados, estrellas, radiocasete, One Way, edificio…) y carátulas. Pide un inicio «más cargado». *(Agente del inicio)*
+- ✅ Primera propuesta con fichas y textos → **rechazada por Carmen:** «en el index solamente quiero imágenes y elementos sin información, no títulos ni nada».
+- ✅ Reglas que fija Carmen para el inicio: sin textos, sin repetir elementos, ninguna imagen cuadrada tal cual, el logo DISTO fijo en el centro y siempre visible, «medio cargado», con un recorrido con sentido.
+- ✅ Nuevo recorrido (lienzo de 9500 px): Mirar → Azul → Horizonte → Rojo → Hecho a mano → Noche → Caras → Estudio → One Way (vuelve al principio).
+- ✅ Juegos con las carátulas: vinilo que sale de la funda, disco con agujero, bordes rotos, tiras y abanico. Al pulsar un vinilo o un disco, gira.
+- ✅ Detectado: en el móvil en vertical el menú lateral ocupa casi toda la pantalla.
+
+## Fase 4 · Versión de entrega PEC 06 (21 dic 2026)
+
+- ✅ Carmen pide la versión completa en su carpeta local, con la rúbrica de la PEC 06. *(Agente de organización y responsive)*
+- ✅ **Organización del código:** el CSS y el JS estaban dentro de cada HTML. Se separan en `css/disto.css` + un CSS por página y `js/disto.js` + un JS por página; los datos van en `js/catalogo.js`.
+- ✅ **Cabecera y pie en HTML estático** (antes se generaban con JS).
+- ✅ **Responsive móvil:** el menú lateral pasa a ser un panel desplegable con botón «Menú» por debajo de 760 px (y en móvil horizontal). Botones flotantes abajo a la derecha. Ajustes en Discos (ficha, carrusel y pie). Probado en 1440×900, 390×844 y 844×390.
+- ✅ Corregidas las rutas de las máscaras CSS del logo al mover el CSS a `css/` (`url(../assets/…)`).
+- ✅ Accesibilidad: `aria-current`, `aria-expanded`, `aria-pressed`, `h1` en el inicio, `alt` en todas las imágenes.
+- ✅ Marcado de lo hecho con IA: comentarios `IA ·` y cabecera `Origen:` en cada CSS/JS.
+- ✅ Git: repositorio local con `.gitignore` y `.gitattributes`.
+- ✅ Documentación: `README.md`, `PLAN.md`, `AGENTS.md` + `agents/`, `SKILLS.md` + `skills/`.
+
+## Fase 5 · Logo definitivo e inicio con distorsión (21 dic 2026)
+
+- ✅ Carmen añade el logo definitivo (`media/logo-black.png`). Se recorta, se pasa a PNG con transparencia y sustituye a `assets/logo-disto.png` en toda la web (menú, pie, inicio y Del mes). *(Agente de organización y responsive)*
+- ✅ **Petición de Carmen:** el inicio estaba «muy limpio y ordenado»; quiere más desorden y distorsión, que no sea tan plano.
+- ✅ Desorden: posiciones, tamaños (×0,75–1,45) y giros (hasta ±24°) cambiados a propósito; algunas piezas cruzan ahora la franja del logo y se solapan entre ellas.
+- ✅ El logo pasa a una capa propia **encima** de las imágenes con `mix-blend-mode: difference`: siempre se ve, aunque algo pase por detrás, y se invierte sobre las imágenes.
+- ✅ Distorsión con filtros SVG: imágenes «derretidas» (`feTurbulence` + `feDisplacementMap`, como el logo), separación de color RGB y el propio logo ondulando despacio.
+- ✅ Movimiento: al desplazarse, cuanto más rápido, más se derrite todo, más se separa el color y más se tuerce el lienzo (`skewX`). Cada pieza tiene una profundidad (`data-d`) y se mueve a distinta velocidad (paralaje). Textura de grano por encima.
+- ✅ Respeta `prefers-reduced-motion` (sin movimiento extra).
+
+## Fase 6 · Inicio compacto y mezclado (21 dic 2026)
+
+- ✅ **Aclaración de Carmen:** por «distorsión» quería decir que no sea ordenado: mezcla, elementos más compactos, que llame más la atención; el inicio estaba «súper vacío».
+- ✅ Collage denso: el lienzo pasa de 9500 a 5600 px de ancho, las piezas son más grandes (×1,05–1,55), se solapan, se mezclan los temas y cruzan por detrás del logo, con capas (`z-index`) al azar.
+- ✅ Imágenes nuevas sacadas de `media/` (sin repetir ninguna): bodegón de Agorazein, el perro dibujado, el smiley, medio vinilo recortado; y piezas que ya estaban en `assets/` sin usar: cordero, edificios de cómic, estatua, skyline y la cara naranja.
+- ✅ Elementos para mezclar sin repetir imágenes: cinta adhesiva rasgada, estrellas naranjas y tramas de puntos.
+- ✅ El logo vuelve a ser negro, encima de todo, con contorno blanco de pegatina para que siempre se lea sobre el collage.
+- ✅ Distorsión líquida más suave (menos derretido) y repartida entre menos piezas.
+
+## Fase 7 · Logo al fondo y piezas alrededor (21 dic 2026)
+
+- ✅ **Indicación de Carmen:** «no tanto»; el logo al fondo y los elementos alrededor, sin orden, desorganizados, que toquen un poco el logo pero sin estar tan centrados.
+- ✅ El logo vuelve a la capa de fondo, detrás de las piezas, sin contorno.
+- ✅ Las piezas se reparten arriba y abajo del logo al azar, con separaciones irregulares (unas se amontonan y otras dejan aire). Su borde entra o se queda a unos 40 px de la franja del logo, teniendo en cuenta el giro de cada una, así que lo rozan pero no lo tapan.
+- ✅ Menos relleno: lienzo de 6800 px, la mitad de cintas, estrellas y tramas, y sin cruzar el centro.
+
+## Fase 8 · Vuelta al concepto original del inicio (21 dic 2026)
+
+- ✅ **Carmen:** «se ha ido por completo el concepto que tenía». Vuelve a pasar su wireframe original (`disto.html`): solo quiere **añadir elementos** para que no esté tan vacío.
+- ✅ El inicio vuelve a ser **exactamente la composición del wireframe**: mismas imágenes, posiciones, giros, pegatinas y flechas de puntos, lienzo de 6300 px y el logo al fondo, detrás del collage.
+- ✅ Se quitan los experimentos de las fases 5–7 (desorden al azar, filtros de distorsión, grano, inclinación, paralaje, cintas y tramas).
+- ✅ Se añaden 23 elementos en los huecos, con el mismo estilo (carátulas giradas, alguna redonda, recortes, pegatinas de estrella y flechas): portadas con un perro dibujado, el smiley, MVRK, la diana, el retrato rosa, la calavera, la roja y blanca, la de las dos figuras, la del bebé bajo el agua, la del rostro, la del edificio y la del coche; recortes de Barry B con el teléfono, el garabato NSQK, la señal One Way, el sello de lacre, los ojos rojos y el búho y cocodrilo; tres pegatinas y dos flechas.
+- ✅ Ninguna imagen añadida repite una que ya estuviera en el wireframe.
+
+## Pendiente (Carmen)
+
+- ⏳ Revisar la web en el navegador y en el móvil, y anotar los cambios manuales (README y cabeceras `Revisado por Carmen`).
+- ⏳ Pegar el enlace de Figma de la PEC 3 en el README.
+- ⏳ Escribir la comparación con el proyecto manual en el README.
+- ⏳ Crear el repositorio en GitHub, subirlo (`git push`) y entregar el enlace en Classroom antes del 22/12/2026.
+
+---
+
+### Cómo seguir este archivo
+
+Cada cambio nuevo se añade al final de la fase en la que estés (o en una fase nueva) con la fecha, quién lo hizo y por qué. Haz también un commit de git con un mensaje que lo resuma.
+
+## Fase 9 · Inicio con la referencia de Studio Monstro (21 dic 2026)
+
+- ✅ **Carmen:** la home tiene que seguir la idea de studiomonstro.com, pero con carátulas de discos y otros elementos, y con el recorrido hacia la derecha. Pasa siete capturas de la referencia.
+- ✅ El logo DISTO queda fijo en el centro de la pantalla, al fondo, y el collage pasa por delante en horizontal.
+- ✅ El lienzo se organiza en **escenas por artista** (Latin Mafia, Barry B, rusowsky y Ralphie Choo, D. Valentino, Cruz Cafuné y una de mezcla): piezas muy grandes y de tamaños muy distintos (algunas ocupan toda la altura), que se salen por los bordes, se solapan y a veces tapan parte del logo.
+- ✅ Elementos de la referencia adaptados: tiras verticales con el nombre del artista en tipografía grande, sellos circulares que giran, flechas dibujadas, una portada dentro de un marco de pantalla, recortes y pegatinas.
+- ✅ Lienzo de 13 400 px; el pie va al final (x = 12 780). Cada escena va marcada con `<!-- IA · escena: … -->` en `index.html`.
+
+## Fase 10 · Intro con el logo y cortinilla (21 dic 2026)
+
+- ✅ **Carmen:** al entrar solo debe verse el logo, animado; al empezar el scroll, primero una cortinilla con el nombre de un artista y después todo el contenido hasta el final.
+- ✅ Al cargar: solo el logo en el centro. Se deforma suavemente (como si fuera blando) y cada poco cambia de «letra» (`D(I)STØ`, `d!5t0`, `DIS+O`), como el logo de la referencia. Abajo, una pista «scroll →».
+- ✅ Al hacer scroll: el logo crece, la pantalla se cierra en negro desde el centro y cruza **LATIN MAFIA** en letra enorme. La cortinilla sale hacia la izquierda y empieza el collage.
+- ✅ Se quitan las tiras con nombres de artista del collage: ese papel lo hace ahora la cortinilla.
+- ✅ El collage se desplaza 3000 px a la derecha para dejar sitio a la intro (lienzo de 16 400 px; pie en x = 15 780). Todo va ligado al scroll en `js/inicio.js` (función `intro`). Con «reducir movimiento» activado, el logo no se anima.
+- ⏳ Carmen añadirá vídeos propios a la carpeta para meterlos en el recorrido.
+
+## Fase 11 · Cortinilla de tiras con varios artistas (21 dic 2026)
+
+- ✅ **Carmen:** la cortinilla negra con LATIN MAFIA gigante daba la sensación de que la web era de ese grupo. Quiere como cortinilla las tiras grises con los nombres de los artistas. La animación del logo se queda.
+- ✅ La cortinilla ahora son seis tiras grises con cuadrícula, una por artista (Latin Mafia, Barry B, rusowsky, D. Valentino, Cruz Cafuné, Ralphie Choo), que entran desde la derecha y luego se abren hacia la izquierda para dejar paso al collage.
+- ✅ Vuelven al collage las tres tiras de artista de la fase 9 (LATIN MAFIA, RUSOWSKY y CRUZ CAFUNÉ), en sus escenas.
+
+## Fase 12 · Las tiras van apareciendo a lo largo del recorrido (21 dic 2026)
+
+- ✅ **Carmen:** no quiere que todas las tiras salgan de golpe. Primero la de un artista y luego los elementos; las demás tiras van apareciendo a lo largo del scroll.
+- ✅ Se quita la cortinilla de seis tiras y el crecimiento del logo. Al cargar, solo el logo animado (sigue cambiando de letra y deformándose).
+- ✅ Lo primero que entra al hacer scroll es la tira de LATIN MAFIA y, justo después, las piezas. Luego aparecen BARRY B, RUSOWSKY y CRUZ CAFUNÉ, cada una al empezar su escena.
+- ✅ Lienzo de 15 200 px; pie en x = 14 580.
+
+## Fase 13 · Zoom del logo y fundido a negro (21 dic 2026)
+
+- ✅ **Carmen:** al principio solo el logo con su animación. Le gustaba el zoom del logo con fundido a negro de la fase 10 y lo quiere de vuelta, pero sin el texto gigante. Después, al volver el fondo blanco, las tiras y los elementos.
+- ✅ Al hacer scroll el logo hace zoom hasta llenar la pantalla y todo funde a negro. Si sigues, vuelve el blanco y entra la tira de LATIN MAFIA con las primeras piezas; las demás tiras siguen apareciendo una a una (fase 12).
+- ✅ Lienzo de 17 400 px: los primeros 2200 px quedan vacíos para la intro; pie en x = 16 780.
+
+## Fase 14 · Primera escena más llena (21 dic 2026)
+
+- ✅ **Carmen:** le gusta mucho el inicio, pero la primera escena tras el negro (tira LATIN MAFIA, sello, ojo) se veía vacía.
+- ✅ Se añaden cinco piezas en esa escena: la portada del atardecer rosa arriba a la derecha, el retrato naranja abajo a la izquierda, los ojos rojos entre la tira y el sello, la estrella cromada y el sello de lacre rozando el logo. Ninguna repite imagen. El resto del recorrido no cambia.
+
+## Fase 15 · No digas nada recortada y Cruz Cafuné despejada (21 dic 2026)
+
+- ✅ **Carmen:** la portada de No digas nada podía ir sin fondo y quedar más chula; la portada de Cruz Cafuné (Capricornio, Cáncer, Virgo) tapaba su tira.
+- ✅ No digas nada: se recorta el personaje dibujado y se quita el fondo de fuera (`assets/no-digas-nada-recorte.png`). Queda como pegatina con borde blanco y sombra suave, que se balancea despacio (clase `.pegatina-viva`).
+- ✅ Cruz Cafuné: la tira se mueve un poco a la izquierda y la portada un poco a la derecha, así la tira se ve entera.
+- ✅ Carmen: la pegatina no debe moverse y debe ser más pequeña → quieta y a 600 px de ancho (antes 900).
+
+## Fase 16 · Elementos nuevos de Carmen (21 dic 2026)
+
+- ✅ **Carmen** añade cinco elementos (cuerpos, hard, osito, frase y s) para ponerlos en sitios medio vacíos.
+- ✅ La frase («Change is scary but so is staying the same») y el corredor rojo (`s`) se pasan a PNG sin el fondo blanco (`assets/frase.png`, `assets/corredor.png`). Cuerpos, hard y osito se dejan con su fondo, tal cual (`assets/cuerpos.jpg`, `hard.jpg`, `osito.jpg`).
+- ✅ Huecos rellenados: la piruleta (hard) sustituye al atardecer rosa de la primera escena, que estaba repetido con otra portada de Barry B; el osito y el corredor van bajo la pegatina de No digas nada; los cuerpos de luz, arriba entre la pegatina y la pantalla; la frase, entre Cruz Cafuné y la mezcla.
+- ✅ Carmen: quitar el fondo al osito y a los cuerpos, «con más estilo» → osito recortado con su imperdible como pegatina con sombra (`assets/osito.png`) y cuerpos de luz sin el negro, solo el brillo naranja (`assets/cuerpos.png`), más grandes y girados.
+
+## Fase 17 · Vídeo en la pantalla (21 dic 2026)
+
+- ✅ **Carmen:** quiere que la pantalla de la escena de Latin Mafia sea su vídeo («rusowsky - neo roneo ft. LATIN MAFIA», en `media/`) y que se reproduzca todo el rato sin darle al play.
+- ✅ La imagen se cambia por un `<video>` con `autoplay muted loop playsinline` (los navegadores solo dejan arrancar solos los vídeos sin sonido). La portada de 9 months & 50 hours queda como imagen de espera (`poster`). `js/inicio.js` llama a `play()` por si acaso.
+- ℹ️ El vídeo se queda en `media/` con su nombre original; en el HTML los espacios van como `%20`.
+
+## Fase 18 · Segunda pantalla con vídeo (21 dic 2026)
+
+- ✅ **Carmen:** quitar el círculo de la pintura (Fortuna Kid) en la escena de Barry B y poner otro recuadro con vídeo.
+- ✅ En su lugar va una segunda pantalla con «rusowsky - mwah 3 ft. Dinamarca» (`media/`), igual que la primera: en bucle, sin sonido y sin tener que darle al play.
+
+## Fase 19 · Piruleta sin fondo e intercambio (21 dic 2026)
+
+- ✅ **Carmen:** quitar el fondo a la piruleta e intercambiarla con el atardecer rosa.
+- ✅ La piruleta se recorta con su envoltorio, sin el fondo negro (`assets/hard.png`), y pasa a la escena de Barry B. El atardecer rosa (portada de Infancia mal calibrada) sube a la primera escena, donde estaba la piruleta.
+
+## Fase 20 · Catálogo de Discos con los discos de Carmen (21 dic 2026)
+
+- ✅ **Carmen** pasa su tabla de 21 discos (disco, artista y archivo) y pide buscar la información que falta.
+- ✅ `js/catalogo.js` se rehace con esos 21 discos, en el orden de la tabla. Datos buscados en la web: tipo (álbum, EP, mixtape), fecha, género y una nota breve. Portadas en `assets/discos/`, con nombres sin espacios ni «&».
+- ✅ El disco del mes ya no depende de la posición: se marca con `"mes": true` (9 months & 50 hours). Cambiado en `js/discos.js` y `js/galeria.js`.
+- ℹ️ Correcciones: «Hijos de la Ruina, Vol. 3» es de Natos y Waor (Hijos de la Ruina es la saga); el EP de Cruz Cafuné se titula «☉cáncer ↑capricornio ☾virgo» (2021). Los enlaces llevan a la búsqueda del disco en YouTube, salvo Daisy y 9 months & 50 hours, que van al vídeo.
+- ℹ️ El atardecer rosa del inicio es la portada de Rosa&Rojo (D. Valentino), no la de Infancia mal calibrada: corregido el texto alternativo.
+- ✅ Carmen añade 4 discos más (Gorillaz, Lana Del Rey, The Fray y TLC): van al final del catálogo, con sus portadas en `assets/discos/`. Ahora son 25.

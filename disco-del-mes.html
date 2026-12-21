@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Disto — Disco del mes</title>
+<meta name="description" content="Disto, una galería de discos dedicada a LATIN MAFIA: portadas, discografía, videoclips y el disco del mes, la mixtape 9 months &amp; 50 hours con Fred again... Collage editorial con pegatinas, carrusel 3D de portadas y vídeos de YouTube.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Azeret+Mono:wght@400;500;600&family=Mrs+Saint+Delafield&display=swap">
+<script src="js/respaldo.js"></script>
+<script>/* tema guardado: se aplica antes de pintar para que no parpadee */try{if(localStorage.dr==='dark')document.documentElement.classList.add('dark')}catch(e){}</script>
+<link rel="stylesheet" href="css/disto.css">
+<link rel="stylesheet" href="css/disco-del-mes.css">
+</head>
+<body data-page="disco-del-mes">
+<!-- IA · cabecera común (menú lateral). Antes se generaba con JavaScript; ahora es HTML estático para que funcione sin JS y sea más fácil de revisar. -->
+<header id="sb">
+  <aside class="card">
+    <div class="m sb-top"><a href="index.html">Inicio</a><a href="mailto:hola@disto.com">Email</a></div>
+    <a class="sb-logo" href="index.html" aria-label="Disto, ir al inicio"><img class="lg" src="assets/logo-disto.png" alt="Disto" width="1200" height="274"></a>
+    <p class="sb-sub">Galería de discos</p>
+    <nav class="sb-nav" aria-label="Principal">
+      <a class="nv" data-t="Discos" href="discos.html">Discos</a>
+      <a class="nv" data-t="Galería" href="galeria.html">Galería</a>
+      <a class="nv" data-t="Vídeo" href="video.html">Vídeo</a>
+      <a class="nv" data-t="Del mes" href="disco-del-mes.html">Del mes</a>
+    </nav>
+    <div class="m sb-hint"><span>Pasa el ratón</span><span>Ir a</span></div>
+    <div id="wall"><img src="assets/edificio.jpg" alt="Edificio con una cartelera en blanco"><div id="wt"><span>✦</span></div></div>
+    <div class="sb-mail">hola@disto.com</div>
+    <div class="sb-bc" aria-hidden="true"></div>
+    <p class="sb-lema">Se mira, no se escucha</p>
+    <div class="m sb-soc"><span>Instagram</span><span>Bandcamp</span></div>
+  </aside>
+</header>
+<!-- IA · botón de menú para móvil (solo se ve en pantallas estrechas) -->
+<button id="mbtn" class="pill on" aria-controls="sb" aria-expanded="false"><span class="mb-ico" aria-hidden="true"><i></i><i></i><i></i></span>Menú</button>
+<div id="mveil" hidden></div>
+<main id="pg">
+  <h1 class="sr">Disco del mes</h1>
+
+  <!-- 1 · CANDIDATOS -->
+  <section aria-label="Candidatos">
+    <div class="mq" aria-hidden="true"><div class="tr" id="mq"></div></div>
+    <div class="cand">
+      <a class="cc" href="https://www.youtube.com/results?search_query=Barry+B+FORTUNA+KID" target="_blank" rel="noopener"><img src="assets/portada-05.jpg" data-fb="assets/portada-05.jpg" alt="Portada de FORTUNA KID"><span class="pillw nw">Nuevo</span><span class="bx"><b>FORTUNA KID</b><small>Barry B · noviembre de 2026</small></span></a>
+      <a class="cc" href="https://www.youtube.com/watch?v=yrgTEtyRE8M" target="_blank" rel="noopener"><img src="assets/pec-05.jpg" data-fb="assets/pec-05.jpg" alt="Portada de DAISY"><span class="bx"><b>DAISY</b><small>rusowsky · n.º 1 en España</small></span></a>
+      <a class="cc" href="https://www.youtube.com/results?search_query=Cruz+Cafun%C3%A9+Moonlight922" target="_blank" rel="noopener"><img src="assets/portada-12.jpg" data-fb="assets/portada-12.jpg" alt="Portada de Moonlight922"><span class="bx"><b>Moonlight922</b><small>Cruz Cafuné · carta astral en azul y oro</small></span></a>
+    </div>
+  </section>
+
+  <!-- 2 · EL DISCO DEL MES -->
+  <section class="dm" aria-label="El disco del mes">
+    <img class="bg" src="assets/portada-02.jpg" alt="">
+    <div class="card">
+      <div class="ph"><img src="assets/portada-09.jpg" data-fb="assets/portada-09.jpg" alt="Portada de 9 months &amp; 50 hours"><span class="sig">Fred again.. &amp; Latin Mafia</span></div>
+      <div class="tx">
+        <h2><span class="tall">9 months</span><span class="tall">&amp; 50 hours</span></h2>
+        <p>La mixtape de Fred again.. y LATIN MAFIA, el trío de Monterrey formado por los gemelos Milton y Emilio de la Rosa y su hermano Mike: 14 pistas y 47 minutos.</p>
+        <p>Se grabó en dos días en Ciudad de México durante un livestream que no paró hasta terminarla, del 28 al 30 de julio de 2026, y esa misma noche sonó entera en el Palacio de los Deportes ante más de 20.000 personas.</p>
+        <div class="meta"><span class="pillw">Electro &amp; R&amp;B</span><span class="pillw">Mixtape</span><span class="pillw">31.07.2026</span><span class="pillw">Atlantic Records UK</span><span class="pillw">N.º 04</span></div>
+        <a class="go" href="https://www.deezer.com/album/1043456602" target="_blank" rel="noopener">Escuchar el disco</a>
+      </div>
+    </div>
+    <div class="stamp" aria-hidden="true"><div class="tb">DEL MES</div><div class="bd"><div class="lg2"></div></div></div>
+  </section>
+
+
+  <!-- 2b · TRACKLIST Y VÍDEOS -->
+  <section class="tl" aria-label="Tracklist y vídeos">
+    <div>
+      <h2>Tracklist</h2>
+      <ol><li><div>Hey Hey<small>Fred again..</small></div><span>2:05</span></li><li><div>Alvafro<small>LATIN MAFIA</small></div><span>3:58</span></li><li><div>Bonita<small>LATIN MAFIA</small></div><span>3:06</span></li><li><div>benjy chord<small>Fred again..</small></div><span>2:45</span></li><li><div>Cmon (LATIN MAFIA &amp; Fred edit)<small>Fred again..</small></div><span>4:15</span></li><li><div>Quiereme<small>LATIN MAFIA</small></div><span>2:55</span></li><li><div>casino143 (Rue De La Fortuna Remix)<small>Ivoxygen</small></div><span>2:58</span></li><li><div>Film Scene Soundtrack<small>Fred again..</small></div><span>2:45</span></li><li><div>Open Eye Signal (under the fabric)<small>Jon Hopkins</small></div><span>4:01</span></li><li><div>Piensas En Mi<small>LATIN MAFIA</small></div><span>3:18</span></li><li><div>Halo<small>Fred again..</small></div><span>3:04</span></li><li><div>Te Estoy Correteando<small>LATIN MAFIA</small></div><span>3:13</span></li><li><div>Mabe<small>Fred again..</small></div><span>4:54</span></li><li><div>I wish it wasnt<small>Fred again..</small></div><span>3:45</span></li></ol>
+      <div class="tot"><span>14 pistas</span><span>47:02</span></div>
+    </div>
+    <div class="vs">
+      <figure style="margin:0"><div class="vid" data-yt="mDtud5fLgFQ" data-title="Full mixtape playback"><img src="https://i.ytimg.com/vi/mDtud5fLgFQ/hqdefault.jpg" data-fb="assets/portada-02.jpg" alt="Fotograma de Full mixtape playback"><button class="play" aria-label="Reproducir Full mixtape playback"><svg viewBox="0 0 24 24"><path class="pl" d="M7 4l13 8-13 8z" fill="#FAFAF7"/><path class="pa" d="M6 4h4v16H6zM14 4h4v16h-4z" fill="#FAFAF7"/></svg></button></div><div class="cap"><b>Full mixtape playback</b>Palacio de los Deportes, CDMX, 30 jul 2026 · <a class="yt" href="https://www.youtube.com/watch?v=mDtud5fLgFQ" target="_blank" rel="noopener">Ver en YouTube ↗</a></div></figure>
+      <figure style="margin:0"><div class="vid" data-yt="TpGDHHD9RRc" data-title="Making a mixtape with LATIN MAFIA"><img src="https://i.ytimg.com/vi/TpGDHHD9RRc/hqdefault.jpg" data-fb="assets/portada-09.jpg" alt="Fotograma de Making a mixtape with LATIN MAFIA"><button class="play" aria-label="Reproducir Making a mixtape with LATIN MAFIA"><svg viewBox="0 0 24 24"><path class="pl" d="M7 4l13 8-13 8z" fill="#FAFAF7"/><path class="pa" d="M6 4h4v16H6zM14 4h4v16h-4z" fill="#FAFAF7"/></svg></button></div><div class="cap"><b>Making a mixtape with LATIN MAFIA</b>El mini documental de la grabación · <a class="yt" href="https://www.youtube.com/watch?v=TpGDHHD9RRc" target="_blank" rel="noopener">Ver en YouTube ↗</a></div></figure>
+    </div>
+  </section>
+
+  <!-- 3 · COMENTARIOS -->
+  <section class="cm" aria-label="Lo que se ha dicho">
+    <div class="qt">
+      <span class="q a"><span class="tall">“</span></span><span class="q b"><span class="tall">”</span></span>
+      <h3 id="qn"></h3>
+      <blockquote id="qq"></blockquote>
+      <cite id="qc"></cite>
+      <div class="dots" id="qd" role="group" aria-label="Elegir comentario"></div>
+    </div>
+    <div class="trio"><b>R&amp;B<br>&amp; electrónica</b><span class="scr">¡Disco del mes!</span><b>Grabado<br>en directo</b></div>
+  </section>
+
+  <!-- 4 · FOTOS DEL ARTISTA -->
+  <section class="ft" aria-label="Fotos del artista">
+    <h2><span class="tall">Fotos del artista</span></h2>
+    <div class="row7">
+      <a class="ph7" href="https://www.youtube.com/watch?v=mDtud5fLgFQ" target="_blank" rel="noopener" title="El directo en el Palacio de los Deportes"><img src="https://i.ytimg.com/vi/mDtud5fLgFQ/hqdefault.jpg" data-fb="assets/portada-02.jpg" alt="Fotograma: El directo en el Palacio de los Deportes"></a>
+      <a class="ph7" href="https://www.youtube.com/watch?v=qj43MfnUw3o" target="_blank" rel="noopener" title="Alvafro" style="--bgc:#2740FF"><img src="https://i.ytimg.com/vi/qj43MfnUw3o/hqdefault.jpg" data-fb="assets/banda.png" data-ct="1" alt="Fotograma: Alvafro"></a>
+      <a class="ph7" href="https://www.youtube.com/watch?v=TpGDHHD9RRc" target="_blank" rel="noopener" title="El estudio de la grabación"><img src="https://i.ytimg.com/vi/TpGDHHD9RRc/hqdefault.jpg" data-fb="assets/portada-09.jpg" alt="Fotograma: El estudio de la grabación"></a>
+      <a class="ph7" href="https://www.youtube.com/watch?v=XCLcvz9LO64" target="_blank" rel="noopener" title="Mabe, con Mabe Fratti" style="--bgc:#FF5A1F"><img src="https://i.ytimg.com/vi/XCLcvz9LO64/hqdefault.jpg" data-fb="assets/dados.png" data-ct="1" alt="Fotograma: Mabe, con Mabe Fratti"></a>
+      <a class="ph7" href="https://www.youtube.com/watch?v=PfRKtsz-Mwg" target="_blank" rel="noopener" title="Halo, con Lil Yachty"><img src="https://i.ytimg.com/vi/PfRKtsz-Mwg/hqdefault.jpg" data-fb="assets/pec-05.jpg" alt="Fotograma: Halo, con Lil Yachty"></a>
+      <a class="ph7" href="https://www.youtube.com/watch?v=9yluBYBEugU" target="_blank" rel="noopener" title="A COLORS SHOW" style="--bgc:#FF9EC7"><img src="https://i.ytimg.com/vi/9yluBYBEugU/hqdefault.jpg" data-fb="assets/camara.png" data-ct="1" alt="Fotograma: A COLORS SHOW"></a>
+      <a class="ph7" href="https://www.youtube.com/watch?v=EH1_UqlmAYE" target="_blank" rel="noopener" title="Siento que merezco más"><img src="https://i.ytimg.com/vi/EH1_UqlmAYE/hqdefault.jpg" data-fb="assets/cordero.jpg" alt="Fotograma: Siento que merezco más"></a>
+    </div>
+</section>
+<!-- IA · pie común: tres pegatinas, igual en todas las páginas -->
+<footer class="dfoot" aria-label="Pie de página"><a class="d-big" href="discos.html" aria-label="Disto, ver los discos"><span class="d-lg"></span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></a><a class="d-circ" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="#fff" stroke="none"/></svg></a><a class="d-mail" href="mailto:hola@disto.com">hola@disto.com</a></footer>
+</main>
+<div id="bar" aria-hidden="true"><div id="thumb"></div></div>
+<div id="fabs">
+  <button class="fab" id="th" aria-label="Cambiar tema" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="#0B0B0B" stroke-width="2"/><path d="M12 4a8 8 0 0 1 0 16z" fill="#0B0B0B"/></svg></button>
+  <button class="fab" id="bk" aria-label="Subir"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="#0B0B0B" stroke-width="2"/></svg></button>
+</div>
+<script src="js/catalogo.js"></script>
+<script src="js/disto.js"></script>
+<script src="js/disco-del-mes.js"></script>
+</body></html>

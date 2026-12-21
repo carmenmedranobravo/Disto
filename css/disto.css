@@ -1,0 +1,154 @@
+/* Origen: Generado con IA (Claude) a partir del diseño de la PEC 3 y reorganizado con IA en un archivo común. Sección de menú y bloque "RESPONSIVE MÓVIL" reescritos con IA en la PEC 06.
+   Revisado por Carmen: [pendiente · anota aquí lo que cambies a mano] */
+em,i,cite{font-style:normal}
+/* Disto · estilos compartidos (menú lateral, fabs, barra, tema, componentes) */
+:root{--ink:#0B0B0B;--paper:#FFFFFF;--line:#D4D4D0;--mute:#6C6A64;--acc:#FF5A1F;--sw:320px;--gr:72px}
+*{box-sizing:border-box}
+html{background:#E6E6E2}
+body{margin:0;font:15px/1.6 'Bricolage Grotesque',system-ui,sans-serif;color:var(--ink)}
+a{color:inherit;text-decoration:none}
+p{margin:0;color:var(--mute)}
+h1,h2,h3{margin:0}
+h1,h2,.serif{font:800 condensed clamp(32px,3.4vw,52px)/1 'Bricolage Grotesque',sans-serif;letter-spacing:-.01em}
+.mono,.lb,.btn,.pill,.m{font-family:'Azeret Mono',monospace}
+.lb{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.m{font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+img{display:block}
+
+/* ---------- cabecera: menú lateral ----------
+   Se diseña a 384 × 1080 px (como en Figma) y js/disto.js lo escala con --sbs
+   para que siempre quepa entero en la altura de la ventana. */
+#sb{position:fixed;left:0;top:0;width:384px;height:1080px;padding:24px;transform-origin:0 0;transform:scale(var(--sbs,1));z-index:30}
+#sb .card{background:#fff;border:1px solid var(--line);height:100%;padding:24px;display:flex;flex-direction:column;font:13px 'Azeret Mono',monospace;text-align:center}
+#sb p{color:#8A8A86}
+.sb-top,.sb-hint,.sb-soc{display:flex;justify-content:space-between}
+.sb-top a{text-decoration:underline}
+.sb-logo{display:block;margin:34px auto 0;width:236px}
+.sb-logo img{width:100%;height:auto}
+.sb-sub{margin-top:12px}
+.sb-nav{margin-top:28px;line-height:2.1;font-size:14px;display:flex;flex-direction:column;align-items:center}
+.sb-nav a[aria-current="page"]{color:var(--acc)}
+.sb-hint{margin-top:32px;color:#8A8A86}
+#wall{position:relative;width:100%;height:440px;margin:8px 0;overflow:hidden}
+#wall img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.sb-mail{margin-top:auto}
+.sb-bc{height:40px;margin:18px 40px;background:repeating-linear-gradient(90deg,#777 0 2px,transparent 2px 4px,#777 4px 5px,transparent 5px 8px)}
+.sb-lema{font-size:11px}
+.sb-soc{margin-top:22px;border-top:1px solid #E4E4E0;padding-top:14px}
+.nv{cursor:pointer}.nv:hover,.nv:focus-visible{color:var(--acc);outline:none}
+#wt{position:absolute;left:120px;top:88px;width:130px;height:278px;display:flex;align-items:center;justify-content:center;transform:skewY(4deg);pointer-events:none}
+#wt span{writing-mode:vertical-rl;font:800 condensed 76px/1 'Bricolage Grotesque',sans-serif;color:var(--acc);mix-blend-mode:multiply;white-space:nowrap;transition:opacity .18s}
+#mbtn,#mveil{display:none}
+
+/* ---------- contenido ---------- */
+#pg{margin-left:var(--sw);min-height:100vh;background:var(--paper);position:relative}
+
+
+/* ---------- botones v2: gota (eco del logo) ---------- */
+.btn{display:inline-flex;align-items:center;gap:10px;border:0;border-radius:58% 42% 52% 48% / 62% 55% 45% 38%;padding:15px 28px 14px;font:800 condensed 19px/1 'Bricolage Grotesque',sans-serif;letter-spacing:.005em;text-transform:none;color:var(--ink);background:var(--acc);cursor:pointer;text-decoration:none;transition:border-radius .5s cubic-bezier(.3,1.6,.5,1),transform .35s cubic-bezier(.3,1.6,.5,1),background .2s,color .2s,box-shadow .2s}
+.btn:hover{border-radius:44% 56% 40% 60% / 48% 62% 38% 52%;transform:scale(1.06,.94)}
+.btn:active{transform:scale(.96,1.04)}
+.btn:focus-visible,.pill:focus-visible,.fab:focus-visible{outline:2px solid var(--acc);outline-offset:4px}
+.btn.dk{background:var(--ink);color:var(--paper)}.btn.dk:hover{background:var(--acc);color:var(--ink)}
+.btn.gh{background:transparent;box-shadow:inset 0 0 0 2px currentColor}.btn.gh:hover{background:var(--ink);color:var(--paper);box-shadow:inset 0 0 0 2px var(--ink)}
+.pill{display:inline-flex;align-items:center;gap:7px;border:0;background:transparent;color:var(--ink);padding:8px 15px 9px;border-radius:52% 48% 46% 54% / 60% 52% 48% 40%;font:700 condensed 16px/1 'Bricolage Grotesque',sans-serif;text-transform:none;cursor:pointer;transition:background .2s,color .2s,border-radius .45s cubic-bezier(.3,1.6,.5,1),transform .3s cubic-bezier(.3,1.6,.5,1)}
+.pill:hover{background:#ECEBE5;transform:scale(1.04,.96)}
+.pill.on{background:var(--ink);color:var(--paper);border-radius:46% 54% 58% 42% / 44% 60% 40% 56%}
+.pill.on:hover{background:var(--acc);color:var(--ink)}
+.fab{width:46px;height:46px;border:2px solid var(--ink);background:var(--paper);display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;border-radius:56% 44% 50% 50% / 52% 58% 42% 48%;transition:border-radius .5s cubic-bezier(.3,1.6,.5,1),transform .35s cubic-bezier(.3,1.6,.5,1),background .2s}
+.fab:hover{background:var(--acc);border-radius:44% 56% 58% 42% / 60% 42% 58% 40%;transform:scale(1.08,.94)}
+
+
+/* ---------- footer común: tres pegatinas (mismo tamaño en todas) ---------- */
+.dfoot{display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:nowrap;padding:40px 24px 48px;background:#fff}
+.dfoot a{text-decoration:none;flex:none;transition:transform .5s cubic-bezier(.3,1.5,.5,1)}
+.d-big{display:flex;align-items:center;gap:8px;background:#0B0B0B;border-radius:10px;padding:10px 14px;transform:rotate(-6deg)}
+.d-big:hover{transform:rotate(-1deg) scale(1.06)}
+.d-lg{display:block;width:92px;aspect-ratio:1200/274;background:#fff;-webkit-mask:url(../assets/logo-disto.png) center/contain no-repeat;mask:url(../assets/logo-disto.png) center/contain no-repeat}
+.d-big svg{width:20px;height:auto}
+.d-circ{display:grid;place-items:center;width:50px;aspect-ratio:1;border-radius:50%;background:#0B0B0B;transform:rotate(6deg)}
+.d-circ svg{width:46%;height:46%}
+.d-circ:hover{transform:rotate(-8deg) scale(1.08)}
+.d-mail{background:#0B0B0B;color:#fff;border-radius:10px;padding:10px 13px;font:600 13px/1 'Bricolage Grotesque',sans-serif;transform:rotate(-3deg)}
+.d-mail:hover{transform:rotate(3deg) scale(1.06)}
+.dfoot a:focus-visible{outline:2px solid var(--acc,#FF5A1F);outline-offset:5px}
+.dfoot.mini{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:45;padding:0;background:none}
+.dfoot.home{position:absolute;left:5620px;top:0;bottom:0;width:560px;padding:0;background:none;transform:scale(1.2);transform-origin:50% 50%}
+/* ---------- fabs, barra, tema ---------- */
+#fabs{position:fixed;right:max(16px,env(safe-area-inset-right));top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px;z-index:40}
+#bar{position:fixed;bottom:calc(8px + env(safe-area-inset-bottom,0px));height:8px;border-radius:99px;background:#D4D4D0;z-index:40}
+#thumb{position:relative;height:100%;border-radius:99px;background:var(--ink)}
+html.dark{background:#191917}
+html.dark #sb,html.dark #pg{filter:invert(1) hue-rotate(180deg)}
+html.dark #sb img,html.dark #pg img{filter:invert(1) hue-rotate(180deg)}
+html.dark #sb img.lg{filter:none}
+html.dark #bar{background:#444}html.dark #thumb{background:var(--acc)}
+
+/* ---------- pieza común: marco (sleeve) ---------- */
+.fr{background:#fff;border:1px solid var(--line);padding:10px;position:relative}
+.cap{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:10px 2px 0}
+.cap b{font:800 condensed 22px/1.1 'Bricolage Grotesque',sans-serif}
+.cap span{font:11px 'Azeret Mono',monospace;color:var(--mute);letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+.bc{height:14px;opacity:.5;background:repeating-linear-gradient(90deg,#444 0 2px,transparent 2px 4px,#444 4px 5px,transparent 5px 8px)}
+
+/* ---------- reproductor falso (vídeo) ---------- */
+.vid{position:relative;overflow:hidden;background:#0B0B0B;cursor:pointer}
+.vid>img{width:100%;height:100%;object-fit:cover;opacity:.82;transition:opacity .3s,transform .6s}
+.vid:hover>img{opacity:1;transform:scale(1.03)}
+.play{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;border:2px solid var(--ink);background:#E30B0B;display:grid;place-items:center;transition:.2s;padding:0;cursor:pointer}
+.vid:hover .play{transform:scale(1.1) rotate(-8deg)}
+.play svg{width:28px;height:28px}.play .pa{display:none}
+.vid.playing .play .pl{display:none}.vid.playing .play .pa{display:block}
+.vid.playing .play{opacity:0;transition:opacity .4s .6s}.vid.playing:hover .play{opacity:1;transition:.2s}
+.vid .prog{position:absolute;left:0;bottom:0;height:5px;width:0;background:var(--acc)}
+.vid.playing .prog{animation:prog 24s linear forwards}
+@keyframes prog{to{width:100%}}
+.vid .rec{position:absolute;left:12px;top:12px;background:#fff;border:1px solid var(--ink);padding:3px 9px;font:10px 'Azeret Mono',monospace;text-transform:uppercase;display:flex;gap:7px;align-items:center;color:var(--ink)}
+.vid .rec i{width:8px;height:8px;border-radius:50%;background:#E30B0B}
+.vid.playing .rec i{animation:bl 1s steps(2) infinite}@keyframes bl{50%{opacity:.15}}
+.vid .ctl{position:absolute;left:12px;bottom:16px;background:#fff;border:1px solid var(--ink);padding:5px 9px;display:flex;gap:8px;align-items:center}
+.vid .ctl i{width:10px;height:10px;border-radius:50%;border:1.5px solid var(--ink)}.vid .ctl i:first-child{background:var(--ink)}
+
+/* ---------- barra inferior oscura ---------- */
+.foot{background:#0B0B0B;color:#FAFAF7;padding:16px 40px;display:flex;justify-content:space-between;align-items:center;font:11px 'Azeret Mono',monospace;letter-spacing:.08em;text-transform:uppercase}
+.foot a:hover{color:var(--acc)}.foot .dots{display:flex;gap:7px}.foot .dots i{width:5px;height:5px;border-radius:50%;background:#6C6A64}.foot .dots i:first-child{background:var(--acc)}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:48px 40px;border-top:1.5px solid var(--ink)}
+.cta h2{font-size:clamp(36px,4vw,64px)}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* el menú lateral se mantiene fijo a la izquierda en cualquier tamaño, como en Inicio */
+@media(max-width:900px){.foot{padding:16px 20px}.cta{padding:32px 20px}}
+
+
+/* desarrollo: vídeos reales */.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:4;background:#000}.vid.on .play,.vid.on .prog{display:none}.yt{display:inline-block;margin-top:6px;font:600 13px/1 "Bricolage Grotesque",sans-serif;color:var(--ink,#0B0B0B);text-decoration:none;border-bottom:1.5px solid var(--acc,#FF5A1F);padding-bottom:2px}.yt:hover{color:var(--acc,#FF5A1F)}
+
+/* =========================================================================
+   IA · RESPONSIVE MÓVIL (generado con IA y ajustado a mano)
+   Problema: en móvil vertical el menú lateral, escalado por la altura,
+   ocupaba casi todo el ancho y el contenido no se veía.
+   Solución: por debajo de 760px el menú pasa a ser un panel que se abre
+   con el botón "Menú" (js/disto.js añade .is-mobile y .menu-open a <html>).
+   ========================================================================= */
+.is-mobile #sb{transform:translateX(-110%) scale(var(--sbs,1));transition:transform .4s cubic-bezier(.3,1.2,.5,1),visibility 0s .4s;visibility:hidden;z-index:80;box-shadow:none}
+.is-mobile.menu-open #sb{transform:translateX(0) scale(var(--sbs,1));visibility:visible;transition:transform .4s cubic-bezier(.3,1.2,.5,1)}
+.is-mobile #mbtn{display:inline-flex;position:fixed;z-index:90;top:max(12px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right));box-shadow:0 6px 18px rgba(11,11,11,.18)}
+.is-mobile #mveil{display:block;position:fixed;inset:0;z-index:75;background:rgba(11,11,11,.45);backdrop-filter:blur(2px)}
+.is-mobile #mveil[hidden]{display:none}
+.mb-ico{display:flex;flex-direction:column;gap:3px;width:16px}
+.mb-ico i{display:block;height:2px;background:currentColor;border-radius:2px;transition:transform .3s,opacity .2s}
+.menu-open .mb-ico i:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.menu-open .mb-ico i:nth-child(2){opacity:0}
+.menu-open .mb-ico i:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+.is-mobile #fabs{top:auto;bottom:calc(28px + env(safe-area-inset-bottom,0px));transform:none;flex-direction:row}
+.is-mobile .fab{width:40px;height:40px}
+html.dark.is-mobile #mbtn{background:var(--acc);color:var(--ink)}
+@media(max-width:760px){
+  .dfoot{flex-wrap:wrap;gap:14px;padding:32px 16px 96px}
+  .cta{padding:28px 16px}
+  .foot{padding:14px 16px;flex-wrap:wrap;gap:10px}
+  .btn{font-size:17px;padding:13px 22px 12px}
+}
+/* IA · móvil: en las páginas con scroll el contenido empieza debajo del botón "Menú"
+   y el pie deja sitio a los botones flotantes */
+.is-mobile body:not([data-noscroll]):not([data-hscroll]) #pg{padding-top:60px}

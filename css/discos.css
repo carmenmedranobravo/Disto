@@ -1,0 +1,69 @@
+/* Origen: Generado con IA (carrusel 3D). Bloque responsive de móvil añadido con IA en la PEC 06.
+   Revisado por Carmen: [pendiente · anota aquí lo que cambies a mano] */
+/* Disto · discos · estilos propios de la página */
+html,body{overflow:hidden;height:100%}
+#pg{height:100vh;overflow:hidden}
+.stage{position:absolute;inset:0;perspective:1800px;perspective-origin:80% 24%;overflow:hidden}
+#cvs{position:absolute;inset:0;transform-style:preserve-3d}
+.it{position:absolute;left:0;top:44%;width:clamp(170px,19vw,370px);aspect-ratio:1;background:#E4E4E0;cursor:pointer;box-shadow:0 22px 44px rgba(11,11,11,.18)}
+.it img{width:100%;height:100%;object-fit:cover}
+.it::after{content:'';position:absolute;inset:0;background:var(--paper);opacity:var(--f,0);transition:opacity .7s;pointer-events:none}
+.it.cur{box-shadow:0 30px 56px rgba(11,11,11,.3)}
+
+/* cabecera */
+.dh{position:absolute;top:22px;left:32px;right:var(--gr);display:flex;justify-content:space-between;align-items:center;z-index:40}
+.dh .l{display:flex;align-items:center;gap:10px}.dh .l i{width:18px;height:3px;background:var(--ink)}
+.dh .c{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:block;width:92px;transition:transform .45s cubic-bezier(.3,1.6,.5,1)}
+.dh .c img{width:100%;height:auto;display:block}
+.dh .c:hover{transform:translate(-50%,-50%) scale(1.08,.92)}
+html.dark #pg .dh .c img{filter:none}
+.dh .r{display:flex;gap:26px}.dh .r a{display:flex;align-items:center;gap:9px}
+.dh .r i{width:15px;height:15px;border:1.5px solid var(--ink);border-radius:50%;transition:.2s}
+.dh .r a:hover{color:var(--acc)}.dh .r a:hover i{background:var(--acc);border-color:var(--acc)}
+
+/* bloque de título */
+.ttl{position:absolute;left:32px;top:92px;display:flex;gap:16px;align-items:flex-start;z-index:40}
+.rad{flex:none;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--ink);display:grid;place-items:center;margin-top:6px}
+.rad i{width:20px;height:20px;border-radius:50%;background:var(--ink);transition:background .3s}
+.ttl h1{font-size:clamp(40px,4.4vw,68px)}
+.ttl p{margin-top:8px;font:12px 'Azeret Mono',monospace;color:var(--ink);letter-spacing:.04em}
+.ttl .lb{margin-top:4px}
+
+/* info del disco actual */
+.info{position:absolute;right:calc(var(--gr) + 12px);bottom:104px;text-align:right;z-index:40;display:flex;flex-direction:column;gap:8px;align-items:flex-end;max-width:min(460px,40vw)}
+.info h2{font-size:clamp(40px,5vw,78px);line-height:.95;transition:opacity .25s}
+.info p{font:12px 'Azeret Mono',monospace;color:var(--mute)}
+.goo{display:block;width:clamp(230px,21vw,310px);margin-top:4px;margin-right:-8px;color:var(--ink);transition:color .2s,transform .45s cubic-bezier(.3,1.6,.5,1)}
+.goo svg{display:block;width:100%;height:auto;overflow:visible}
+.goo text{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-stretch:100%}
+.goo:hover,.goo:focus-visible{color:var(--acc);transform:scale(1.05,.95) rotate(-2deg);outline:none}
+.goo:active{transform:scale(.96,1.04)}
+#cnt{font:12px 'Azeret Mono',monospace;letter-spacing:.1em}
+
+/* píldoras inferiores */
+.dn{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);display:flex;gap:2px;background:var(--paper);border:1.5px solid var(--ink);padding:5px;border-radius:99px;z-index:50}
+.dn .pill{border-color:transparent;padding:8px 16px}.dn .pill:hover{border-color:var(--acc)}
+.dn .pill.on{border-color:var(--ink)}
+
+/* casilla inferior izquierda */
+.chk{position:absolute;left:32px;bottom:34px;z-index:40;display:flex;align-items:center;gap:10px;cursor:pointer;font:11px 'Azeret Mono',monospace;letter-spacing:.08em;text-transform:uppercase}
+.chk input{appearance:none;width:15px;height:15px;border:1.5px solid var(--ink);background:var(--paper);margin:0;cursor:pointer;display:grid;place-items:center}
+.chk input:checked{background:var(--acc)}.chk input:checked::after{content:'';width:7px;height:7px;background:var(--ink)}
+.chk:hover{color:var(--acc)}
+
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* IA · responsive de Discos (móvil): cabecera a la izquierda, ficha más estrecha
+   y pie reducido para que no choque con los botones flotantes */
+@media(max-width:760px){
+  .dh{left:16px;right:16px;top:16px}
+  .dh .l{display:none}
+  .dh .c{position:static;transform:none;width:84px}
+  .dh .c:hover{transform:scale(1.08,.92)}
+  .it{top:30%;width:min(54vw,240px)}
+  .info{right:16px;bottom:92px;max-width:78vw}
+  .info h2{font-size:clamp(34px,10vw,48px)}
+  .goo{width:200px}
+  .dfoot.mini{left:16px;transform:none;bottom:28px}
+  .dfoot.mini .d-mail{display:none}
+}
