@@ -15,9 +15,9 @@
   function clave(d){return d.img.split('/').pop().replace(/\.[a-z]+$/,'')}
   var P=window.DISTO_VIDEO_PORTADAS,covers=P?P.map(function(k){return DR.discs.filter(function(d){return clave(d)===k})[0]}).filter(Boolean):DR.discs.slice(),vids=(window.DISTO_VIDEOS||[]).slice();
   function vTile(v){
-    var poster=v.p||(v.d?'assets/discos/'+v.d+'.jpg':''),href=v.d?'disco.html?d='+v.d:v.src;
+    var poster='',href=v.d?'disco.html?d='+v.d:v.src;
     return '<figure class="t" data-c="Vídeo"><a class="vid local" href="'+href+'" aria-label="'+DR.esc(v.t+' · '+v.a)+'">'
-      +'<video src="'+v.src+'"'+(poster?' poster="'+poster+'"':'')+' autoplay muted loop playsinline preload="metadata"></video>'
+      +'<video src="'+v.src+'"'+(poster?' poster="'+poster+'"':'')+' autoplay muted loop playsinline preload="auto"></video>'
       +'<span class="tag">Vídeo</span></a><div class="cap"><b>'+DR.esc(v.t)+'</b><span>'+DR.esc(v.a)+'</span></div></figure>'}
   function cTile(d,sq){
     return '<figure class="t" data-c="Portada"><a class="st'+(sq?' sq':'')+'" href="disco.html?d='+clave(d)+'">'
@@ -25,6 +25,9 @@
       +'<div class="cap"><b>'+DR.esc(d.t)+'</b><span>'+DR.esc(d.a)+' · '+DR.esc(d.ty)+', '+DR.esc(String(d.dt).slice(-4))+'</span></div></figure>'}
   function vRow(){
     if(vids.length>=2)return '<div class="row r2">'+vTile(vids.shift())+vTile(vids.shift())+'</div>';
+    /* IA · fase 49: si al último vídeo solo le queda una portada (o ninguna), va a la izquierda y la portada a la derecha */
+    if(vids.length===1&&covers.length<2){var c=covers.shift()||window.DR.discs[window.DR.discs.length-1];
+      return '<div class="row r2v">'+vTile(vids.shift())+cTile(c,true)+'</div>'}
     if(vids.length===1){var a=covers.shift(),b=covers.shift(),h='<div class="row rm">';
       h+=(a?cTile(a,true):'<span></span>')+vTile(vids.shift())+(b?cTile(b,true):'<span></span>');return h+'</div>'}
     return ''}

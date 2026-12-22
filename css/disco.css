@@ -62,3 +62,5 @@
 .fi-nav a span{font:800 condensed 22px/1 'Bricolage Grotesque',sans-serif;font-stretch:75%;text-transform:uppercase;letter-spacing:0;overflow-wrap:anywhere}
 .fi-nav #fn{text-align:right;align-items:flex-end}
 .fi-nav a:hover small,.fi-nav a:hover span{color:var(--acc)}
+/* IA · fase 59: sin naranja pegado tras tocar en móvil */
+@media (hover:none){.pillb:hover{background:var(--ink)}.pillb.alt:hover{background:var(--acc)}.pillb:active{background:var(--acc)}}

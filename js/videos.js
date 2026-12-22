@@ -17,9 +17,12 @@ window.DISTO_VIDEOS = [
      p: (opcional) imagen que se ve mientras carga */
   { src: 'assets/video/judeline-inri.mp4', t: 'INRI', a: 'Judeline', d: 'judeline' },
   { src: 'assets/video/cruzzi-foxy-eyes.mp4', t: 'Foxy Eyes', a: 'Cruzzi', p: 'assets/discos/cruzzi-mc.jpg' },
-  { src: 'assets/video/boncalso-200kmh.mp4', t: '200 km/h', a: 'Bon Calso', p: 'assets/discos/boncalso-hs.jpg' }
+  { src: 'assets/video/boncalso-200kmh.mp4', t: '200 km/h', a: 'Bon Calso', p: 'assets/discos/boncalso-hs.jpg' },
+  /* IA · fase 52 */
+  { src: 'assets/video/nicomiseria-tu-ex.mp4', t: 'TU EX', a: 'Nico Miseria & Simona' },
+  { src: 'assets/video/boncalso-sin-un-plan.mp4', t: 'Sin Un Plan', a: 'Bon Calso' }
 ];
 
 /* IA · fase 28: portadas que salen en Vídeo (no todo el catálogo).
    Cada una es el nombre de su portada en assets/discos/ sin .jpg; cambia o quita las que quieras. */
-window.DISTO_VIDEO_PORTADAS = ['rusowsky-d', 'latinmafia-9m50h', 'barryb-imc', 'cruzzi-ccv', 'dvalentino-rr', 'raphielchoo-s'];
+window.DISTO_VIDEO_PORTADAS = ['rusowsky-d', 'latinmafia-9m50h', 'barryb-imc', 'cruzzi-ccv', 'dvalentino-rr', 'raphielchoo-s', 'della-lpod', 'barryb-f', 'carolinadurante-eltuav'];

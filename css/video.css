@@ -107,3 +107,8 @@
 .is-mobile .rows .t{min-width:0}
 .is-mobile .rows .t[data-c="Vídeo"]{grid-column:1 / -1}
 .is-mobile .t .cap span{white-space:normal;overflow-wrap:anywhere}
+
+/* IA · fase 49: última fila con el vídeo a la izquierda y una portada a la derecha */
+.r2v{grid-template-columns:62fr 38fr;align-items:start}
+.r2v .st.sq{height:auto;aspect-ratio:1}
+@media(max-width:900px){.r2v{grid-template-columns:1fr}}

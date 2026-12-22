@@ -337,3 +337,72 @@ Cada cambio nuevo se añade al final de la fase en la que estés (o en una fase 
 - ✅ **Carmen:** añadió las portadas de Fortuna (Barry B), Elige tu propia aventura (Carolina Durante), Lágrimas pa otro día (Dellafuente) y Cowboys de la A3 (Arde Bogotá).
 - ✅ Catálogo (ahora 32) y fichas con datos buscados: lahiguera.net (FORTUNA KID, Elige tu propia aventura, Cowboys de la A3) y Highxtar (Lágrimas pa otro día). «Fortuna» es el disco FORTUNA KID (6 nov 2026); «Fortuna» es su primera canción.
 - ⚠️ En Del mes, el candidato FORTUNA KID usa la portada del cuadro de colores (portada-05, elegida en el wireframe); la portada real es la del trébol que pasó Carmen. Pendiente de que ella decida si se cambia.
+- ✅ Del mes: el candidato FORTUNA KID ya usa la portada real del trébol (assets/discos/barryb-f.jpg).
+
+## Fase 49 · Última fila de Vídeo y vídeos sin carátula de espera (22 dic 2026)
+
+- ✅ **Carmen:** el último vídeo (200 km/h) salía solo y centrado; ahora va a la izquierda con la portada de Lágrimas pa otro día a la derecha (fila .r2v).
+- ✅ Los vídeos enseñaban un instante la portada de Daisy (era la imagen de espera, poster). Quitada en todos los vídeos de Vídeo, del inicio y de Del mes: ahora cargan directamente el vídeo.
+
+## Fase 50 · La distorsión del logo es un golpe corto (22 dic 2026)
+
+- ✅ **Carmen:** la distorsión del logo tiene que pasar una vez al hacer scroll y luego quedarse normal.
+- ✅ Ahora se dispara UNA sola vez por visita, cuando vuelve el blanco tras el fundido a negro, y dura 1,4 s aunque no se siga haciendo scroll: entra de golpe y se apaga suave. Después el logo queda normal, también si se vuelve atrás. Más fuerte que antes (copias de color más separadas y ondulación rápida), como un fallo de señal.
+
+## Fase 51 · «Escuchar el disco» de Del mes a Spotify (22 dic 2026)
+
+- ✅ El botón de 9 months & 50 hours lleva a Spotify (antes a Deezer), con la misma búsqueda que su ficha; no se encontró el enlace directo del álbum.
+
+## Fase 52 · Música de fondo, botón de silenciar y dos vídeos más (22 dic 2026)
+
+- ✅ **Carmen:** música de fondo bajita y un botón de silenciar junto a los de tema y subir; añadió dos vídeos y un audio a media/.
+- ✅ Música: «Sin Un Plan» de Bon Calso (assets/audio/sin-un-plan.m4a, AAC normalizado a -24 LUFS para que suene bajo también en iPhone). js/disto.js la pone en bucle a volumen 0,35 en todas las páginas; si el navegador bloquea que arranque sola, empieza con el primer clic, toque o tecla. Guarda por dónde iba (sessionStorage) y si está silenciada (localStorage).
+- ✅ Botón #mu en #fabs, el primero, con altavoz con ondas (suena) o con aspa (silenciada) y etiqueta accesible.
+- ✅ Vídeo: TU EX (Nico Miseria & Simona) y Sin Un Plan (Bon Calso), copias ligeras en assets/video/ (2 y 11 MB). Dos portadas más (FORTUNA KID, Elige tu propia aventura) para que la cuadrícula no deje huecos.
+- ✅ Originales en .gitignore.
+
+## Fase 53 · Estrella nueva en el menú y página activa como el logo (22 dic 2026)
+
+- ✅ **Carmen:** cambiar la estrella del cartel del menú por la suya (roja) y poner la página activa en negro con letra como la del logo.
+- ✅ assets/estrella-header.png: recortada de su JPG, sin fondo y con la estrella blanca de dentro transparente. Sustituye al ✦ naranja; sigue desapareciendo al pasar por un enlace para dejar ver la palabra.
+- ✅ Página activa: Bricolage Grotesque 800 condensada, mayúsculas, en negro (blanco en modo oscuro) y con un filtro SVG «gelatina» (#navGoo, creado en js/disto.js) que redondea las letras como el logo.
+
+## Fase 54 · Corrección: la letra tipo logo va en la palabra del cartel (22 dic 2026)
+
+- ✅ **Carmen:** se refería a la palabra que sale en el cartel del edificio al pasar el ratón, no a los enlaces. Los enlaces vuelven a su letra; la página activa solo en negro y negrita.
+- ✅ #wt span en negro, sin multiply y con el filtro #navGoo (más fuerte, pensado para letra grande). En modo oscuro el cartel sigue siendo claro, así que la palabra sigue saliendo negra.
+
+## Fase 55 · Rojo de la estrella al pasar el ratón y cartel con su letra (22 dic 2026)
+
+- ✅ **Carmen:** el naranja de los enlaces al pasar el ratón, al rojo de la estrella; la palabra del cartel con la letra de antes pero en negro.
+- ✅ .nv:hover en #9B111E (en modo oscuro, al invertirse el menú, sale un rojo más claro que se lee bien). #wt span sin el filtro, condensada como antes y en negro.
+
+## Fase 56 · Menú: negrita al pasar el ratón y en la página actual (22 dic 2026)
+
+- ✅ **Carmen:** al pasar el ratón, en vez de cambiar de color, negrita; y la página visitada queda marcada en negrita.
+- ✅ .nv:hover sin color, solo font-weight 700. La página activa ya iba en negro y negrita; en la ficha de un disco (disco.html) se marca «Discos».
+
+## Fase 57 · La música de fondo pasa a ser neo roneo (22 dic 2026)
+
+- ✅ **Carmen:** cambiar el audio por neo roneo (media/neo-roneo.webm).
+- ✅ assets/audio/neo-roneo.m4a (AAC, normalizado a -24 LUFS, 2,7 MB). Mismo volumen, bucle y botón. Clave nueva en sessionStorage (drMusicaNeoT) para que empiece desde el principio y no donde iba la anterior. Quitada la copia de Sin Un Plan; su original en media/ sigue ahí y el vídeo de Sin Un Plan sigue en Vídeo.
+
+## Fase 58 · Candidatos de Del mes (22 dic 2026)
+
+- ✅ **Carmen:** las portadas de los candidatos no correspondían a su texto (Daisy llevaba la de Supernova y Moonlight922 la de Cáncer). Nuevos candidatos: Siempre (Agorazein), FORTUNA KID (Barry B, con «Nuevo») y Más Cara (Bad Gyal), con datos del catálogo; cada uno abre su ficha.
+
+## Fase 59 · Botones sin naranja pegado en el móvil (22 dic 2026)
+
+- ✅ **Carmen:** en el móvil los botones se quedaban naranjas después de tocarlos. Era el :hover, que en pantallas táctiles se queda activo. Con @media (hover:none) vuelven a su aspecto normal y el naranja solo destella al pulsar (:active). Afecta a los flotantes, «Menú», los botones de Del mes y los de la ficha. En ordenador, igual que antes; el foco con teclado sigue marcado.
+
+## Fase 60 · Estrella del menú en naranja (22 dic 2026)
+
+- ✅ **Carmen:** la estrella del cartel, en el naranja del hover de los botones (#FF5A1F, var(--acc)). Misma forma y posición; se ha recoloreado assets/estrella-header.png.
+
+## Fase 61 · Barra de scroll solo en el inicio (22 dic 2026)
+
+- ✅ **Carmen:** la línea de progreso del scroll solo en el home. Quitado #bar de Discos, ficha, Galería, Vídeo y Del mes; js/disto.js ya no falla si no existe. El carrusel de Discos no dependía de ella.
+
+## Fase 62 · Sin línea de scroll en toda la web (22 dic 2026)
+
+- ✅ **Carmen:** quitar también la línea del inicio. Fuera #bar/#thumb del HTML, sus reglas de css/disto.css y el código de js/disto.js. En js/inicio.js la función de scroll (ahora alScroll) sigue moviendo la intro y escondiendo el logo al final.

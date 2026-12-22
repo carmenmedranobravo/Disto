@@ -27,7 +27,8 @@ img{display:block}
 .sb-logo img{width:100%;height:auto}
 .sb-sub{margin-top:12px}
 .sb-nav{margin-top:28px;line-height:2.1;font-size:14px;display:flex;flex-direction:column;align-items:center}
-.sb-nav a[aria-current="page"]{color:var(--acc)}
+/* IA · fase 54: página activa del menú en negro y en negrita, con su letra de siempre */
+.sb-nav a[aria-current="page"]{color:var(--ink);font-weight:700}
 .sb-hint{margin-top:32px;color:#8A8A86}
 #wall{position:relative;width:100%;height:440px;margin:8px 0;overflow:hidden}
 #wall img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
@@ -37,6 +38,7 @@ img{display:block}
 .sb-soc{margin-top:22px;border-top:1px solid #E4E4E0;padding-top:14px}
 .nv{cursor:pointer}.nv:hover,.nv:focus-visible{color:var(--acc);outline:none}
 #wt{position:absolute;left:120px;top:88px;width:130px;height:278px;display:flex;align-items:center;justify-content:center;transform:skewY(4deg);pointer-events:none}
+#wt .wt-star{position:absolute;width:118px;height:auto;transform:rotate(-8deg);transition:opacity .18s}
 #wt span{writing-mode:vertical-rl;font:800 condensed 76px/1 'Bricolage Grotesque',sans-serif;color:var(--acc);mix-blend-mode:multiply;white-space:nowrap;transition:opacity .18s}
 #mbtn,#mveil{display:none}
 
@@ -76,13 +78,10 @@ img{display:block}
 .dfoot.home{position:absolute;left:5620px;top:0;bottom:0;width:560px;padding:0;background:none;transform:scale(1.2);transform-origin:50% 50%}
 /* ---------- fabs, barra, tema ---------- */
 #fabs{position:fixed;right:max(16px,env(safe-area-inset-right));top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px;z-index:40}
-#bar{position:fixed;bottom:calc(8px + env(safe-area-inset-bottom,0px));height:8px;border-radius:99px;background:#D4D4D0;z-index:40}
-#thumb{position:relative;height:100%;border-radius:99px;background:var(--ink)}
 html.dark{background:#191917}
 html.dark #sb,html.dark #pg{filter:invert(1) hue-rotate(180deg)}
 html.dark #sb img,html.dark #pg img{filter:invert(1) hue-rotate(180deg)}
 html.dark #sb img.lg{filter:none}
-html.dark #bar{background:#444}html.dark #thumb{background:var(--acc)}
 
 /* ---------- pieza común: marco (sleeve) ---------- */
 .fr{background:#fff;border:1px solid var(--line);padding:10px;position:relative}
@@ -188,3 +187,20 @@ html.dark #mlogo img{filter:invert(1)}
 #mtop{display:none}
 .is-mobile body:not([data-noscroll]):not([data-hscroll]) #mtop{box-shadow:0 1px 0 var(--line),0 -200px 0 0 var(--paper)}
 html.dark.is-mobile body:not([data-noscroll]):not([data-hscroll]) #mtop{box-shadow:0 1px 0 #333,0 -200px 0 0 #000}
+
+
+/* IA · fase 55: la palabra del cartel, con su letra condensada de siempre pero en negro (en oscuro #sb se invierte: el blanco sale negro) */
+#wt span{color:var(--ink);mix-blend-mode:normal}
+/* IA · fase 56: al pasar el ratón el enlace no cambia de color, solo se pone en negrita */
+.nv:hover,.nv:focus-visible{color:inherit;font-weight:700}
+html.dark #wt span{color:#fff}
+/* IA · fase 59: en pantallas táctiles el :hover se queda «pegado» tras tocar. Ahí el botón vuelve a su aspecto
+   normal y el naranja solo destella mientras el dedo está encima (:active). En ordenador no cambia nada. */
+@media (hover:none){
+  .fab:hover{background:var(--paper);border-radius:56% 44% 50% 50% / 52% 58% 42% 48%;transform:none}
+  .btn.dk:hover{background:var(--ink);color:var(--paper)}
+  html.dark.is-mobile #mbtn:hover{background:#fff;color:#0B0B0B}
+  .pill.on:hover{background:var(--ink);color:var(--paper)}
+  .fab:active,.btn.dk:active,.pill.on:active,html.dark.is-mobile #mbtn:active{background:var(--acc);color:var(--ink);transition-duration:.05s}
+  .fab:active{transform:scale(1.08,.94)}
+}

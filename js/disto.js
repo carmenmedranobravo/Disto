@@ -4,7 +4,7 @@
    - escala del menú lateral según la altura de la ventana
    - IA · menú desplegable en móvil (interacción principal pedida en la PEC)
    - tema claro / oscuro (se recuerda entre páginas)
-   - barra de progreso de scroll, botón "subir"
+   - botón "subir"
    - palabra vertical sobre la imagen del menú
    - vídeos de YouTube que se cargan al pulsar
    ========================================================================= */
@@ -26,14 +26,14 @@
 
   /* ---------- página actual en el menú ---------- */
   var file = location.pathname.split('/').pop() || 'index.html';
+  /* IA · fase 56: la ficha de un disco cuenta como Discos en el menú */
+  if (file === 'disco.html') file = 'discos.html';
   document.querySelectorAll('#sb .nv').forEach(function (a) {
     if (a.getAttribute('href') === file) a.setAttribute('aria-current', 'page');
   });
 
   /* ---------- elementos comunes ---------- */
   var sb = document.getElementById('sb');
-  var bar = document.getElementById('bar');
-  var thumb = document.getElementById('thumb');
   var mbtn = document.getElementById('mbtn');
   var veil = document.getElementById('mveil');
   var noscroll = body.hasAttribute('data-noscroll');
@@ -46,15 +46,7 @@
   var mq = matchMedia('(max-width: 760px), (max-height: 500px) and (max-width: 1000px), (max-width: 1100px) and (orientation: portrait)');
   DR.isMobile = function () { return mq.matches; };
 
-  function updBar() {
-    if (hscroll) return;
-    if (noscroll) { bar.style.display = 'none'; return; }
-    var max = root.scrollHeight - innerHeight;
-    var r = Math.min(1, innerHeight / root.scrollHeight);
-    thumb.style.width = (r * 100) + '%';
-    thumb.style.left = ((max > 0 ? scrollY / max : 0) * (100 - r * 100)) + '%';
-  }
-  DR.updBar = updBar;
+  /* IA · fase 62: la línea de progreso del scroll se ha quitado de toda la web */
 
   function fit() {
     var mobile = mq.matches;
@@ -72,9 +64,6 @@
     sb.style.transform = 'scale(' + s + ')';
     root.style.setProperty('--sw', w + 'px');
     root.style.setProperty('--sbs', s);
-    bar.style.left = (w + 24) + 'px';
-    bar.style.right = mobile ? '84px' : '24px';
-    updBar();
     document.dispatchEvent(new Event('dr:fit'));
   }
 
@@ -104,7 +93,6 @@
   DR.closeMenu = closeMenu;
 
   addEventListener('resize', fit);
-  addEventListener('scroll', updBar, { passive: true });
   fit();
 
   /* ---------- tema claro / oscuro ---------- */
@@ -117,15 +105,74 @@
   });
   syncTheme();
 
+  /* ---------- IA · fase 52: música de fondo ("Sin Un Plan", Bon Calso) ----------
+     Suena bajita y en bucle en toda la web. Si el navegador no deja que arranque sola,
+     empieza con el primer clic, toque o tecla. Al cambiar de página sigue por donde iba
+     y recuerda si estaba silenciada. El archivo ya está bajado de volumen (en iPhone
+     el volumen no se puede cambiar desde JavaScript). */
+  var ICON_ON = '<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="none" stroke="#0B0B0B" stroke-width="2" stroke-linejoin="round"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="#0B0B0B" stroke-width="2" stroke-linecap="round"/></svg>';
+  var ICON_OFF = '<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="none" stroke="#0B0B0B" stroke-width="2" stroke-linejoin="round"/><path d="M16 9l6 6M22 9l-6 6" fill="none" stroke="#0B0B0B" stroke-width="2" stroke-linecap="round"/></svg>';
+  var musica = new Audio('assets/audio/neo-roneo.m4a');
+  musica.loop = true; musica.volume = 0.35; musica.preload = 'auto';
+  var callada = false;
+  try { callada = localStorage.drMute === '1'; } catch (e) {}
+  try { var tGuardado = parseFloat(sessionStorage.drMusicaNeoT); if (tGuardado > 0) musica.currentTime = tGuardado; } catch (e) {}
+  var mu = document.createElement('button');
+  mu.className = 'fab'; mu.id = 'mu';
+  var fabs = document.getElementById('fabs');
+  if (fabs) fabs.insertBefore(mu, fabs.firstChild);
+  function pintaMu() {
+    var suena = !callada && !musica.paused;
+    mu.innerHTML = suena ? ICON_ON : ICON_OFF;
+    mu.setAttribute('aria-label', suena ? 'Silenciar la música' : 'Activar la música');
+    mu.setAttribute('aria-pressed', suena ? 'false' : 'true');
+  }
+  function suena() {
+    if (callada) return;
+    var pr = musica.play();
+    if (pr && pr.then) pr.then(pintaMu, function () { pintaMu(); });
+  }
+  function primerGesto(e) {
+    if (e && e.target && e.target.closest && e.target.closest('#mu')) return; /* el botón ya decide */
+    ['pointerdown', 'keydown', 'touchstart'].forEach(function (t) { removeEventListener(t, primerGesto, true); });
+    suena();
+  }
+  ['pointerdown', 'keydown', 'touchstart'].forEach(function (t) { addEventListener(t, primerGesto, true); });
+  mu.addEventListener('click', function () {
+    if (callada || musica.paused) { callada = false; suena(); }
+    else { callada = true; musica.pause(); }
+    try { localStorage.drMute = callada ? '1' : '0'; } catch (e) {}
+    pintaMu();
+  });
+  musica.addEventListener('play', pintaMu);
+  musica.addEventListener('pause', pintaMu);
+  function guardaT() { try { sessionStorage.drMusicaNeoT = String(musica.currentTime || 0); } catch (e) {} }
+  addEventListener('pagehide', guardaT);
+  setInterval(guardaT, 1000);
+  pintaMu();
+  suena();
+
+  /* IA · fase 53-54: filtro «gelatina» como el logo para la palabra del cartel del menú */
+  (function () {
+    var d = document.createElement('div');
+    d.setAttribute('aria-hidden', 'true');
+    d.style.cssText = 'position:absolute;width:0;height:0;overflow:hidden';
+    d.innerHTML = '<svg width="0" height="0"><filter id="navGoo" x="-10%" y="-40%" width="120%" height="180%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="1" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="9" result="d"/><feGaussianBlur in="d" stdDeviation="3"/><feComponentTransfer><feFuncA type="linear" slope="12" intercept="-5"/></feComponentTransfer></filter></svg>';
+    document.body.appendChild(d);
+  })();
+
   /* ---------- subir ---------- */
   document.getElementById('bk').onclick = function () { scrollTo({ top: 0, behavior: 'smooth' }); };
 
   /* ---------- palabra vertical sobre la imagen del menú ---------- */
   var wt = document.querySelector('#wt span');
-  var DEF = '✦';
+  /* IA · fase 53: en reposo se ve la estrella roja de Carmen; al pasar por un enlace, la palabra */
+  var wtS = document.querySelector('#wt .wt-star');
+  var DEF = '';
   function setW(t) {
     if (wt.textContent === t) return;
     wt.style.opacity = 0;
+    if (wtS) wtS.style.opacity = t ? 0 : 1;
     requestAnimationFrame(function () {
       wt.textContent = t;
       wt.style.fontSize = (t.length <= 7 ? 76 : t.length <= 10 ? 56 : 38) + 'px';

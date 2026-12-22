@@ -116,3 +116,5 @@
 .vid-vivo video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 /* IA · fase 44: los vídeos bajan y terminan a la altura del final del tracklist, sin hueco debajo */
 .tl .vs{align-self:end}
+/* IA · fase 59: sin naranja pegado tras tocar en móvil */
+@media (hover:none){.tab a:hover{background:var(--ink);color:#fff;transform:none}.dm .go:hover{background:var(--ink);color:#fff}.tab a:active,.dm .go:active{background:var(--acc);color:var(--ink)}}
