@@ -252,3 +252,17 @@ Cada cambio nuevo se añade al final de la fase en la que estés (o en una fase 
 
 - ✅ **Carmen:** en modo oscuro la franja de arriba de la ficha salía blanca con el logo casi invisible, y el botón Menú era naranja; lo quiere blanco.
 - ✅ La franja superior pasa a negro en modo oscuro (la regla de color oscuro perdía contra la del modo claro por especificidad) y el botón Menú es blanco con texto negro en todas las páginas.
+
+## Fase 34 · Fuera «Inicio» y «Email» de la cabecera (22 dic 2026)
+
+- ✅ **Carmen:** quita los enlaces «Inicio» y «Email» de arriba del menú lateral. El logo ya lleva al inicio y el correo sigue en el pie. Cambiado en las seis páginas.
+
+## Fase 35 · Copyright en el menú (22 dic 2026)
+
+- ✅ **Carmen:** en lugar de «Instagram» y «Bandcamp» al final del menú lateral quiere «© 2026 Disto. All rights reserved.». Cambiado en las seis páginas.
+
+## Fase 36 · Textos de las fichas de Carmen (22 dic 2026)
+
+- ✅ **Carmen:** pasa un PDF («Discos Raros: textos de las fichas») con el texto de los 27 discos: dos párrafos y cinco datos (canciones y duración, salida, artista o miembros, mejor canción con reproducciones en Spotify, escucha también).
+- ✅ Volcados tal cual en `js/fichas.js`. En `js/catalogo.js` se actualizan artista, tipo, fecha y género de cada disco según el PDF (p. ej. Cruzzi, D.Valentino, «Hijos de la Ruina» como artista del Vol. 3, «Fred again.. & LATIN MAFIA», San Jorge el 23 abr 2025) y el orden pasa a ser el del PDF (San Jorge 26, Cicatrices 27). Casanova, que no está en el PDF, queda en el 28 con su texto anterior.
+- Las búsquedas de «Escuchar en YouTube» se rehacen con el nuevo artista y título.

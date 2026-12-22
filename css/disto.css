@@ -170,3 +170,6 @@ html.dark #mlogo img{filter:invert(1)}
 
 /* IA · fase 31: con el menú abierto se esconde el logo de la franja (el menú ya lleva el suyo) */
 .is-mobile.menu-open #mlogo{visibility:hidden}
+
+/* IA · fase 35: el pie del menú lateral lleva el copyright en lugar de Instagram / Bandcamp */
+.sb-copy{justify-content:center;margin-bottom:0;text-align:center;letter-spacing:.04em}

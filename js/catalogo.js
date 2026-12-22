@@ -13,127 +13,127 @@ window.DISTO_CATALOGO = [
     "fb": "assets/discos/agorazein-siempre.jpg",
     "yt": "",
     "url": "https://www.youtube.com/results?search_query=Agorazein+Siempre",
-    "nota": "15 canciones del colectivo madrileño de C. Tangana, Sticky M.A. y Jerv.AGZ. En 2026 cumplió diez años con su primera edición en vinilo."
+    "nota": "Son 15 canciones que funcionan casi como una despedida del grupo antes de que cada uno siguiera su camino."
   },
   {
     "t": "Infancia mal calibrada",
     "a": "Barry B",
     "ty": "EP",
     "dt": "25 sep 2025",
-    "s": "Pop",
+    "s": "Pop rock alternativo",
     "img": "assets/discos/barryb-imc.jpg",
     "fb": "assets/discos/barryb-imc.jpg",
     "yt": "",
     "url": "https://www.youtube.com/results?search_query=Barry+B+Infancia+mal+calibrada",
-    "nota": "El EP entre CHATO y FORTUNA KID."
+    "nota": "En siete canciones vuelve a su infancia para entender qué se torció y qué queda de aquello en el adulto que es hoy."
   },
   {
     "t": "Headshot",
     "a": "Bon Calso",
     "ty": "EP",
     "dt": "22 feb 2023",
-    "s": "Rap",
+    "s": "Trap",
     "img": "assets/discos/boncalso-hs.jpg",
     "fb": "assets/discos/boncalso-hs.jpg",
     "yt": "",
     "url": "https://www.youtube.com/results?search_query=Bon+Calso+Headshot",
-    "nota": "Seis canciones de uno de los nombres de Rimas en Madrid."
+    "nota": "Headshot es un disparo corto: seis canciones en un cuarto de hora."
   },
   {
     "t": "Número 7",
     "a": "Bon Calso",
     "ty": "Álbum",
     "dt": "7 feb 2025",
-    "s": "Rap",
+    "s": "Trap y electrónica",
     "img": "assets/discos/boncalso-ns.jpg",
     "fb": "assets/discos/boncalso-ns.jpg",
     "yt": "",
     "url": "https://www.youtube.com/results?search_query=Bon+Calso+N%C3%BAmero+7",
-    "nota": "15 canciones y casi 50 minutos, todo él solo, sin invitados."
+    "nota": "Es también un disco de amigos: por sus 15 canciones pasan mvrk, Diego 900, L’haine, Juicy BAE, Aleesha, Enry-K, superreservao y Guxo."
   },
   {
     "t": "☉cáncer ↑capricornio ☾virgo",
-    "a": "Cruz Cafuné",
-    "ty": "EP",
-    "dt": "25 jun 2021",
-    "s": "Urbano",
+    "a": "Cruzzi",
+    "ty": "Sencillo de 3 canciones",
+    "dt": "24 jun 2021",
+    "s": "R&B",
     "img": "assets/discos/cruzzi-ccv.jpg",
     "fb": "assets/discos/cruzzi-ccv.jpg",
     "yt": "",
-    "url": "https://www.youtube.com/results?search_query=Cruz+Cafun%C3%A9+%E2%98%89c%C3%A1ncer+%E2%86%91capricornio+%E2%98%BEvirgo",
-    "nota": "Tres canciones que sacó por su cumpleaños: «Nmout 3lik», «Foxy Eyes» y «Este Verano». Su carta natal hecha portada."
+    "url": "https://www.youtube.com/results?search_query=Cruzzi+%E2%98%89c%C3%A1ncer+%E2%86%91capricornio+%E2%98%BEvirgo",
+    "nota": "Son tres canciones y diez minutos, más cerca del R&B que del rap."
   },
   {
     "t": "Maracucho Bueno Muere Chiquito",
-    "a": "Cruz Cafuné",
+    "a": "Cruzzi",
     "ty": "Álbum",
-    "dt": "2018",
-    "s": "Urbano",
+    "dt": "16 mar 2018",
+    "s": "Rap",
     "img": "assets/discos/cruzzi-mc.jpg",
     "fb": "assets/discos/cruzzi-mc.jpg",
     "yt": "",
-    "url": "https://www.youtube.com/results?search_query=Cruz+Cafun%C3%A9+Maracucho+Bueno+Muere+Chiquito",
-    "nota": "El primer álbum del tinerfeño."
+    "url": "https://www.youtube.com/results?search_query=Cruzzi+Maracucho+Bueno+Muere+Chiquito",
+    "nota": "Maracucho es como se llama a la gente de Maracaibo, un guiño a sus raíces venezolanas."
   },
   {
     "t": "La Espalda del Sol",
     "a": "Diego 900",
     "ty": "Álbum",
     "dt": "15 dic 2023",
-    "s": "Rap",
+    "s": "R&B y rap",
     "img": "assets/discos/diego900-leds.jpg",
     "fb": "assets/discos/diego900-leds.jpg",
     "yt": "",
     "url": "https://www.youtube.com/results?search_query=Diego+900+La+Espalda+del+Sol",
-    "nota": "18 canciones del rapero madrileño."
+    "nota": "Son 18 canciones que van del rap al R&B sin prisa, con temas largos y un hilo que las une."
   },
   {
     "t": "For All The Dogs",
     "a": "Drake",
     "ty": "Álbum",
     "dt": "6 oct 2023",
-    "s": "Rap",
+    "s": "Rap y R&B",
     "img": "assets/discos/drake-d.jpg",
     "fb": "assets/discos/drake-d.jpg",
     "yt": "",
     "url": "https://www.youtube.com/results?search_query=Drake+For+All+The+Dogs",
-    "nota": "El octavo álbum de Drake; la cabra de la portada la dibujó su hijo Adonis."
+    "nota": "En casi hora y media junta rap, R&B y desamor, con SZA, J."
   },
   {
     "t": "Rosa&Rojo",
-    "a": "D. Valentino",
+    "a": "D.Valentino",
     "ty": "Álbum",
-    "dt": "2025",
+    "dt": "18 oct 2024",
     "s": "R&B",
     "img": "assets/discos/dvalentino-rr.jpg",
     "fb": "assets/discos/dvalentino-rr.jpg",
     "yt": "",
-    "url": "https://www.youtube.com/results?search_query=D.+Valentino+Rosa%26Rojo",
-    "nota": "Uno de los dos discos de la gira con la que el valenciano llenó La Riviera y el Roig Arena."
+    "url": "https://www.youtube.com/results?search_query=D.Valentino+Rosa%26Rojo",
+    "nota": "Con Rosa&Rojo bajó las revoluciones: melodías más lentas, letras de amor y deseo, y el autotune de siempre."
   },
   {
     "t": "Hijos de la Ruina, Vol. 3",
-    "a": "Natos y Waor",
+    "a": "Hijos de la Ruina",
     "ty": "EP",
     "dt": "13 abr 2021",
     "s": "Rap",
     "img": "assets/discos/hjdlr-vol3.jpg",
     "fb": "assets/discos/hjdlr-vol3.jpg",
     "yt": "",
-    "url": "https://www.youtube.com/results?search_query=Natos+y+Waor+Hijos+de+la+Ruina%2C+Vol.+3",
-    "nota": "Siete canciones; la primera, «Nosotros», con Recycled J."
+    "url": "https://www.youtube.com/results?search_query=Hijos+de+la+Ruina+Hijos+de+la+Ruina%2C+Vol.+3",
+    "nota": "Son siete canciones sobre la noche, los excesos y la amistad, con estribillos pensados para cantarse a gritos en un concierto."
   },
   {
     "t": "9 months & 50 hours",
     "a": "Fred again.. & LATIN MAFIA",
     "ty": "Mixtape",
     "dt": "31 jul 2026",
-    "s": "Electro",
+    "s": "Electrónica y pop",
     "img": "assets/discos/latinmafia-9m50h.jpg",
     "fb": "assets/discos/latinmafia-9m50h.jpg",
     "yt": "mDtud5fLgFQ",
     "url": "https://www.youtube.com/watch?v=mDtud5fLgFQ",
-    "nota": "14 pistas grabadas en dos días en Ciudad de México, en directo y sin parar.",
+    "nota": "Terminaron el mixtape en Ciudad de México, en directo por YouTube, con millones de personas mirando.",
     "mes": true
   },
   {
@@ -141,84 +141,84 @@ window.DISTO_CATALOGO = [
     "a": "LATIN MAFIA",
     "ty": "Álbum",
     "dt": "24 oct 2024",
-    "s": "Pop latino",
+    "s": "Pop alternativo",
     "img": "assets/discos/latinmafia-tldted.jpg",
     "fb": "assets/discos/latinmafia-tldted.jpg",
     "yt": "",
     "url": "https://www.youtube.com/results?search_query=LATIN+MAFIA+Todos+los+d%C3%ADas+todo+el+d%C3%ADa",
-    "nota": "El primer álbum de los hermanos de Monterrey: 11 canciones. «Siento que merezco más» ganó en Premio Lo Nuestro."
+    "nota": "Habla de la ansiedad, la fama y la sensación de no llegar a todo, y salta del pop al flamenco o al punk."
   },
   {
     "t": "La fe que me tengas",
-    "a": "MVRK",
+    "a": "mvrk",
     "ty": "Álbum",
     "dt": "1 feb 2024",
-    "s": "Urbano",
+    "s": "Urbano alternativo",
     "img": "assets/discos/mvrk-lfqmt.jpg",
     "fb": "assets/discos/mvrk-lfqmt.jpg",
     "yt": "",
-    "url": "https://www.youtube.com/results?search_query=MVRK+La+fe+que+me+tengas",
-    "nota": "11 canciones con Sneaky wh."
+    "url": "https://www.youtube.com/results?search_query=mvrk+La+fe+que+me+tengas",
+    "nota": "Son 11 canciones cortas, melódicas y con un punto triste, que lo colocaron entre los nombres nuevos a seguir."
   },
   {
     "t": "Tercer Verano del Amor",
     "a": "Nico Miseria",
     "ty": "Álbum",
     "dt": "21 oct 2021",
-    "s": "Pop",
+    "s": "Rap",
     "img": "assets/discos/nicomiseria-vda.jpg",
     "fb": "assets/discos/nicomiseria-vda.jpg",
     "yt": "",
     "url": "https://www.youtube.com/results?search_query=Nico+Miseria+Tercer+Verano+del+Amor",
-    "nota": "13 canciones del productor y cantante barcelonés."
+    "nota": "Ese gusto por la cultura se nota en los títulos, que citan a Debussy y a Mozart."
   },
   {
     "t": "Nevermind",
     "a": "Nirvana",
     "ty": "Álbum",
     "dt": "24 sep 1991",
-    "s": "Rock",
+    "s": "Grunge",
     "img": "assets/discos/nirvana-nm.jpg",
     "fb": "assets/discos/nirvana-nm.jpg",
     "yt": "",
     "url": "https://www.youtube.com/results?search_query=Nirvana+Nevermind",
-    "nota": "El disco de «Smells Like Teen Spirit» y del bebé en la piscina."
+    "nota": "Nadie esperaba que vendiera tanto."
   },
   {
     "t": "Supernova",
     "a": "Ralphie Choo",
     "ty": "Álbum",
     "dt": "15 sep 2023",
-    "s": "Pop",
+    "s": "Pop experimental",
     "img": "assets/discos/raphielchoo-s.jpg",
     "fb": "assets/discos/raphielchoo-s.jpg",
     "yt": "",
     "url": "https://www.youtube.com/results?search_query=Ralphie+Choo+Supernova",
-    "nota": "Su primer álbum, en RUSIA IDK con Warner."
+    "nota": "Mezcla flamenco, música clásica, trap y electrónica sin quedarse quieto en ningún sitio."
   },
   {
     "t": "Daisy",
     "a": "rusowsky",
     "ty": "Álbum",
     "dt": "23 may 2025",
-    "s": "Pop",
+    "s": "Pop experimental",
     "img": "assets/discos/rusowsky-d.jpg",
     "fb": "assets/discos/rusowsky-d.jpg",
     "yt": "yrgTEtyRE8M",
     "url": "https://www.youtube.com/watch?v=yrgTEtyRE8M",
-    "nota": "Debut en Warner: 13 canciones con Jean Dawson, Las Ketchup, Ralphie Choo, Ravyn Lenae, Kevin Abstract y La Zowi. N.º 1 en España."
+    "nota": "Lo produjo casi entero él mismo: 13 canciones que saltan del R&B al flamenco, el jazz o el reguetón."
   },
   {
     "t": "IGOR",
     "a": "Tyler, The Creator",
     "ty": "Álbum",
     "dt": "17 may 2019",
-    "s": "Rap",
+    "s": "Rap y soul",
     "img": "assets/discos/tyler-igor.jpg",
     "fb": "assets/discos/tyler-igor.jpg",
     "yt": "",
     "url": "https://www.youtube.com/results?search_query=Tyler%2C+The+Creator+IGOR",
-    "nota": "Ganó el Grammy al mejor álbum de rap."
+    "nota": "Cuenta un triángulo amoroso de principio a fin, desde el flechazo hasta el «¿seguimos siendo amigos?» del cierre."
   },
   {
     "t": "AM",
@@ -230,67 +230,67 @@ window.DISTO_CATALOGO = [
     "fb": "assets/discos/articmonkeys-am.jpg",
     "yt": "",
     "url": "https://www.youtube.com/results?search_query=Arctic+Monkeys+AM",
-    "nota": "El de «Do I Wanna Know?» y «R U Mine?»; la onda de la portada es la de una de sus canciones."
+    "nota": "Se grabó en California, con riffs pesados y ritmos sacados del hip hop."
   },
   {
     "t": "Bodhiria",
     "a": "Judeline",
     "ty": "Álbum",
     "dt": "25 oct 2024",
-    "s": "Pop",
+    "s": "Pop alternativo",
     "img": "assets/discos/judeline.jpg",
     "fb": "assets/discos/judeline.jpg",
     "yt": "",
     "url": "https://www.youtube.com/results?search_query=Judeline+Bodhiria",
-    "nota": "Su álbum debut: 12 canciones entre el flamenco y la electrónica, con rusowsky."
+    "nota": "Bodhiria es un lugar inventado, una especie de limbo donde vive Angel-A, su alter ego, atrapada en una ruptura y con miedo a que la olviden."
   },
   {
-    "t": "Más cara",
+    "t": "Más Cara",
     "a": "Bad Gyal",
     "ty": "Álbum",
     "dt": "6 mar 2026",
-    "s": "Urbano",
+    "s": "Reguetón y dancehall",
     "img": "assets/discos/badgyal-mascara.jpg",
     "fb": "assets/discos/badgyal-mascara.jpg",
     "yt": "",
-    "url": "https://www.youtube.com/results?search_query=Bad+Gyal+M%C3%A1s+cara",
-    "nota": "Su segundo álbum, con «Última Noche» junto a Ozuna."
+    "url": "https://www.youtube.com/results?search_query=Bad+Gyal+M%C3%A1s+Cara",
+    "nota": "Es su lista de reproducción soñada: los sonidos con los que creció, del reguetón de los 2000 al dancehall, la guaracha o el merengue house."
   },
   {
     "t": "Demon Days",
     "a": "Gorillaz",
     "ty": "Álbum",
-    "dt": "may 2005",
-    "s": "Pop",
+    "dt": "23 may 2005",
+    "s": "Rock alternativo y hip hop",
     "img": "assets/discos/gorillaz-demondays.jpg",
     "fb": "assets/discos/gorillaz-demondays.jpg",
     "yt": "",
     "url": "https://www.youtube.com/results?search_query=Gorillaz+Demon+Days",
-    "nota": "El segundo álbum de la banda virtual de Damon Albarn y Jamie Hewlett, el de «Feel Good Inc.»."
+    "nota": "Lo produjo Danger Mouse y funciona como un viaje por una noche oscura, con guerra, miedo y algo de esperanza al final."
   },
   {
     "t": "Did you know that there's a tunnel under Ocean Blvd",
     "a": "Lana Del Rey",
     "ty": "Álbum",
     "dt": "24 mar 2023",
-    "s": "Pop",
+    "s": "Pop alternativo",
     "img": "assets/discos/lanadelrey-ocean.jpg",
     "fb": "assets/discos/lanadelrey-ocean.jpg",
     "yt": "",
     "url": "https://www.youtube.com/results?search_query=Lana+Del+Rey+Did+you+know+that+there%27s+a+tunnel+under+Ocean+Blvd",
-    "nota": "Su noveno álbum, con Jon Batiste, Father John Misty y Bleachers entre los invitados."
+    "nota": "Lo usa para preguntarse si a ella también la olvidarán."
   },
   {
     "t": "How to Save a Life",
     "a": "The Fray",
     "ty": "Álbum",
     "dt": "13 sep 2005",
-    "s": "Rock",
+    "s": "Pop rock",
     "img": "assets/discos/thefray-htsal.jpg",
     "fb": "assets/discos/thefray-htsal.jpg",
     "yt": "",
     "url": "https://www.youtube.com/results?search_query=The+Fray+How+to+Save+a+Life",
-    "nota": "El debut de la banda de Denver, con «How to Save a Life» y «Over My Head (Cable Car)»."
+    "nota": "La canción que le da título nació de su experiencia como mentor de un chico con problemas, y de no saber cómo ayudarle."
   },
   {
     "t": "FanMail",
@@ -302,7 +302,19 @@ window.DISTO_CATALOGO = [
     "fb": "assets/discos/tlc-fanmail.jpg",
     "yt": "",
     "url": "https://www.youtube.com/results?search_query=TLC+FanMail",
-    "nota": "El tercer álbum del trío de Atlanta, el de «No Scrubs» y «Unpretty»."
+    "nota": "Está dedicado a los fans que les escribían cartas, y suena y se ve como el futuro visto desde 1999: voces robóticas, internet y estética digital."
+  },
+  {
+    "t": "San Jorge",
+    "a": "Recycled J",
+    "ty": "Álbum doble",
+    "dt": "23 abr 2025",
+    "s": "Rap y urbano",
+    "img": "assets/discos/recycledj-snj.jpg",
+    "fb": "assets/discos/recycledj-snj.jpg",
+    "yt": "",
+    "url": "https://www.youtube.com/results?search_query=Recycled+J+San+Jorge",
+    "nota": "Llegó en dos partes: 17 canciones en enero y otras 14 en abril."
   },
   {
     "t": "Cicatrices",
@@ -314,19 +326,7 @@ window.DISTO_CATALOGO = [
     "fb": "assets/discos/nyw-cicatrices.jpg",
     "yt": "",
     "url": "https://www.youtube.com/results?search_query=Natos+y+Waor+Cicatrices",
-    "nota": "Trece canciones sobre lo bueno y lo malo que los ha hecho como son."
-  },
-  {
-    "t": "San Jorge",
-    "a": "Recycled J",
-    "ty": "Álbum",
-    "dt": "31 ene 2025",
-    "s": "Rap",
-    "img": "assets/discos/recycledj-snj.jpg",
-    "fb": "assets/discos/recycledj-snj.jpg",
-    "yt": "",
-    "url": "https://www.youtube.com/results?search_query=Recycled+J+San+Jorge",
-    "nota": "Disco doble de unas treinta canciones, con un caballero que lucha contra un dragón."
+    "nota": "El resultado son 13 canciones sobre lo bueno y lo malo que los ha marcado: la fama, los excesos, la familia y la gente que se queda por el camino."
   },
   {
     "t": "Casanova",
