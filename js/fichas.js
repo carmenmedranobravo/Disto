@@ -784,5 +784,117 @@ window.DISTO_FICHAS = {
         "Las formas del amor"
       ]
     ]
+  },
+  "barryb-f": {
+    "r": [
+      "FORTUNA KID es el disco de Barry B, Gabriel Barriuso, que nace de un viaje a Nashville: baladas folk, guitarras de aire country con samples por encima y algún guiño al brit-pop. La suerte, la de ganar y la de perder, atraviesa todo el disco, desde «Fortuna» hasta «Kid».",
+      "Son 14 canciones, con Depresión Sonora en «Juntos» y la australiana Mallrat en «Location». Debutó en el número 9 de los álbumes más vendidos en España y da nombre a su Fortuna Tour de 2027."
+    ],
+    "d": [
+      [
+        "Canciones",
+        "14"
+      ],
+      [
+        "Salida",
+        "6 de noviembre de 2026"
+      ],
+      [
+        "Artista",
+        "Barry B (Gabriel Barriuso)"
+      ],
+      [
+        "Destacada",
+        "Vivir para siempre"
+      ],
+      [
+        "Colaboraciones",
+        "Depresión Sonora, Mallrat"
+      ]
+    ]
+  },
+  "carolinadurante-eltuav": {
+    "r": [
+      "Elige tu propia aventura es el tercer álbum de Carolina Durante, la banda madrileña. Lo produjo Ali Chant, que ha trabajado con Yard Act, Dry Cleaning o Perfume Genius, y suenan también David Grubb y la trompeta de Pete Judge.",
+      "Son 13 canciones, de «Joderse la vida» a «Probablemente tengas razón», con Rosalía en «Normal». Debutó en el número 2 en España, ganó el Premio Odeón 2025 a mejor álbum rock y tuvo tres nominaciones en los Premios de la Academia, entre ellas álbum del año."
+    ],
+    "d": [
+      [
+        "Canciones",
+        "13"
+      ],
+      [
+        "Salida",
+        "25 de octubre de 2024"
+      ],
+      [
+        "Grupo",
+        "Carolina Durante (Madrid)"
+      ],
+      [
+        "Destacada",
+        "Normal, con Rosalía"
+      ],
+      [
+        "Producción",
+        "Ali Chant"
+      ]
+    ]
+  },
+  "della-lpod": {
+    "r": [
+      "Lágrimas pa otro día es el octavo disco de estudio de Dellafuente, publicado con su sello MAAS. Dura unos veinte minutos y mezcla bolero, corridos tumbados, bossa, salsa, reggae y bachata sin perder la raíz andaluza.",
+      "Son 8 canciones, de «Cuando la cosa no me va buena» a «Pa llorar». En los créditos aparecen rusowsky, Ralphie Choo, Dinamarca, Vatocholo y Ané Carrasco, además de su colaborador habitual Antonio Narváez."
+    ],
+    "d": [
+      [
+        "Canciones",
+        "8 (unos 20 min)"
+      ],
+      [
+        "Salida",
+        "28 de abril de 2023"
+      ],
+      [
+        "Artista",
+        "Dellafuente"
+      ],
+      [
+        "Sello",
+        "MAAS"
+      ],
+      [
+        "Colaboraciones",
+        "rusowsky, Ralphie Choo, Dinamarca, Vatocholo, Ané Carrasco"
+      ]
+    ]
+  },
+  "ardeb-cdlt": {
+    "r": [
+      "Cowboys de la A3 es el segundo álbum de Arde Bogotá. El primer avance, «Los perros», se presentó como el primer capítulo de una historia sobre amor, decepción y olvido, y el disco sigue ese hilo hasta el final.",
+      "Tiene 12 canciones y cierra con «La salvación», junto a Bunbury. Debutó en el número 3 en España, tuvo dos nominaciones a los Grammy Latinos 2023 y nueve a los Premios de la Academia de la Música 2024, más que nadie en esa edición."
+    ],
+    "d": [
+      [
+        "Canciones",
+        "12"
+      ],
+      [
+        "Salida",
+        "12 de mayo de 2023"
+      ],
+      [
+        "Grupo",
+        "Arde Bogotá"
+      ],
+      [
+        "Destacada",
+        "La salvación, con Bunbury"
+      ],
+      [
+        "Escucha también",
+        "Los perros"
+      ]
+    ]
   }
 };

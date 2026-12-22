@@ -50,6 +50,36 @@
     var n = p < 0.7 ? tramo(p, 0.2, 0.45) : 1 - tramo(p, 0.7, 1);
     cort.style.opacity = n;
     cort.style.visibility = n > 0 ? 'visible' : 'hidden';
+    /* IA · fase 40: solo un momento; cuando la tira de LATIN MAFIA (x 3760 del lienzo) pasa por el logo, vuelve a la normalidad */
+    var centro = vp.scrollLeft / (innerHeight / H) + vp.clientWidth / (innerHeight / H) / 2;
+    despierto = tramo(p, 0.7, 1) * (1 - tramo(centro, 3500, 3900));
+    hlt.classList.toggle('derrite', despierto > 0 && !calma);
+    if (despierto > 0 && !raf) raf = requestAnimationFrame(derrite);
+  }
+
+  /* IA · fase 39: tras el fundido a negro el logo se derrite y asoman copias de colores
+     por detrás. Se mueve solo, despacio, y más cuanto más rápido se hace scroll. */
+  var despierto = 0, raf = null, vel = 0, ultimo = 0;
+  var copias = hlt.querySelectorAll('.hlc');
+  var dMap = document.getElementById('dMap'), dTur = document.getElementById('dTur');
+  function derrite(t) {
+    var x = vp.scrollLeft, dv = Math.abs(x - ultimo); ultimo = x;
+    vel = vel * 0.9 + Math.min(dv, 80) * 0.1;
+    if (despierto <= 0) {
+      Array.prototype.forEach.call(copias, function (c) { c.style.opacity = 0; });
+      dMap.setAttribute('scale', 0); raf = null; return;
+    }
+    var k = t / 1000, d = despierto, r = d * (10 + vel * 0.9);
+    Array.prototype.forEach.call(copias, function (c, i) {
+      var a = k * (0.7 + i * 0.25) + i * 2.1;
+      c.style.opacity = d * 0.95 * (hl.style.opacity === '0' ? 0 : 1);
+      c.style.transform = 'translate(calc(-50% + ' + (Math.cos(a) * r).toFixed(1) + 'px), calc(-50% + ' + (Math.sin(a * 1.3) * r * 0.6).toFixed(1) + 'px)) rotate(' + (Math.sin(a) * d * 2).toFixed(2) + 'deg)';
+    });
+    if (!calma) {
+      dMap.setAttribute('scale', (d * (22 + Math.sin(k * 1.6) * 8 + vel * 1.4)).toFixed(1));
+      dTur.setAttribute('baseFrequency', (0.010 + Math.sin(k * 0.8) * 0.003).toFixed(4) + ' ' + (0.028 + Math.cos(k * 0.6) * 0.006).toFixed(4));
+    }
+    raf = requestAnimationFrame(derrite);
   }
 
   /* IA · en reposo el logo cambia de «letra» cada poco, como en la referencia */

@@ -12,7 +12,12 @@
    La página coloca los vídeos sola entre las portadas de los discos. */
 window.DISTO_VIDEOS = [
   { src: 'media/rusowsky%20-%20neo%20roneo%20ft.%20LATIN%20MAFIA.mp4', t: 'neo roneo', a: 'rusowsky ft. LATIN MAFIA', d: 'rusowsky-d' },
-  { src: 'media/rusowsky%20-%20mwah%20%203%20ft.%20Dinamarca.mp4', t: 'mwah 3', a: 'rusowsky ft. Dinamarca', d: 'rusowsky-d' }
+  { src: 'media/rusowsky%20-%20mwah%20%203%20ft.%20Dinamarca.mp4', t: 'mwah 3', a: 'rusowsky ft. Dinamarca', d: 'rusowsky-d' },
+  /* IA · fase 46: copias ligeras (H.264, sin sonido) de los vídeos de media/, que pesaban demasiado para GitHub.
+     p: (opcional) imagen que se ve mientras carga */
+  { src: 'assets/video/judeline-inri.mp4', t: 'INRI', a: 'Judeline', d: 'judeline' },
+  { src: 'assets/video/cruzzi-foxy-eyes.mp4', t: 'Foxy Eyes', a: 'Cruzzi', p: 'assets/discos/cruzzi-mc.jpg' },
+  { src: 'assets/video/boncalso-200kmh.mp4', t: '200 km/h', a: 'Bon Calso', p: 'assets/discos/boncalso-hs.jpg' }
 ];
 
 /* IA · fase 28: portadas que salen en Vídeo (no todo el catálogo).

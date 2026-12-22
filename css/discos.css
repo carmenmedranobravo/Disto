@@ -92,3 +92,8 @@ html.dark #pg .dh .c img{filter:none}
 .is-mobile .goo{width:min(170px,46vw)}
 .is-mobile .dfoot.mini{bottom:calc(env(safe-area-inset-bottom,0px) + 30px);transform:scale(.8);transform-origin:0 100%}
 .is-mobile .dh{top:calc(env(safe-area-inset-top,0px) + 14px)}
+
+/* IA · fase 47 · Discos en móvil vertical: la pila baja y queda centrada en el hueco entre la cabecera
+   y el texto del disco (se reserva unos 230 px para el texto), así no queda un espacio enorme en medio */
+.is-mobile{--it-h:max(84px,calc(env(safe-area-inset-top,0px) + 70px));--it-w:min(66vw,380px,calc(100dvh - 480px))}
+.is-mobile .it{width:var(--it-w);top:calc(var(--it-h) + max(0px,(100dvh - env(safe-area-inset-bottom,0px) - 118px - 230px - var(--it-h) - var(--it-w)) / 2))}

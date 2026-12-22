@@ -15,7 +15,7 @@
   function clave(d){return d.img.split('/').pop().replace(/\.[a-z]+$/,'')}
   var P=window.DISTO_VIDEO_PORTADAS,covers=P?P.map(function(k){return DR.discs.filter(function(d){return clave(d)===k})[0]}).filter(Boolean):DR.discs.slice(),vids=(window.DISTO_VIDEOS||[]).slice();
   function vTile(v){
-    var poster=v.d?'assets/discos/'+v.d+'.jpg':'',href=v.d?'disco.html?d='+v.d:v.src;
+    var poster=v.p||(v.d?'assets/discos/'+v.d+'.jpg':''),href=v.d?'disco.html?d='+v.d:v.src;
     return '<figure class="t" data-c="Vídeo"><a class="vid local" href="'+href+'" aria-label="'+DR.esc(v.t+' · '+v.a)+'">'
       +'<video src="'+v.src+'"'+(poster?' poster="'+poster+'"':'')+' autoplay muted loop playsinline preload="metadata"></video>'
       +'<span class="tag">Vídeo</span></a><div class="cap"><b>'+DR.esc(v.t)+'</b><span>'+DR.esc(v.a)+'</span></div></figure>'}

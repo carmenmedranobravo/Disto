@@ -280,3 +280,60 @@ Cada cambio nuevo se añade al final de la fase en la que estés (o en una fase 
 - ✅ Vídeo: una sola cuadrícula de dos columnas sin huecos, vídeos a todo el ancho, textos que no se salen; «Cómo curamos» en una columna.
 - ✅ Del mes: los tres candidatos caben en la primera pantalla (el primero ancho y los otros dos debajo) y la cinta «CANDIDATOS» es más baja.
 - ✅ Discos: la pila de portadas cabe en el ancho (portada a la izquierda y unas 12 detrás), el texto queda por encima de los botones y el pie no se corta con la barra de Safari (100dvh y safe-area).
+
+## Fase 39 · Logo que se deforma con colores detrás (22 dic 2026)
+
+- ✅ **Carmen:** después del zoom y el fundido a negro, cuando vuelve el blanco con el logo, quiere que el logo se distorsione con colores por detrás.
+- ✅ Detrás del logo negro hay tres copias en naranja, azul y rosa que se mueven despacio en círculos, y un filtro SVG (feTurbulence + feDisplacementMap) derrite el logo. Aparece a la vez que vuelve el blanco y se intensifica cuanto más rápido se hace scroll. El zoom y el negro siguen igual. Con «reducir movimiento» activado no hay deformación.
+
+## Fase 40 · Distorsión solo un momento y menú sin «Pasa el ratón» (22 dic 2026)
+
+- ✅ **Carmen:** la distorsión del logo solo un momento; cuando pasa la tira de LATIN MAFIA, el logo vuelve a la normalidad. La intensidad baja mientras la tira cruza el centro (x 3500 → 3900 del lienzo).
+- ✅ Quitado «Pasa el ratón / Ir a» (.sb-hint) del menú en las seis páginas.
+
+## Fase 41 · Supernova más pequeña, como funda con vinilo (22 dic 2026)
+
+- ✅ **Carmen:** la portada de Supernova (Ralphie Choo, la del gorro) era demasiado grande y se veía pixelada. Ahora mide 520 × 520 px en vez de ocupar toda la altura, va algo girada, con sombra, y por la derecha asoma un vinilo que gira despacio (.funda en css/inicio.css).
+- ✅ Corregido el texto alternativo: la del gorro es Supernova de Ralphie Choo (antes ponía Daisy) y la del gorila amarillo es Daisy de rusowsky.
+
+## Fase 42 · Vídeos propios en Del mes (22 dic 2026)
+
+- ✅ **Carmen:** añadió dos vídeos a media/ y los quiere en los dos reproductores de Del mes, reproduciéndose todo el rato.
+- ✅ Arriba «Te Estoy Correteando» en directo (Palacio de los Deportes, 30 jul 2026); abajo el videoclip de «Hey Hey». En bucle, sin sonido, sin botón de play.
+- ✅ El directo original pesaba 268 MB (GitHub no acepta archivos de más de 100 MB) y estaba en AV1 4K, que algunos iPhone no reproducen. Copias recomprimidas a H.264, 854 px, sin audio, en assets/video/ (23 MB y 1 MB). Los originales de media/ no se han tocado.
+
+## Fase 43 · Escena de Ralphie Choo según el montaje de Carmen (22 dic 2026)
+
+- ✅ **Carmen:** pasó un montaje de cómo quiere la escena y añadió elementos a media/elements (polaroid, tele, manos).
+- ✅ Recortes nuevos: assets/polaroid.png (marco con el interior blanco; el original traía el cuadriculado de transparencia pintado), assets/teles.png (sin el fondo gris) y assets/manos.png (sin el fondo negro ni la firma).
+- ✅ Portada de Supernova girada -28° arriba a la izquierda con el vinilo asomando; polaroid girada igual encima de su esquina con los televisores dentro; cantante barroco arriba a la derecha; martini sobre la O; manos debajo del martini pisando el amarillo; gorila (Daisy) más grande abajo a la derecha. Quitada la cámara.
+
+## Fase 44 · Vídeos de Del mes alineados abajo (22 dic 2026)
+
+- ✅ **Carmen:** quedaba un hueco debajo de los vídeos, junto al final del tracklist. Ahora la columna de vídeos baja y termina a la misma altura que «14 pistas · 47:02» (.tl .vs{align-self:end}).
+
+## Fase 45 · Manos con el cóctel y cantante junto a la tira (22 dic 2026)
+
+- ✅ **Carmen:** que las manos coincidan con el cóctel y el cantante barroco más grande y pegado a la tira de RUSOWSKY.
+- ✅ El martini baja y se coloca detrás de la mano de arriba: los dedos rodean el tallo y la base asoma debajo, como si la sujetara. Están en el mismo lienzo, así que se mueven juntos.
+- ✅ El cantante pasa de 270 a 340 px de ancho y su borde derecho toca la tira (así se disimula el corte recto del recorte).
+
+## Fase 46 · Vídeos de Bon Calso, Cruzzi y Judeline (22 dic 2026)
+
+- ✅ **Carmen:** en el inicio, quitar el círculo de Nevermind y poner un recuadro con el vídeo de Bon Calso; en Vídeo, añadir ese y los otros dos nuevos.
+- ✅ Originales en media/ (100, 108 y 232 MB, en AV1/VP9) recomprimidos a H.264 sin sonido en assets/video/: boncalso-200kmh.mp4 (13 MB), cruzzi-foxy-eyes.mp4 (13 MB), judeline-inri.mp4 (4 MB). Originales añadidos al .gitignore.
+- ✅ Inicio: pantalla con «200 km/h» de Bon Calso en el sitio de Nevermind, junto a la Estatua de la Libertad, en bucle y sin sonido.
+- ✅ Vídeo: js/videos.js suma INRI (abre la ficha de Bodhiria), Foxy Eyes y 200 km/h. Campo nuevo opcional p = imagen mientras carga.
+- ✅ Arreglo: a la etiqueta <video> de Bon Calso le faltaba el cierre </video>, así que todo lo que venía detrás en el inicio (dados, smiley, NSQK, IGOR, Drake, el pie…) quedaba oculto dentro del vídeo. Cerrada y comprobado que el final vuelve a verse.
+
+## Fase 47 · Cabecera en iPhone y portadas de Discos más abajo (22 dic 2026)
+
+- ✅ **Carmen:** en su iPhone el contenido se seguía viendo por detrás de la hora y la batería; y en Discos (móvil) la pila de portadas quedaba muy arriba con un hueco enorme hasta el texto.
+- ✅ Cabecera: la franja fija de arriba ahora es un elemento real (#mtop, lo crea js/disto.js) en vez de un ::before, porque el Safari de iOS 26 colorea la barra de estado según el elemento fijo pegado arriba; además se alarga 200 px hacia arriba para tapar lo que pase por detrás. No se puede comprobar sin un iPhone real.
+- ✅ Discos en móvil vertical: la pila se centra en el hueco entre la cabecera y el texto (reserva 230 px para el texto) y crece un poco en móviles altos. Comprobado a 393×852, 393×740 (con la barra de Safari), 430×932, 480×1040 y 820×1180.
+
+## Fase 48 · Cuatro discos más (22 dic 2026)
+
+- ✅ **Carmen:** añadió las portadas de Fortuna (Barry B), Elige tu propia aventura (Carolina Durante), Lágrimas pa otro día (Dellafuente) y Cowboys de la A3 (Arde Bogotá).
+- ✅ Catálogo (ahora 32) y fichas con datos buscados: lahiguera.net (FORTUNA KID, Elige tu propia aventura, Cowboys de la A3) y Highxtar (Lágrimas pa otro día). «Fortuna» es el disco FORTUNA KID (6 nov 2026); «Fortuna» es su primera canción.
+- ⚠️ En Del mes, el candidato FORTUNA KID usa la portada del cuadro de colores (portada-05, elegida en el wireframe); la portada real es la del trébol que pasó Carmen. Pendiente de que ella decida si se cambia.

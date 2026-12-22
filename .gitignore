@@ -22,3 +22,11 @@ _borrador/
 
 # Claude / herramientas de IA (ajustes locales)
 .claude/settings.local.json
+
+# Vídeo original demasiado grande para GitHub (268 MB > 100 MB).
+# La web usa la copia ligera assets/video/te-estoy-correteando-live.mp4
+media/Te Estoy Correteando*.mp4
+# Originales de vídeo pesados: la web usa las copias ligeras de assets/video/
+media/Bon Calso*.mp4
+media/Cruzzi - Foxy Eyes*.mp4
+media/Judeline - INRI*.mp4

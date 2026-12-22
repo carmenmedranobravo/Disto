@@ -339,5 +339,53 @@ window.DISTO_CATALOGO = [
     "yt": "",
     "url": "https://open.spotify.com/search/Recycled%20J%20Casanova",
     "nota": "Doce canciones en solitario sobre las formas del amor."
+  },
+  {
+    "t": "FORTUNA KID",
+    "a": "Barry B",
+    "ty": "Álbum",
+    "dt": "6 nov 2026",
+    "s": "Pop",
+    "img": "assets/discos/barryb-f.jpg",
+    "fb": "assets/discos/barryb-f.jpg",
+    "yt": "",
+    "url": "https://open.spotify.com/search/Barry%20B%20FORTUNA%20KID",
+    "nota": "Baladas folk y guitarras country con samples, grabado tras un viaje a Nashville."
+  },
+  {
+    "t": "Elige tu propia aventura",
+    "a": "Carolina Durante",
+    "ty": "Álbum",
+    "dt": "25 oct 2024",
+    "s": "Pop-rock",
+    "img": "assets/discos/carolinadurante-eltuav.jpg",
+    "fb": "assets/discos/carolinadurante-eltuav.jpg",
+    "yt": "",
+    "url": "https://open.spotify.com/search/Carolina%20Durante%20Elige%20tu%20propia%20aventura",
+    "nota": "Tercer disco de la banda madrileña, producido por Ali Chant y con Rosalía en «Normal»."
+  },
+  {
+    "t": "Lágrimas pa otro día",
+    "a": "Dellafuente",
+    "ty": "Álbum",
+    "dt": "28 abr 2023",
+    "s": "Urbano",
+    "img": "assets/discos/della-lpod.jpg",
+    "fb": "assets/discos/della-lpod.jpg",
+    "yt": "",
+    "url": "https://open.spotify.com/search/Dellafuente%20L%C3%A1grimas%20pa%20otro%20d%C3%ADa",
+    "nota": "Veinte minutos de bolero, corridos, bossa, salsa y bachata con raíz andaluza."
+  },
+  {
+    "t": "Cowboys de la A3",
+    "a": "Arde Bogotá",
+    "ty": "Álbum",
+    "dt": "12 may 2023",
+    "s": "Pop-rock",
+    "img": "assets/discos/ardeb-cdlt.jpg",
+    "fb": "assets/discos/ardeb-cdlt.jpg",
+    "yt": "",
+    "url": "https://open.spotify.com/search/Arde%20Bogot%C3%A1%20Cowboys%20de%20la%20A3",
+    "nota": "Segundo disco del grupo, una historia de amor, decepción y olvido que cierra con Bunbury."
   }
 ];

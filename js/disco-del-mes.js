@@ -21,3 +21,10 @@
   show(0);auto();
   document.querySelectorAll('a[href="#"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault()})});
 })();
+
+/* IA · fase 42: por si el navegador no arranca solo los vídeos */
+Array.prototype.forEach.call(document.querySelectorAll('.vid-vivo video'), function (v) {
+  v.muted = true;
+  var p = v.play();
+  if (p && p.catch) p.catch(function () {});
+});

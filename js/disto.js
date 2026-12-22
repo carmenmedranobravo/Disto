@@ -13,6 +13,8 @@
   var DR = window.DR = {};
   var root = document.documentElement;
   var body = document.body;
+  /* IA · fase 47: franja fija de arriba en móvil (ver #mtop en css/disto.css) */
+  if (!document.getElementById('mtop')) { var mt = document.createElement('div'); mt.id = 'mtop'; mt.setAttribute('aria-hidden', 'true'); body.insertBefore(mt, body.firstChild); }
 
   /* ---------- catálogo ---------- */
   DR.discs = (window.DISTO_CATALOGO || []).map(function (d, i) {
