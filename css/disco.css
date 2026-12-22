@@ -25,11 +25,40 @@
 .fi-nav a{color:var(--ink);text-decoration:none;font:500 12px/1.4 'Azeret Mono',monospace;letter-spacing:.06em;text-transform:uppercase}
 .fi-nav a:hover{color:var(--acc)}
 .pillb:focus-visible,.fi-nav a:focus-visible,.volver:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
-/* IA · responsive: en pantallas estrechas la portada va arriba */
-@media (max-width:900px){
-  .ficha{padding:84px 20px 40px}
-  .fi-grid{grid-template-columns:1fr;gap:28px}
-  .fi-cover{position:static;max-width:420px}
-  .fi-res p{font-size:16px}
+/* IA · fase 30 · responsive de la ficha según el ancho real del contenido (container queries),
+   no el de la pantalla: así también funciona en portátiles pequeños con el menú lateral abierto */
+.ficha{container-type:inline-size}
+.fi-t{font-size:clamp(40px,8cqi,92px)}
+@container (max-width:860px){
+  .fi-grid{grid-template-columns:minmax(0,38fr) minmax(0,62fr);grid-template-areas:"cover head" "body body";gap:28px 28px;align-items:end}
+  .fi-txt{display:contents}
+  .fi-cover{grid-area:cover;position:static}
+  .fi-head{grid-area:head;padding-bottom:4px}
+  .fi-body{grid-area:body}
+  .fi-cover img{transform:rotate(-2deg) scale(.96)}
+  .fi-t{font-size:clamp(36px,9cqi,72px)}
+  .fi-res p{max-width:none;font-size:17px}
+  .fi-tags{margin-bottom:0}
 }
+@container (max-width:520px){
+  .fi-grid{grid-template-columns:1fr;grid-template-areas:"cover" "head" "body";gap:22px}
+  .fi-cover{width:min(100%,360px);justify-self:center}
+  .fi-t{font-size:clamp(38px,13cqi,60px)}
+  .fi-a{font-size:19px;margin:10px 0 14px}
+  .fi-res p{font-size:16px}
+  .fi-datos{grid-template-columns:1fr;gap:2px}
+  .fi-datos dd{margin-bottom:10px}
+  .fi-btns .pillb{flex:1 1 100%;justify-content:center}
+  }
+@media (max-width:900px){.ficha{padding:30px 20px 40px}}
+.is-mobile .ficha{padding:22px 18px 40px}
+.is-mobile .volver{margin-bottom:20px}
 .pillb[hidden],.fi-datos[hidden]{display:none}
+
+/* IA · fase 31: anterior / siguiente en dos columnas iguales, con etiqueta y título que puede ocupar varias líneas */
+.fi-nav{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fi-nav a{display:flex;flex-direction:column;gap:8px;padding:14px 0;min-width:0}
+.fi-nav a small{display:inline-flex;align-items:center;gap:6px;font:500 11px/1 'Azeret Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.fi-nav a span{font:800 condensed 22px/1 'Bricolage Grotesque',sans-serif;font-stretch:75%;text-transform:uppercase;letter-spacing:0;overflow-wrap:anywhere}
+.fi-nav #fn{text-align:right;align-items:flex-end}
+.fi-nav a:hover small,.fi-nav a:hover span{color:var(--acc)}

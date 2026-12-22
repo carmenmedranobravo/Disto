@@ -303,5 +303,41 @@ window.DISTO_CATALOGO = [
     "yt": "",
     "url": "https://www.youtube.com/results?search_query=TLC+FanMail",
     "nota": "El tercer álbum del trío de Atlanta, el de «No Scrubs» y «Unpretty»."
+  },
+  {
+    "t": "Cicatrices",
+    "a": "Natos y Waor",
+    "ty": "Álbum",
+    "dt": "13 feb 2018",
+    "s": "Rap",
+    "img": "assets/discos/nyw-cicatrices.jpg",
+    "fb": "assets/discos/nyw-cicatrices.jpg",
+    "yt": "",
+    "url": "https://www.youtube.com/results?search_query=Natos+y+Waor+Cicatrices",
+    "nota": "Trece canciones sobre lo bueno y lo malo que los ha hecho como son."
+  },
+  {
+    "t": "San Jorge",
+    "a": "Recycled J",
+    "ty": "Álbum",
+    "dt": "31 ene 2025",
+    "s": "Rap",
+    "img": "assets/discos/recycledj-snj.jpg",
+    "fb": "assets/discos/recycledj-snj.jpg",
+    "yt": "",
+    "url": "https://www.youtube.com/results?search_query=Recycled+J+San+Jorge",
+    "nota": "Disco doble de unas treinta canciones, con un caballero que lucha contra un dragón."
+  },
+  {
+    "t": "Casanova",
+    "a": "Recycled J",
+    "ty": "Álbum",
+    "dt": "jun 2023",
+    "s": "Rap",
+    "img": "assets/discos/recycledj-casanova.jpg",
+    "fb": "assets/discos/recycledj-casanova.jpg",
+    "yt": "",
+    "url": "https://www.youtube.com/results?search_query=Recycled+J+Casanova",
+    "nota": "Doce canciones en solitario sobre las formas del amor."
   }
 ];

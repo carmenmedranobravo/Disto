@@ -223,3 +223,32 @@ Cada cambio nuevo se añade al final de la fase en la que estés (o en una fase 
 - ✅ **Carmen:** no quiere todos los discos en Vídeo; mañana descargará más vídeos.
 - ✅ Solo salen 6 portadas, elegidas en `window.DISTO_VIDEO_PORTADAS` (js/videos.js): Daisy, 9 months & 50 hours, Infancia mal calibrada, ☉cáncer ↑capricornio ☾virgo, Rosa&Rojo y Supernova.
 - ⏳ Pendiente: añadir los vídeos que Carmen descargue.
+
+## Fase 29 · Dos discos más (22 dic 2026)
+
+- ✅ **Carmen:** añade Cicatrices (Natos y Waor) y San Jorge (Recycled J).
+- ✅ Entran al final del catálogo (27 discos), con su ficha. Datos buscados en la web: Cicatrices, 13 feb 2018, 13 canciones (lahiguera.net); San Jorge, álbum doble, primera parte el 31 ene 2025, n.º 7 en España (lahiguera.net, Highxtar).
+
+## Fase 30 · Ficha de disco responsive (22 dic 2026)
+
+- ✅ **Carmen:** «la zona de información del album es 0 responsive».
+- ✅ La ficha se adapta al ancho real del contenido con container queries (no al de la pantalla), así también funciona en portátiles pequeños con el menú lateral:
+  - ancho: portada a la izquierda y texto a la derecha, como antes;
+  - mediano (tablet, portátil pequeño): portada pequeña junto al título, artista y etiquetas, y el resumen y los datos debajo a todo el ancho;
+  - estrecho (móvil): todo en una columna, datos en lista, botón a todo el ancho y menos espacio arriba.
+- Comprobado a 393, 820, 1024 y 1440 px, también con un título largo (Lana Del Rey).
+
+## Fase 31 · Anterior / siguiente y logo duplicado (22 dic 2026)
+
+- ✅ **Carmen:** anterior y siguiente no eran responsive (en móvil quedaban en escalera) y en la ficha se veía el logo dos veces al abrir el menú.
+- ✅ Anterior / siguiente: dos columnas iguales con etiqueta («Anterior», «Siguiente») y el título del disco debajo, que puede ocupar varias líneas.
+- ✅ Con el menú abierto en móvil se esconde el logo de la franja de arriba (el menú ya tiene el suyo). Vale para todas las páginas.
+
+## Fase 32 · Casanova (22 dic 2026)
+
+- ✅ **Carmen:** añade Casanova, de Recycled J. Entra al final del catálogo (28 discos), con su ficha. Datos de Highxtar: junio de 2023, 12 canciones sin colaboraciones, producción de Pablo Rouss, Selecta y Kiddo Manteca.
+
+## Fase 33 · Modo oscuro en móvil (22 dic 2026)
+
+- ✅ **Carmen:** en modo oscuro la franja de arriba de la ficha salía blanca con el logo casi invisible, y el botón Menú era naranja; lo quiere blanco.
+- ✅ La franja superior pasa a negro en modo oscuro (la regla de color oscuro perdía contra la del modo claro por especificidad) y el botón Menú es blanco con texto negro en todas las páginas.

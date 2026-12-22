@@ -129,5 +129,20 @@ window.DISTO_FICHAS = {
     "r": ["FanMail es el tercer álbum de TLC, el trío de Atlanta formado por T-Boz, Left Eye y Chilli. Salió el 23 de febrero de 1999, con una estética futurista de ordenadores y códigos.",
           "Llegó al número 1 en Estados Unidos y ganó el Grammy al mejor álbum de R&B. Sus grandes éxitos son «No Scrubs» y «Unpretty»."],
     "d": [["Salida", "23 de febrero de 1999"], ["Sello", "LaFace / Arista"], ["Premio", "Grammy al mejor álbum de R&B"], ["Sencillos", "No Scrubs, Unpretty"]]
+  },
+  "nyw-cicatrices": {
+    "r": ["Cicatrices es un álbum de Natos y Waor, el dúo madrileño de Gonzalo y Fer. Salió el 13 de febrero de 2018 y tiene trece canciones de rap que hablan de lo bueno y lo malo que los ha forjado, desde «Piratas» hasta «Bestsellers».",
+          "Lo produce casi entero Pablo Gareta, con temas de Ikki, SokeThugPro o La Tapadera, y tiene colaboraciones de Denom, Costa, Maka, Charlie (Hijos Bastardos) y Recycled J. En la portada, un corazón atravesado por flechas."],
+    "d": [["Salida", "13 de febrero de 2018"], ["Canciones", "13"], ["Producción", "Pablo Gareta, Ikki, SokeThugPro y otros"], ["Colaboraciones", "Denom, Costa, Maka, Charlie, Recycled J"]]
+  },
+  "recycledj-snj": {
+    "r": ["San Jorge es el disco más ambicioso de Recycled J: un álbum doble de unas treinta canciones. La primera parte salió el 31 de enero de 2025, con «KILOMETROZERO» como primer sencillo, y se estrenó en el número 7 de la lista de álbumes en España.",
+          "Toda su imagen es medieval: un caballero que lucha contra un dragón, como metáfora de las batallas personales de Jorge. Mezcla trap, electrónica y sonidos más experimentales, con invitados como Natos y Waor, Cruz Cafuné, KHEA o Abraham Mateo."],
+    "d": [["Salida", "31 de enero de 2025 (primera parte)"], ["Formato", "Álbum doble, unas 30 canciones"], ["Sencillo", "KILOMETROZERO"], ["Invitados", "Natos y Waor, Cruz Cafuné, KHEA, Abraham Mateo"]]
+  },
+  "recycledj-casanova": {
+    "r": ["Casanova es un álbum de Recycled J publicado en junio de 2023. Tiene doce canciones, todas en solitario, sin invitados, y recorre la figura del seductor a través del amor en sus distintas formas: la inocencia, la pasión, los celos, la distancia, la dependencia, el olvido y la confianza.",
+          "La producción es de Pablo Rouss, Selecta y Kiddo Manteca. En la portada, una figura cubierta por una tela roja que deja ver la forma de la cara, como un beso a ciegas."],
+    "d": [["Salida", "Junio de 2023"], ["Canciones", "12, sin colaboraciones"], ["Producción", "Pablo Rouss, Selecta y Kiddo Manteca"], ["Tema", "Las formas del amor"]]
   }
 };
