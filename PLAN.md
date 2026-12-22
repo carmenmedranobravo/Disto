@@ -452,6 +452,26 @@ Leyenda: ✅ hecho · 🔄 en curso · ⏳ pendiente
 - ✅ `js/disto.js`: si el puntero es táctil y no hay hover (móviles y tablets), no se crea el audio, no sale el botón #mu y no se descarga el archivo. Se decide por el puntero, no por el ancho: una ventana estrecha en el ordenador la mantiene. Los otros dos botones flotantes se juntan solos.
 - ✅ Comprobado en Chrome: en escritorio 3 botones y el audio se descarga; simulando pantalla táctil, 2 botones y ninguna descarga de audio. README al día.
 
+## Fase 73 · Sin huecos en las cuadrículas del móvil (22 dic 2026)
+
+- ✅ **Carmen:** en móvil quedaban huecos blancos en Vídeo y en Del mes.
+- ✅ Vídeo (`js/video.js`): tras pintar la página, cada grupo impar de portadas entre vídeos recibe un disco que no sale en la página (Siempre, Headshot, Número 7, Maracucho Bueno Muere Chiquito), con su ficha. Clase `.extra-movil`: solo se ve con la cuadrícula de dos columnas; en ordenador `display:none` (ni se lee ni recibe foco).
+- ✅ Del mes: las 7 fotos dejaban una sola con 4 y 2 columnas (≤1250 px); se añade Bodhiria de Judeline solo en esos anchos. A 7 columnas no cambia nada.
+- ✅ Pie en móvil con más margen abajo para que los botones flotantes no pisen el correo.
+- ✅ Comprobado a 500, 820, 1024×1366 y 1440 px: ninguna fila coja.
+
+## Fase 74 · Menú del móvil: primero la estrella (22 dic 2026)
+
+- ✅ **Carmen:** al abrir el menú desde el inicio salía «Discos» en el cartel en vez de la estrella.
+- ✅ El foco iba al primer enlace. Ahora, si no hay página marcada (inicio), va al panel (`tabindex=-1`, sin contorno) y se ve la estrella; dentro de una página va a su enlace y sale su palabra (en la ficha, «Discos»).
+- ✅ La palabra del cartel no llegaba a salir en Discos y en las fichas: el cambio se hace con `setTimeout` en lugar de `requestAnimationFrame`.
+
+## Fase 75 · Del mes sin la foto azul en móvil y README (22 dic 2026)
+
+- ✅ **Carmen:** en Del mes, en vez de añadir un disco, quitar la foto azul en el móvil. Fuera Bodhiria (fase 73). La foto azul («Siento que merezco más», `.ph-azul`) se oculta hasta 1250 px; quedan 6 piezas: 2+2+2 en móvil y 3+3 en tablet (901–1250 px pasa a 3 columnas). En pantalla grande salen las 7.
+- ✅ Pie: comprobado con tres botones y el scroll al final entre 500 y 1100 px en Galería, Del mes, Vídeo y la ficha: los botones no tapan el correo.
+- ✅ README: la frase del e-commerce aclara que es el proyecto manual, y la PEC 3 dice que el diseño se hizo con Claude, no en Figma. No ha aparecido el zip del diseño; se mantiene la referencia a `docs/pec3/`.
+
 ## Pendiente (Carmen)
 
 - [x] Diseño de la PEC 3: sin enlace de Figma (lo hizo con Claude); anotado en el README.

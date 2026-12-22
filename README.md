@@ -8,7 +8,7 @@ Esta es la **segunda versión** del proyecto, hecha con ayuda de inteligencia ar
 
 - **Repositorio:** https://github.com/carmenmedranobravo/Disto
 - **Web publicada:** https://disto-ashy.vercel.app
-- **Diseño (PEC 3):** no hay enlace de Figma; el diseño de la PEC 3 de la versión con IA lo hice con Claude. Está en el repositorio: [docs/pec3/wireframe-disto.html](docs/pec3/wireframe-disto.html) (el wireframe navegable de las cinco páginas; ábrelo en el navegador) y una captura del inicio en [docs/pec3/wireframe-inicio.png](docs/pec3/wireframe-inicio.png).
+- **Diseño (PEC 3):** no hay enlace de Figma: el diseño de la PEC 3 de la versión con IA lo hice con Claude, no en Figma. Está en el repositorio: [docs/pec3/wireframe-disto.html](docs/pec3/wireframe-disto.html) (el wireframe navegable de las cinco páginas; ábrelo en el navegador) y una captura del inicio en [docs/pec3/wireframe-inicio.png](docs/pec3/wireframe-inicio.png).
 - **Tecnologías:** solo HTML, CSS y JavaScript (sin frameworks ni librerías).
 
 ---
@@ -101,7 +101,7 @@ En el código, los bloques hechos o corregidos con IA llevan un comentario que e
 
 ### Cambios realizados manualmente
 
-En la web con IA, sobre todo la home: la colocación de los elementos hasta que quedaron como yo quería. El e-commerce he ido cambiando cosas del diseño sobre la marcha directamente.
+En la web con IA, sobre todo la home: la colocación de los elementos hasta que quedaron como yo quería. En el proyecto manual, que es un e-commerce, he ido cambiando cosas del diseño sobre la marcha directamente.
 
 Decisiones de diseño tomadas por Carmen durante el proceso (la IA las aplicó; están todas en `PLAN.md`):
 - Disto mezcla artistas; no es una web de un solo grupo.

@@ -37,6 +37,16 @@
     html+=vRow()}
   html+=vRow();
   box.innerHTML=html;
+  /* IA · fase 73: en móvil la cuadrícula va a dos columnas y los vídeos ocupan el ancho entero, así que un grupo
+     impar de portadas dejaba un hueco blanco. En cada hueco se añade un disco que no sale en la página; solo se
+     ve en móvil (.extra-movil, display:none en ordenador: ni se lee ni recibe foco). */
+  (function(){
+    var vistas={};box.querySelectorAll('.t a[href^="disco.html?d="]').forEach(function(a){vistas[a.getAttribute('href').split('=')[1]]=1});
+    var libres=DR.discs.filter(function(d){return !vistas[clave(d)]}),run=[];
+    function cierra(){if(run.length%2&&libres.length){var t=document.createElement('div');t.innerHTML=cTile(libres.shift());
+      var f=t.firstChild;f.classList.add('extra-movil');run[run.length-1].after(f)}run=[]}
+    box.querySelectorAll('.t').forEach(function(t){if(t.dataset.c==='Vídeo')cierra();else run.push(t)});cierra();
+  })();
   box.querySelectorAll('video').forEach(function(v){var p=v.play();if(p&&p.catch)p.catch(function(){})});
 })();
 

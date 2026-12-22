@@ -127,3 +127,7 @@
 .is-mobile .qt .qflecha.qa{left:-20px}.is-mobile .qt .qflecha.qs{right:-20px}
 .qt .q.a{left:44px}.qt .q.b{right:44px}
 .is-mobile .qt .q.a{left:24px}.is-mobile .qt .q.b{right:24px}
+
+/* IA · fase 75: en tablet y móvil se oculta la foto azul («Siento que merezco más») y quedan 6: 3+3 en tablet, 2+2+2 en móvil */
+@media(max-width:1250px){.row7 .ph-azul{display:none}}
+@media(min-width:901px) and (max-width:1250px){.row7{grid-template-columns:repeat(3,1fr)}}

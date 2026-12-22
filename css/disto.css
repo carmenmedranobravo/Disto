@@ -143,7 +143,7 @@ html.dark #sb img.lg{filter:none}
 .is-mobile .fab{width:40px;height:40px}
 html.dark.is-mobile #mbtn{background:#fff;color:#0B0B0B}
 @media(max-width:760px){
-  .dfoot{flex-wrap:wrap;gap:14px;padding:32px 16px 96px}
+  .dfoot{flex-wrap:wrap;gap:14px;padding:32px 16px calc(124px + env(safe-area-inset-bottom,0px))} /* IA · fase 73: más sitio para que los botones flotantes no pisen el correo */
   .cta{padding:28px 16px}
   .foot{padding:14px 16px;flex-wrap:wrap;gap:10px}
   .btn{font-size:17px;padding:13px 22px 12px}
@@ -204,3 +204,6 @@ html.dark #wt span{color:#fff}
   .fab:active,.btn.dk:active,.pill.on:active,html.dark.is-mobile #mbtn:active{background:var(--acc);color:var(--ink);transition-duration:.05s}
   .fab:active{transform:scale(1.08,.94)}
 }
+
+/* IA · fase 74: el panel recibe el foco al abrir el menú desde el inicio; sin contorno */
+#sb:focus{outline:none}

@@ -74,8 +74,11 @@
     mbtn.lastChild.textContent = 'Cerrar';
     veil.hidden = false;
     /* IA · repaso final: al abrir el menú el foco va a la página actual, no siempre a «Discos» */
-    var first = sb.querySelector('.nv[aria-current="page"]') || sb.querySelector('.nv');
-    if (first) first.focus();
+    /* IA · fase 74: desde el inicio (ninguna página marcada) el foco va al panel y no a «Discos»,
+       para que en el cartel se vea la estrella naranja */
+    var first = sb.querySelector('.nv[aria-current="page"]');
+    if (first) { first.focus(); if (typeof setW === 'function') setW(first.dataset.t); }
+    else { sb.setAttribute('tabindex', '-1'); sb.focus({ preventScroll: true }); }
   }
   function closeMenu() {
     if (!root.classList.contains('menu-open')) return;
@@ -201,11 +204,12 @@
     if (wt.textContent === t) return;
     wt.style.opacity = 0;
     if (wtS) wtS.style.opacity = t ? 0 : 1;
-    requestAnimationFrame(function () {
+    /* IA · fase 74: setTimeout y no requestAnimationFrame: en Discos y en las fichas la palabra no llegaba a salir */
+    setTimeout(function () {
       wt.textContent = t;
       wt.style.fontSize = (t.length <= 7 ? 76 : t.length <= 10 ? 56 : 38) + 'px';
       wt.style.opacity = 1;
-    });
+    }, 40);
   }
   sb.addEventListener('mouseover', function (e) { var a = e.target.closest('.nv'); setW(a ? a.dataset.t : DEF); });
   sb.addEventListener('mouseleave', function () { setW(DEF); });

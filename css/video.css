@@ -112,3 +112,7 @@
 .r2v{grid-template-columns:62fr 38fr;align-items:start}
 .r2v .st.sq{height:auto;aspect-ratio:1}
 @media(max-width:900px){.r2v{grid-template-columns:1fr}}
+
+/* IA · fase 73: discos de relleno que solo se ven en móvil (cuadrícula de dos columnas) */
+.extra-movil{display:none}
+.is-mobile .rows .extra-movil{display:block}
