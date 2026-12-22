@@ -113,35 +113,38 @@
      el volumen no se puede cambiar desde JavaScript). */
   var ICON_ON = '<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="none" stroke="#0B0B0B" stroke-width="2" stroke-linejoin="round"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="#0B0B0B" stroke-width="2" stroke-linecap="round"/></svg>';
   var ICON_OFF = '<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="none" stroke="#0B0B0B" stroke-width="2" stroke-linejoin="round"/><path d="M16 9l6 6M22 9l-6 6" fill="none" stroke="#0B0B0B" stroke-width="2" stroke-linecap="round"/></svg>';
-  var musica = new Audio('assets/audio/sin-un-plan.m4a');
-  musica.loop = true; musica.volume = 0.35; musica.preload = 'auto';
+  /* IA · fase 69: en Safari de iPhone el arreglo de la fase 65 no bastaba. Safari acepta currentTime antes de
+     cargar el audio y lo «devuelve», pero luego empieza desde 0. Ahora, cuando ya hay audio cargado y al
+     empezar a sonar, se comprueba de verdad dónde está y, si no es donde iba, se vuelve a colocar; y solo se
+     guarda el punto cuando ya está bien colocado. */
   var callada = false;
   try { callada = localStorage.drMute === '1'; } catch (e) {}
-  /* IA · fase 65: en iPhone se perdía el punto: Safari ignora currentTime antes de tener los metadatos,
-     y además se guardaba un 0 cada segundo mientras la canción esperaba al primer toque.
-     Ahora el punto se aplica al cargar los metadatos (y otra vez justo antes de sonar) y solo se guarda
-     cuando la canción está sonando de verdad. */
-  var tGuardado = 0, puesto = false;
+  var tGuardado = 0;
   try { tGuardado = parseFloat(sessionStorage.drMusicaNeoT) || 0; } catch (e) {}
+  var musica = new Audio('assets/audio/sin-un-plan.m4a');
+  musica.loop = true; musica.volume = 0.35; musica.preload = 'auto';
+  var puesto = !(tGuardado > 1), intentos = 0;
   function ponT() {
-    if (puesto || !(tGuardado > 0)) { puesto = true; return; }
-    try { musica.currentTime = tGuardado; puesto = musica.currentTime > 0; } catch (e) {}
+    if (puesto || musica.readyState < 1) return;
+    if (Math.abs(musica.currentTime - tGuardado) < 2) { puesto = true; return; }
+    if (intentos++ > 6) { puesto = true; return; } /* si no hay manera, sigue desde donde esté */
+    try { musica.currentTime = tGuardado; } catch (e) {}
   }
-  musica.addEventListener('loadedmetadata', ponT);
-  if (musica.readyState >= 1) ponT();
+  ['loadedmetadata', 'canplay', 'playing', 'seeked'].forEach(function (t) { musica.addEventListener(t, ponT); });
+  musica.addEventListener('timeupdate', function () { if (!puesto) ponT(); });
   var mu = document.createElement('button');
   mu.className = 'fab'; mu.id = 'mu';
   var fabs = document.getElementById('fabs');
   if (fabs) fabs.insertBefore(mu, fabs.firstChild);
   function pintaMu() {
-    var suena = !callada && !musica.paused;
+    /* IA · fase 69: tachado solo si Carmen la ha silenciado; esperando el primer toque no lo parece */
+    var suena = !callada;
     mu.innerHTML = suena ? ICON_ON : ICON_OFF;
-    mu.setAttribute('aria-label', suena ? 'Silenciar la música' : 'Activar la música');
+    mu.setAttribute('aria-label', (callada || musica.paused) ? 'Activar la música' : 'Silenciar la música');
     mu.setAttribute('aria-pressed', suena ? 'false' : 'true');
   }
   function suena() {
     if (callada) return;
-    ponT();
     var pr = musica.play();
     if (pr && pr.then) pr.then(pintaMu, function () { pintaMu(); });
   }
@@ -152,6 +155,7 @@
   }
   ['pointerdown', 'keydown', 'touchstart'].forEach(function (t) { addEventListener(t, primerGesto, true); });
   mu.addEventListener('click', function () {
+    /* silenciada o esperando el primer toque: el botón la pone a sonar; sonando: la silencia */
     if (callada || musica.paused) { callada = false; suena(); }
     else { callada = true; musica.pause(); }
     try { localStorage.drMute = callada ? '1' : '0'; } catch (e) {}

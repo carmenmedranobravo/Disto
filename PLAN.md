@@ -422,6 +422,19 @@ Leyenda: ✅ hecho · 🔄 en curso · ⏳ pendiente
 - ✅ Revisadas otra vez las flechas de los comentarios y la música en móvil, tablet y escritorio.
 - ✅ El repositorio de GitHub es público (se puede leer sin iniciar sesión). Lo último subido es «avances»; los cambios de las fases 63–67 están preparados (`git add`) pero falta el commit y el push.
 
+## Fase 68 · Imagen al compartir el enlace (22 dic 2026)
+
+- ✅ **Carmen:** que al compartir el enlace salga una foto con el logo de Disto distorsionado.
+- ✅ `assets/og-disto.jpg` (1200 × 630, 34 KB): el logo negro ondulado con copias naranja, azul y rosa detrás, centrado y con margen. Etiquetas `og:` y `twitter:card` en las seis páginas, con la dirección completa en https://disto-ashy.vercel.app/. Actualizada la descripción, que aún decía que la web era solo de LATIN MAFIA.
+
+## Fase 69 · Música en el iPhone: segundo intento (22 dic 2026)
+
+- ✅ **Carmen:** con la fase 65 ya publicada, en su iPhone la música seguía empezando de cero al cambiar de página y el icono salía tachado.
+- ✅ Causa probable: Safari acepta `currentTime` antes de cargar el audio y lo devuelve como si estuviera puesto, pero luego empieza en 0; como la comprobación se fiaba de ese valor, se daba por colocado y se guardaba el tiempo nuevo. Ahora se comprueba cuando ya hay audio (loadedmetadata, canplay, playing, seeked, timeupdate) y se vuelve a colocar hasta que está donde iba; solo entonces se guarda.
+- ✅ Icono: tachado solo si se ha silenciado. Esperando el primer toque sale normal, y pulsar el botón en ese estado la pone a sonar.
+- ✅ Carmen había vuelto a poner «Sin Un Plan» como música en `js/disto.js` (commit «cambios finales»); se respeta.
+- ⏳ Sin iPhone para probarlo: en Chrome vuelve al segundo 42 como debe. Que siga sonando sin tocar al cambiar de página sigue sin ser posible con páginas separadas.
+
 ## Pendiente (Carmen)
 
 - [x] Diseño de la PEC 3: sin enlace de Figma (lo hizo con Claude); anotado en el README.
