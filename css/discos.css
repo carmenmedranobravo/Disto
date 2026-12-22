@@ -75,10 +75,20 @@ html.dark #pg .dh .c img{filter:none}
 .is-mobile .dh .l,.is-mobile .dh .r{display:none}
 .is-mobile .dh .c{position:static;transform:none;width:88px}
 .is-mobile .it{top:max(110px,25vh);width:min(62vw,420px)}
-@media (orientation:landscape){.is-mobile .it{top:22vh;width:min(36vw,52vh)}.is-mobile .info{left:auto;max-width:52vw;bottom:84px}.is-mobile .info h2{font-size:clamp(28px,6vh,48px)}}
+@media (orientation:landscape){.is-mobile .it{top:22vh!important;width:min(36vw,52vh)!important}.is-mobile .info{left:auto;max-width:52vw;bottom:84px}.is-mobile .info h2{font-size:clamp(28px,6vh,48px)}}
 .is-mobile .info{left:16px;right:16px;bottom:96px;max-width:none;align-items:flex-end}
 .is-mobile .info h2{font-size:clamp(34px,9vw,60px)}
 .is-mobile .goo{width:min(200px,52vw)}
 .is-mobile .ttl{display:none}
 .is-mobile .dfoot.mini{left:16px;transform:none;bottom:28px}
 .is-mobile .dfoot.mini .d-mail{display:none}
+
+/* IA · fase 38 · Discos en móvil: todo cabe en la pantalla del iPhone (también con la barra de Safari):
+   la portada a la izquierda y la pila hacia la derecha sin salirse, el texto por encima de los botones */
+.is-mobile #pg,.is-mobile .stage{height:100dvh}
+.is-mobile .it{top:max(84px,calc(env(safe-area-inset-top,0px) + 70px));width:min(58vw,380px)}
+.is-mobile .info{bottom:calc(env(safe-area-inset-bottom,0px) + 118px);gap:5px}
+.is-mobile .info h2{font-size:clamp(30px,8.5vw,56px)}
+.is-mobile .goo{width:min(170px,46vw)}
+.is-mobile .dfoot.mini{bottom:calc(env(safe-area-inset-bottom,0px) + 30px);transform:scale(.8);transform-origin:0 100%}
+.is-mobile .dh{top:calc(env(safe-area-inset-top,0px) + 14px)}

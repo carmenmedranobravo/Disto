@@ -99,3 +99,14 @@
 @media(prefers-reduced-motion:reduce){.mq .tr,.seal2 svg{animation:none}}
 
 .tl{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:44px;padding:70px var(--gr,48px) 40px 48px;align-items:start}.tl h2{margin:0 0 18px;font:800 condensed 44px/1 "Bricolage Grotesque",sans-serif;text-transform:uppercase}.tl ol{list-style:none;margin:0;padding:0;counter-reset:t;border-top:2px solid var(--ink)}.tl li{counter-increment:t;display:grid;grid-template-columns:38px minmax(0,1fr) auto;gap:10px;align-items:baseline;padding:11px 0;border-bottom:1px solid #D4D4D0;font:500 16px/1.3 "Bricolage Grotesque",sans-serif}.tl li::before{content:counter(t,decimal-leading-zero);font:500 12px "Azeret Mono",monospace;color:#8A8A86}.tl li small{display:block;color:#8A8A86;font-size:13px}.tl li span{font:500 13px "Azeret Mono",monospace}.tl .tot{display:flex;justify-content:space-between;margin-top:12px;font:500 12px "Azeret Mono",monospace;color:#8A8A86;text-transform:uppercase}.tl .vs{display:grid;gap:26px}.tl .vid{aspect-ratio:16/9;border-radius:18px}.tl .cap{padding-top:10px;font:500 14px/1.35 "Bricolage Grotesque",sans-serif;color:#8A8A86}.tl .cap b{display:block;color:var(--ink);font-size:16px;text-transform:uppercase}@media(max-width:900px){.tl{grid-template-columns:1fr;padding:40px 16px}}
+
+/* IA · fase 38 · Del mes en móvil: los tres candidatos se ven nada más entrar, sin hacer scroll:
+   el primero ancho y los otros dos debajo, uno al lado del otro */
+.is-mobile .mq{font-size:44px;padding:.2em 0 .12em}
+.is-mobile .cand{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:10px;margin:0 12px;border-radius:24px}
+.is-mobile .cc{border-radius:16px}
+.is-mobile .cc:first-child{grid-column:1 / -1;aspect-ratio:16/10}
+.is-mobile .cc .bx{left:8px;right:8px;bottom:8px;border-radius:12px;padding:7px 8px 8px}
+.is-mobile .cc .bx b{font-size:15px}.is-mobile .cc .bx small{font-size:11px}
+.is-mobile .cc .nw{left:10px;top:10px}
+.is-mobile .cc .tg,.is-mobile .cc .vt{display:none}

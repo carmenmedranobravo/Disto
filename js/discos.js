@@ -15,8 +15,11 @@
     var x,y,z,op,f;
     /* IA · fase 24: en móvil la portada actual va centrada y la pila sube menos */
     var LAND=innerWidth>innerHeight,cw=e.offsetWidth||200;
-    var x0=MOV?(LAND?SW*.04:SW*.5-cw*.62):-SW*.03,ky=MOV?1.6:2.6,ry=MOV?-30:-38;
-    if(o>=0){x=x0+o*SP;y=-o*ky;z=-o*70;op=o>AHEAD-3?Math.max(0,(AHEAD-o)/3):1;f=Math.min(.7,o*.045)}
+    var x0=MOV?SW*.05:-SW*.03,ky=MOV?1.2:2.6,ry=MOV?-30:-38;
+    /* IA · fase 38: en móvil la pila cabe en el ancho: se ven unas 12 portadas detrás */
+    if(MOV){SP=Math.max(7,(SW*.97-x0-cw*.8)/12)}
+    var VIS=MOV?12:AHEAD-3;
+    if(o>=0){x=x0+o*SP;y=-o*ky;z=-o*70;op=o>VIS?Math.max(0,1-(o-VIS)/2):1;f=Math.min(.7,o*.045)}
     else{x=x0+o*SW*.22;y=-o*1.5;z=o*-90;op=Math.max(0,1+o*1.1);f=0}
     e.style.transform='translate3d('+x+'px,'+y+'vh,'+z+'px) rotateY('+ry+'deg)';
     e.style.opacity=op;e.style.setProperty('--f',f);e.style.zIndex=Math.round(300-o*10);

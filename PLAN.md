@@ -266,3 +266,17 @@ Cada cambio nuevo se añade al final de la fase en la que estés (o en una fase 
 - ✅ **Carmen:** pasa un PDF («Discos Raros: textos de las fichas») con el texto de los 27 discos: dos párrafos y cinco datos (canciones y duración, salida, artista o miembros, mejor canción con reproducciones en Spotify, escucha también).
 - ✅ Volcados tal cual en `js/fichas.js`. En `js/catalogo.js` se actualizan artista, tipo, fecha y género de cada disco según el PDF (p. ej. Cruzzi, D.Valentino, «Hijos de la Ruina» como artista del Vol. 3, «Fred again.. & LATIN MAFIA», San Jorge el 23 abr 2025) y el orden pasa a ser el del PDF (San Jorge 26, Cicatrices 27). Casanova, que no está en el PDF, queda en el 28 con su texto anterior.
 - Las búsquedas de «Escuchar en YouTube» se rehacen con el nuevo artista y título.
+
+## Fase 37 · Enlaces a Spotify (22 dic 2026)
+
+- ✅ **Carmen:** el botón de la ficha tiene que llevar a Spotify, no a YouTube.
+- ✅ «Escuchar en YouTube» pasa a «Escuchar en Spotify». Cada disco abre la búsqueda de su artista y título en Spotify (open.spotify.com/search/…), porque el PDF no traía los enlaces directos a cada álbum. Si Carmen pasa los enlaces exactos, basta con cambiar el campo `url` de cada disco en `js/catalogo.js`.
+- Los dos vídeos de YouTube que había (Daisy y 9 months & 50 hours) se guardan en el campo `yt`.
+
+## Fase 38 · Arreglos de móvil vistos en iPhone (22 dic 2026)
+
+- ✅ **Carmen** (capturas de su iPhone en la web publicada): Vídeo no era responsive; en la ficha el contenido asomaba por encima de la cabecera al hacer scroll; en Del mes quiere ver los candidatos sin hacer scroll; Discos tenía que verse entero.
+- ✅ Común: en móvil el margen derecho reservado a los botones (--gr) baja de 72 a 16 px; la franja superior cubre también la barra de estado del iPhone (env(safe-area-inset-top)) y se añade `theme-color` blanco.
+- ✅ Vídeo: una sola cuadrícula de dos columnas sin huecos, vídeos a todo el ancho, textos que no se salen; «Cómo curamos» en una columna.
+- ✅ Del mes: los tres candidatos caben en la primera pantalla (el primero ancho y los otros dos debajo) y la cinta «CANDIDATOS» es más baja.
+- ✅ Discos: la pila de portadas cabe en el ancho (portada a la izquierda y unas 12 detrás), el texto queda por encima de los botones y el pie no se corta con la barra de Safari (100dvh y safe-area).

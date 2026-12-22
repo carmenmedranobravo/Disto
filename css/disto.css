@@ -173,3 +173,11 @@ html.dark #mlogo img{filter:invert(1)}
 
 /* IA · fase 35: el pie del menú lateral lleva el copyright en lugar de Instagram / Bandcamp */
 .sb-copy{justify-content:center;margin-bottom:0;text-align:center;letter-spacing:.04em}
+
+/* IA · fase 38 · iPhone: la franja superior cubre también la zona de la barra de estado
+   (viewport-fit=cover), así el contenido ya no asoma por encima al hacer scroll */
+.is-mobile{--gr:16px}
+.is-mobile body:not([data-noscroll]):not([data-hscroll])::before{height:calc(64px + env(safe-area-inset-top,0px))}
+.is-mobile body:not([data-noscroll]):not([data-hscroll]) #pg{padding-top:calc(76px + env(safe-area-inset-top,0px))}
+.is-mobile #mlogo{top:calc(16px + env(safe-area-inset-top,0px))}
+.is-mobile #mbtn{top:calc(12px + env(safe-area-inset-top,0px))}

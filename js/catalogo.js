@@ -12,7 +12,7 @@ window.DISTO_CATALOGO = [
     "img": "assets/discos/agorazein-siempre.jpg",
     "fb": "assets/discos/agorazein-siempre.jpg",
     "yt": "",
-    "url": "https://www.youtube.com/results?search_query=Agorazein+Siempre",
+    "url": "https://open.spotify.com/search/Agorazein%20Siempre",
     "nota": "Son 15 canciones que funcionan casi como una despedida del grupo antes de que cada uno siguiera su camino."
   },
   {
@@ -24,7 +24,7 @@ window.DISTO_CATALOGO = [
     "img": "assets/discos/barryb-imc.jpg",
     "fb": "assets/discos/barryb-imc.jpg",
     "yt": "",
-    "url": "https://www.youtube.com/results?search_query=Barry+B+Infancia+mal+calibrada",
+    "url": "https://open.spotify.com/search/Barry%20B%20Infancia%20mal%20calibrada",
     "nota": "En siete canciones vuelve a su infancia para entender qué se torció y qué queda de aquello en el adulto que es hoy."
   },
   {
@@ -36,7 +36,7 @@ window.DISTO_CATALOGO = [
     "img": "assets/discos/boncalso-hs.jpg",
     "fb": "assets/discos/boncalso-hs.jpg",
     "yt": "",
-    "url": "https://www.youtube.com/results?search_query=Bon+Calso+Headshot",
+    "url": "https://open.spotify.com/search/Bon%20Calso%20Headshot",
     "nota": "Headshot es un disparo corto: seis canciones en un cuarto de hora."
   },
   {
@@ -48,7 +48,7 @@ window.DISTO_CATALOGO = [
     "img": "assets/discos/boncalso-ns.jpg",
     "fb": "assets/discos/boncalso-ns.jpg",
     "yt": "",
-    "url": "https://www.youtube.com/results?search_query=Bon+Calso+N%C3%BAmero+7",
+    "url": "https://open.spotify.com/search/Bon%20Calso%20N%C3%BAmero%207",
     "nota": "Es también un disco de amigos: por sus 15 canciones pasan mvrk, Diego 900, L’haine, Juicy BAE, Aleesha, Enry-K, superreservao y Guxo."
   },
   {
@@ -60,7 +60,7 @@ window.DISTO_CATALOGO = [
     "img": "assets/discos/cruzzi-ccv.jpg",
     "fb": "assets/discos/cruzzi-ccv.jpg",
     "yt": "",
-    "url": "https://www.youtube.com/results?search_query=Cruzzi+%E2%98%89c%C3%A1ncer+%E2%86%91capricornio+%E2%98%BEvirgo",
+    "url": "https://open.spotify.com/search/Cruzzi%20c%C3%A1ncer%20capricornio%20virgo",
     "nota": "Son tres canciones y diez minutos, más cerca del R&B que del rap."
   },
   {
@@ -72,7 +72,7 @@ window.DISTO_CATALOGO = [
     "img": "assets/discos/cruzzi-mc.jpg",
     "fb": "assets/discos/cruzzi-mc.jpg",
     "yt": "",
-    "url": "https://www.youtube.com/results?search_query=Cruzzi+Maracucho+Bueno+Muere+Chiquito",
+    "url": "https://open.spotify.com/search/Cruzzi%20Maracucho%20Bueno%20Muere%20Chiquito",
     "nota": "Maracucho es como se llama a la gente de Maracaibo, un guiño a sus raíces venezolanas."
   },
   {
@@ -84,7 +84,7 @@ window.DISTO_CATALOGO = [
     "img": "assets/discos/diego900-leds.jpg",
     "fb": "assets/discos/diego900-leds.jpg",
     "yt": "",
-    "url": "https://www.youtube.com/results?search_query=Diego+900+La+Espalda+del+Sol",
+    "url": "https://open.spotify.com/search/Diego%20900%20La%20Espalda%20del%20Sol",
     "nota": "Son 18 canciones que van del rap al R&B sin prisa, con temas largos y un hilo que las une."
   },
   {
@@ -96,7 +96,7 @@ window.DISTO_CATALOGO = [
     "img": "assets/discos/drake-d.jpg",
     "fb": "assets/discos/drake-d.jpg",
     "yt": "",
-    "url": "https://www.youtube.com/results?search_query=Drake+For+All+The+Dogs",
+    "url": "https://open.spotify.com/search/Drake%20For%20All%20The%20Dogs",
     "nota": "En casi hora y media junta rap, R&B y desamor, con SZA, J."
   },
   {
@@ -108,7 +108,7 @@ window.DISTO_CATALOGO = [
     "img": "assets/discos/dvalentino-rr.jpg",
     "fb": "assets/discos/dvalentino-rr.jpg",
     "yt": "",
-    "url": "https://www.youtube.com/results?search_query=D.Valentino+Rosa%26Rojo",
+    "url": "https://open.spotify.com/search/D.Valentino%20Rosa%20Rojo",
     "nota": "Con Rosa&Rojo bajó las revoluciones: melodías más lentas, letras de amor y deseo, y el autotune de siempre."
   },
   {
@@ -120,7 +120,7 @@ window.DISTO_CATALOGO = [
     "img": "assets/discos/hjdlr-vol3.jpg",
     "fb": "assets/discos/hjdlr-vol3.jpg",
     "yt": "",
-    "url": "https://www.youtube.com/results?search_query=Hijos+de+la+Ruina+Hijos+de+la+Ruina%2C+Vol.+3",
+    "url": "https://open.spotify.com/search/Hijos%20de%20la%20Ruina%20Hijos%20de%20la%20Ruina%2C%20Vol.%203",
     "nota": "Son siete canciones sobre la noche, los excesos y la amistad, con estribillos pensados para cantarse a gritos en un concierto."
   },
   {
@@ -132,7 +132,7 @@ window.DISTO_CATALOGO = [
     "img": "assets/discos/latinmafia-9m50h.jpg",
     "fb": "assets/discos/latinmafia-9m50h.jpg",
     "yt": "mDtud5fLgFQ",
-    "url": "https://www.youtube.com/watch?v=mDtud5fLgFQ",
+    "url": "https://open.spotify.com/search/Fred%20again..%20LATIN%20MAFIA%209%20months%2050%20hours",
     "nota": "Terminaron el mixtape en Ciudad de México, en directo por YouTube, con millones de personas mirando.",
     "mes": true
   },
@@ -145,7 +145,7 @@ window.DISTO_CATALOGO = [
     "img": "assets/discos/latinmafia-tldted.jpg",
     "fb": "assets/discos/latinmafia-tldted.jpg",
     "yt": "",
-    "url": "https://www.youtube.com/results?search_query=LATIN+MAFIA+Todos+los+d%C3%ADas+todo+el+d%C3%ADa",
+    "url": "https://open.spotify.com/search/LATIN%20MAFIA%20Todos%20los%20d%C3%ADas%20todo%20el%20d%C3%ADa",
     "nota": "Habla de la ansiedad, la fama y la sensación de no llegar a todo, y salta del pop al flamenco o al punk."
   },
   {
@@ -157,7 +157,7 @@ window.DISTO_CATALOGO = [
     "img": "assets/discos/mvrk-lfqmt.jpg",
     "fb": "assets/discos/mvrk-lfqmt.jpg",
     "yt": "",
-    "url": "https://www.youtube.com/results?search_query=mvrk+La+fe+que+me+tengas",
+    "url": "https://open.spotify.com/search/mvrk%20La%20fe%20que%20me%20tengas",
     "nota": "Son 11 canciones cortas, melódicas y con un punto triste, que lo colocaron entre los nombres nuevos a seguir."
   },
   {
@@ -169,7 +169,7 @@ window.DISTO_CATALOGO = [
     "img": "assets/discos/nicomiseria-vda.jpg",
     "fb": "assets/discos/nicomiseria-vda.jpg",
     "yt": "",
-    "url": "https://www.youtube.com/results?search_query=Nico+Miseria+Tercer+Verano+del+Amor",
+    "url": "https://open.spotify.com/search/Nico%20Miseria%20Tercer%20Verano%20del%20Amor",
     "nota": "Ese gusto por la cultura se nota en los títulos, que citan a Debussy y a Mozart."
   },
   {
@@ -181,7 +181,7 @@ window.DISTO_CATALOGO = [
     "img": "assets/discos/nirvana-nm.jpg",
     "fb": "assets/discos/nirvana-nm.jpg",
     "yt": "",
-    "url": "https://www.youtube.com/results?search_query=Nirvana+Nevermind",
+    "url": "https://open.spotify.com/search/Nirvana%20Nevermind",
     "nota": "Nadie esperaba que vendiera tanto."
   },
   {
@@ -193,7 +193,7 @@ window.DISTO_CATALOGO = [
     "img": "assets/discos/raphielchoo-s.jpg",
     "fb": "assets/discos/raphielchoo-s.jpg",
     "yt": "",
-    "url": "https://www.youtube.com/results?search_query=Ralphie+Choo+Supernova",
+    "url": "https://open.spotify.com/search/Ralphie%20Choo%20Supernova",
     "nota": "Mezcla flamenco, música clásica, trap y electrónica sin quedarse quieto en ningún sitio."
   },
   {
@@ -205,7 +205,7 @@ window.DISTO_CATALOGO = [
     "img": "assets/discos/rusowsky-d.jpg",
     "fb": "assets/discos/rusowsky-d.jpg",
     "yt": "yrgTEtyRE8M",
-    "url": "https://www.youtube.com/watch?v=yrgTEtyRE8M",
+    "url": "https://open.spotify.com/search/rusowsky%20Daisy",
     "nota": "Lo produjo casi entero él mismo: 13 canciones que saltan del R&B al flamenco, el jazz o el reguetón."
   },
   {
@@ -217,7 +217,7 @@ window.DISTO_CATALOGO = [
     "img": "assets/discos/tyler-igor.jpg",
     "fb": "assets/discos/tyler-igor.jpg",
     "yt": "",
-    "url": "https://www.youtube.com/results?search_query=Tyler%2C+The+Creator+IGOR",
+    "url": "https://open.spotify.com/search/Tyler%2C%20The%20Creator%20IGOR",
     "nota": "Cuenta un triángulo amoroso de principio a fin, desde el flechazo hasta el «¿seguimos siendo amigos?» del cierre."
   },
   {
@@ -229,7 +229,7 @@ window.DISTO_CATALOGO = [
     "img": "assets/discos/articmonkeys-am.jpg",
     "fb": "assets/discos/articmonkeys-am.jpg",
     "yt": "",
-    "url": "https://www.youtube.com/results?search_query=Arctic+Monkeys+AM",
+    "url": "https://open.spotify.com/search/Arctic%20Monkeys%20AM",
     "nota": "Se grabó en California, con riffs pesados y ritmos sacados del hip hop."
   },
   {
@@ -241,7 +241,7 @@ window.DISTO_CATALOGO = [
     "img": "assets/discos/judeline.jpg",
     "fb": "assets/discos/judeline.jpg",
     "yt": "",
-    "url": "https://www.youtube.com/results?search_query=Judeline+Bodhiria",
+    "url": "https://open.spotify.com/search/Judeline%20Bodhiria",
     "nota": "Bodhiria es un lugar inventado, una especie de limbo donde vive Angel-A, su alter ego, atrapada en una ruptura y con miedo a que la olviden."
   },
   {
@@ -253,7 +253,7 @@ window.DISTO_CATALOGO = [
     "img": "assets/discos/badgyal-mascara.jpg",
     "fb": "assets/discos/badgyal-mascara.jpg",
     "yt": "",
-    "url": "https://www.youtube.com/results?search_query=Bad+Gyal+M%C3%A1s+Cara",
+    "url": "https://open.spotify.com/search/Bad%20Gyal%20M%C3%A1s%20Cara",
     "nota": "Es su lista de reproducción soñada: los sonidos con los que creció, del reguetón de los 2000 al dancehall, la guaracha o el merengue house."
   },
   {
@@ -265,7 +265,7 @@ window.DISTO_CATALOGO = [
     "img": "assets/discos/gorillaz-demondays.jpg",
     "fb": "assets/discos/gorillaz-demondays.jpg",
     "yt": "",
-    "url": "https://www.youtube.com/results?search_query=Gorillaz+Demon+Days",
+    "url": "https://open.spotify.com/search/Gorillaz%20Demon%20Days",
     "nota": "Lo produjo Danger Mouse y funciona como un viaje por una noche oscura, con guerra, miedo y algo de esperanza al final."
   },
   {
@@ -277,7 +277,7 @@ window.DISTO_CATALOGO = [
     "img": "assets/discos/lanadelrey-ocean.jpg",
     "fb": "assets/discos/lanadelrey-ocean.jpg",
     "yt": "",
-    "url": "https://www.youtube.com/results?search_query=Lana+Del+Rey+Did+you+know+that+there%27s+a+tunnel+under+Ocean+Blvd",
+    "url": "https://open.spotify.com/search/Lana%20Del%20Rey%20Did%20you%20know%20that%20there%27s%20a%20tunnel%20under%20Ocean%20Blvd",
     "nota": "Lo usa para preguntarse si a ella también la olvidarán."
   },
   {
@@ -289,7 +289,7 @@ window.DISTO_CATALOGO = [
     "img": "assets/discos/thefray-htsal.jpg",
     "fb": "assets/discos/thefray-htsal.jpg",
     "yt": "",
-    "url": "https://www.youtube.com/results?search_query=The+Fray+How+to+Save+a+Life",
+    "url": "https://open.spotify.com/search/The%20Fray%20How%20to%20Save%20a%20Life",
     "nota": "La canción que le da título nació de su experiencia como mentor de un chico con problemas, y de no saber cómo ayudarle."
   },
   {
@@ -301,7 +301,7 @@ window.DISTO_CATALOGO = [
     "img": "assets/discos/tlc-fanmail.jpg",
     "fb": "assets/discos/tlc-fanmail.jpg",
     "yt": "",
-    "url": "https://www.youtube.com/results?search_query=TLC+FanMail",
+    "url": "https://open.spotify.com/search/TLC%20FanMail",
     "nota": "Está dedicado a los fans que les escribían cartas, y suena y se ve como el futuro visto desde 1999: voces robóticas, internet y estética digital."
   },
   {
@@ -313,7 +313,7 @@ window.DISTO_CATALOGO = [
     "img": "assets/discos/recycledj-snj.jpg",
     "fb": "assets/discos/recycledj-snj.jpg",
     "yt": "",
-    "url": "https://www.youtube.com/results?search_query=Recycled+J+San+Jorge",
+    "url": "https://open.spotify.com/search/Recycled%20J%20San%20Jorge",
     "nota": "Llegó en dos partes: 17 canciones en enero y otras 14 en abril."
   },
   {
@@ -325,7 +325,7 @@ window.DISTO_CATALOGO = [
     "img": "assets/discos/nyw-cicatrices.jpg",
     "fb": "assets/discos/nyw-cicatrices.jpg",
     "yt": "",
-    "url": "https://www.youtube.com/results?search_query=Natos+y+Waor+Cicatrices",
+    "url": "https://open.spotify.com/search/Natos%20y%20Waor%20Cicatrices",
     "nota": "El resultado son 13 canciones sobre lo bueno y lo malo que los ha marcado: la fama, los excesos, la familia y la gente que se queda por el camino."
   },
   {
@@ -337,7 +337,7 @@ window.DISTO_CATALOGO = [
     "img": "assets/discos/recycledj-casanova.jpg",
     "fb": "assets/discos/recycledj-casanova.jpg",
     "yt": "",
-    "url": "https://www.youtube.com/results?search_query=Recycled+J+Casanova",
+    "url": "https://open.spotify.com/search/Recycled%20J%20Casanova",
     "nota": "Doce canciones en solitario sobre las formas del amor."
   }
 ];
