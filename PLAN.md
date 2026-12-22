@@ -416,13 +416,18 @@ Leyenda: ✅ hecho · 🔄 en curso · ⏳ pendiente
 - ✅ **Carmen:** una flecha a cada lado de la caja de comentarios para pasarlos más fácil.
 - ✅ Botones #qprev / #qnext con el estilo de los botones flotantes y flechas Remix, a medio salir del recuadro; dan la vuelta al llegar al final, actualizan los puntos y reinician el paso automático. Las comillas se han separado un poco de los bordes para que no se toquen, también en móvil.
 
+## Fase 67 · Comprobación final antes de entregar (22 dic 2026)
+
+- ✅ Referencia del diseño de la PEC 3 en el repositorio: `docs/pec3/wireframe-disto.html` (wireframe navegable hecho con Claude) y `docs/pec3/wireframe-inicio.png`, enlazados en el README.
+- ✅ Revisadas otra vez las flechas de los comentarios y la música en móvil, tablet y escritorio.
+- ✅ El repositorio de GitHub es público (se puede leer sin iniciar sesión). Lo último subido es «avances»; los cambios de las fases 63–67 están preparados (`git add`) pero falta el commit y el push.
+
 ## Pendiente (Carmen)
 
 - [x] Diseño de la PEC 3: sin enlace de Figma (lo hizo con Claude); anotado en el README.
 - [x] «Cambios realizados manualmente» y las cinco respuestas de la comparación, escritas por Carmen y copiadas tal cual en el README.
-- [ ] Otras herramientas de IA, si has usado alguna.
 - [ ] `git add .`, commit y push; comprobar la web publicada en el iPhone.
-- [ ] Entregar en Classroom: enlace del repositorio, README y enlace de Figma.
+- [ ] Entregar en Classroom: enlace del repositorio (el README ya lleva la referencia al diseño de la PEC 3, en docs/pec3/).
 
 ---
 

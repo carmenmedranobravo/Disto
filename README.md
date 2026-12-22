@@ -8,7 +8,7 @@ Esta es la **segunda versión** del proyecto, hecha con ayuda de inteligencia ar
 
 - **Repositorio:** https://github.com/carmenmedranobravo/Disto
 - **Web publicada:** https://disto-ashy.vercel.app
-- **Diseño (PEC 3):** no hay enlace de Figma; el diseño de la PEC 3 de la versión con IA lo hice con Claude.
+- **Diseño (PEC 3):** no hay enlace de Figma; el diseño de la PEC 3 de la versión con IA lo hice con Claude. Está en el repositorio: [docs/pec3/wireframe-disto.html](docs/pec3/wireframe-disto.html) (el wireframe navegable de las cinco páginas; ábrelo en el navegador) y una captura del inicio en [docs/pec3/wireframe-inicio.png](docs/pec3/wireframe-inicio.png).
 - **Tecnologías:** solo HTML, CSS y JavaScript (sin frameworks ni librerías).
 
 ---
@@ -47,6 +47,7 @@ Disto/
 │   └── inicio.js, discos.js, galeria.js, video.js, disco-del-mes.js, disco.js
 ├── assets/                imágenes, recortes, portadas (discos/), vídeos ligeros (video/) y música (audio/)
 ├── media/                 material original de Carmen (los vídeos pesados están en .gitignore)
+├── docs/pec3/            diseño de la PEC 3 (wireframe navegable y captura)
 ├── agents/  skills/       definición de agentes y ajustes (ver AGENTS.md y SKILLS.md)
 ├── PLAN.md                historial del proyecto, fase a fase
 └── README.md

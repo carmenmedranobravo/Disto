@@ -113,7 +113,7 @@
      el volumen no se puede cambiar desde JavaScript). */
   var ICON_ON = '<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="none" stroke="#0B0B0B" stroke-width="2" stroke-linejoin="round"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="#0B0B0B" stroke-width="2" stroke-linecap="round"/></svg>';
   var ICON_OFF = '<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="none" stroke="#0B0B0B" stroke-width="2" stroke-linejoin="round"/><path d="M16 9l6 6M22 9l-6 6" fill="none" stroke="#0B0B0B" stroke-width="2" stroke-linecap="round"/></svg>';
-  var musica = new Audio('assets/audio/neo-roneo.m4a');
+  var musica = new Audio('assets/audio/sin-un-plan.m4a');
   musica.loop = true; musica.volume = 0.35; musica.preload = 'auto';
   var callada = false;
   try { callada = localStorage.drMute === '1'; } catch (e) {}
