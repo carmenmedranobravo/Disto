@@ -446,6 +446,12 @@ Leyenda: ✅ hecho · 🔄 en curso · ⏳ pendiente
 - ✅ Nueva imagen `assets/og-disto-2.jpg` (1200×630, 22 KB, nombre nuevo para que WhatsApp no use la guardada): logo de 460 px dentro del cuadrado central, distorsión suave, los colores solo asoman por el borde. Comprobado a 80 px: se lee DISTO.
 - ✅ `og:title` y `twitter:title` = «Disto» en las 6 páginas; la descripción se queda. `assets/og-disto.jpg` ya no se usa (Carmen puede borrarlo).
 
+## Fase 72 · Música solo en ordenador (22 dic 2026)
+
+- ✅ **Carmen:** en el móvil la música parecía que fallaba al cambiar de página; la quiere solo en ordenador.
+- ✅ `js/disto.js`: si el puntero es táctil y no hay hover (móviles y tablets), no se crea el audio, no sale el botón #mu y no se descarga el archivo. Se decide por el puntero, no por el ancho: una ventana estrecha en el ordenador la mantiene. Los otros dos botones flotantes se juntan solos.
+- ✅ Comprobado en Chrome: en escritorio 3 botones y el audio se descarga; simulando pantalla táctil, 2 botones y ninguna descarga de audio. README al día.
+
 ## Pendiente (Carmen)
 
 - [x] Diseño de la PEC 3: sin enlace de Figma (lo hizo con Claude); anotado en el README.

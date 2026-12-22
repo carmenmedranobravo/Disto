@@ -111,6 +111,11 @@
      empieza con el primer clic, toque o tecla. Al cambiar de página sigue por donde iba
      y recuerda si estaba silenciada. El archivo ya está bajado de volumen (en iPhone
      el volumen no se puede cambiar desde JavaScript). */
+  /* IA · fase 72: solo en ordenador. En móvil y tablet (pantalla táctil, sin ratón) la música se cortaba en cada
+     página y parecía que la web fallaba: ahí ni suena, ni sale el botón, ni se descarga el audio. Se decide por el
+     tipo de puntero, no por el ancho: una ventana estrecha en el ordenador la mantiene. */
+  var conRaton = !(matchMedia('(pointer: coarse)').matches && !matchMedia('(hover: hover)').matches);
+  if (conRaton) (function () {
   var ICON_ON = '<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="none" stroke="#0B0B0B" stroke-width="2" stroke-linejoin="round"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="#0B0B0B" stroke-width="2" stroke-linecap="round"/></svg>';
   var ICON_OFF = '<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="none" stroke="#0B0B0B" stroke-width="2" stroke-linejoin="round"/><path d="M16 9l6 6M22 9l-6 6" fill="none" stroke="#0B0B0B" stroke-width="2" stroke-linecap="round"/></svg>';
   /* IA · fase 69: en Safari de iPhone el arreglo de la fase 65 no bastaba. Safari acepta currentTime antes de
@@ -173,6 +178,7 @@
   setInterval(guardaT, 1000);
   pintaMu();
   suena();
+  })();
 
   /* IA · fase 53-54: filtro «gelatina» como el logo para la palabra del cartel del menú */
   (function () {

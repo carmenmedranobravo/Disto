@@ -57,7 +57,7 @@ Disto/
 
 1. **Menú móvil** (`js/disto.js`): en móvil y tablet vertical el menú lateral se abre con el botón «Menú» y se cierra con el velo, con *Escape* o con «Cerrar». Usa `aria-expanded`.
 2. **Tema claro / oscuro**: se guarda en `localStorage` y se mantiene entre páginas.
-3. **Música de fondo con botón de silenciar**: *neo roneo* en bucle y a volumen bajo. Empieza con el primer clic o toque (los navegadores no dejan que suene sola), sigue por donde iba al cambiar de página y recuerda si está silenciada.
+3. **Música de fondo con botón de silenciar (solo en ordenador)**: *Sin Un Plan* (Bon Calso) en bucle y a volumen bajo. Empieza con el primer clic (los navegadores no dejan que suene sola), sigue por donde iba al cambiar de página y recuerda si está silenciada. En móvil y tablet no suena ni sale el botón, porque se cortaba en cada página.
 4. **Recorrido horizontal del inicio** (`js/inicio.js`): la rueda y las flechas mueven el collage de lado; zoom del logo, fundido a negro y distorsión de un segundo y medio.
 5. **Carrusel 3D** (`js/discos.js`): rueda, arrastre, teclado y clic.
 6. **Páginas que se pintan a partir de los datos**: Galería, Vídeo y las fichas se construyen desde `catalogo.js`, `fichas.js` y `videos.js`.
