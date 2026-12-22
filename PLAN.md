@@ -435,6 +435,17 @@ Leyenda: ✅ hecho · 🔄 en curso · ⏳ pendiente
 - ✅ Carmen había vuelto a poner «Sin Un Plan» como música en `js/disto.js` (commit «cambios finales»); se respeta.
 - ⏳ Sin iPhone para probarlo: en Chrome vuelve al segundo 42 como debe. Que siga sonando sin tocar al cambiar de página sigue sin ser posible con páginas separadas.
 
+## Fase 70 · Enlace de Instagram (22 dic 2026)
+
+- ✅ **Carmen:** el botón de Instagram del pie debe ir a Instagram en otra pestaña. En las 6 páginas lleva ahora `href="https://www.instagram.com/"`, `target="_blank"`, `rel="noopener noreferrer"` y la etiqueta «Instagram (se abre en otra pestaña)». Sin perfil concreto: Carmen no ha dado ninguna cuenta.
+- ✅ Los demás enlaces externos (Spotify y YouTube) ya se abrían en otra pestaña; ahora todos llevan `rel="noopener noreferrer"`.
+
+## Fase 71 · Vista previa del enlace más pequeña (22 dic 2026)
+
+- ✅ **Carmen:** en WhatsApp el logo salía demasiado grande y la distorsión no dejaba leerlo; el título debía ser solo «Disto».
+- ✅ Nueva imagen `assets/og-disto-2.jpg` (1200×630, 22 KB, nombre nuevo para que WhatsApp no use la guardada): logo de 460 px dentro del cuadrado central, distorsión suave, los colores solo asoman por el borde. Comprobado a 80 px: se lee DISTO.
+- ✅ `og:title` y `twitter:title` = «Disto» en las 6 páginas; la descripción se queda. `assets/og-disto.jpg` ya no se usa (Carmen puede borrarlo).
+
 ## Pendiente (Carmen)
 
 - [x] Diseño de la PEC 3: sin enlace de Figma (lo hizo con Claude); anotado en el README.
