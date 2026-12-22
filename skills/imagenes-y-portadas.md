@@ -6,4 +6,6 @@
 - Peso orientativo: menos de 300 KB por imagen (comprimir si pasa de ahí).
 - Siempre con `alt` descriptivo; si es decorativa, `alt=""`.
 - Imagen remota (Deezer, YouTube) → con copia local en `data-fb` por si no carga.
-- Nuevo disco en el catálogo → añadirlo en `js/catalogo.js` con título, artista, tipo, fecha, estilo, imagen y nota.
+- Portadas del catálogo en `assets/discos/` (cuadradas, máx. 800 px).
+- Nuevo disco → añadirlo en `js/catalogo.js` (título, artista, tipo, fecha, género, imagen) y su ficha en `js/fichas.js` (dos párrafos y datos).
+- Comprobar siempre que la portada corresponde al texto que la acompaña.

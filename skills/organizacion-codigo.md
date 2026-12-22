@@ -3,9 +3,9 @@
 ## Dónde va cada cosa
 - `css/disto.css` → todo lo que comparten varias páginas.
 - `css/<página>.css` → solo lo de esa página.
-- `js/disto.js` → comportamiento común (menú, tema, barra, vídeos).
+- `js/disto.js` → comportamiento común (menú, tema, música de fondo, botón subir, cartel del menú).
 - `js/<página>.js` → interacciones de esa página.
-- `js/catalogo.js` → datos de los discos (no mezclar datos con lógica).
+- `js/catalogo.js`, `js/fichas.js` y `js/videos.js` → datos (discos, fichas y vídeos). No mezclar datos con lógica.
 
 ## Orden de carga en cada HTML
 1. En `<head>`: fuentes, `js/respaldo.js`, el script corto del tema, `css/disto.css`, `css/<página>.css`.

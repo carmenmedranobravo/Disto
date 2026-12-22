@@ -81,19 +81,6 @@ Leyenda: ✅ hecho · 🔄 en curso · ⏳ pendiente
 - ✅ Se añaden 23 elementos en los huecos, con el mismo estilo (carátulas giradas, alguna redonda, recortes, pegatinas de estrella y flechas): portadas con un perro dibujado, el smiley, MVRK, la diana, el retrato rosa, la calavera, la roja y blanca, la de las dos figuras, la del bebé bajo el agua, la del rostro, la del edificio y la del coche; recortes de Barry B con el teléfono, el garabato NSQK, la señal One Way, el sello de lacre, los ojos rojos y el búho y cocodrilo; tres pegatinas y dos flechas.
 - ✅ Ninguna imagen añadida repite una que ya estuviera en el wireframe.
 
-## Pendiente (Carmen)
-
-- ⏳ Revisar la web en el navegador y en el móvil, y anotar los cambios manuales (README y cabeceras `Revisado por Carmen`).
-- ⏳ Pegar el enlace de Figma de la PEC 3 en el README.
-- ⏳ Escribir la comparación con el proyecto manual en el README.
-- ⏳ Crear el repositorio en GitHub, subirlo (`git push`) y entregar el enlace en Classroom antes del 22/12/2026.
-
----
-
-### Cómo seguir este archivo
-
-Cada cambio nuevo se añade al final de la fase en la que estés (o en una fase nueva) con la fecha, quién lo hizo y por qué. Haz también un commit de git con un mensaje que lo resuma.
-
 ## Fase 9 · Inicio con la referencia de Studio Monstro (21 dic 2026)
 
 - ✅ **Carmen:** la home tiene que seguir la idea de studiomonstro.com, pero con carátulas de discos y otros elementos, y con el recorrido hacia la derecha. Pasa siete capturas de la referencia.
@@ -406,3 +393,39 @@ Cada cambio nuevo se añade al final de la fase en la que estés (o en una fase 
 ## Fase 62 · Sin línea de scroll en toda la web (22 dic 2026)
 
 - ✅ **Carmen:** quitar también la línea del inicio. Fuera #bar/#thumb del HTML, sus reglas de css/disto.css y el código de js/disto.js. En js/inicio.js la función de scroll (ahora alScroll) sigue moviendo la intro y escondiendo el logo al final.
+
+## Fase 63 · Repaso final con el enunciado y la rúbrica (22 dic 2026)
+
+- ✅ **Carmen:** pasó el enunciado y la rúbrica de la PEC 06 para comprobar que se cumple todo.
+- ✅ HTML: las seis páginas con `lang="es"`, un `h1`, `alt` en todas las imágenes y sin ids repetidos; quitado un `</div>` sobrante en el inicio. Todos los enlaces y archivos locales existen.
+- ✅ Responsive: sin scroll horizontal en 393, 820, 1024 y 1440 px; menú abierto revisado. Al abrir el menú, el foco va a la página actual.
+- ✅ Documentos al día: README (repositorio, web publicada, 32 discos, vídeos, música, prompts reales, comparación con propuesta de datos), AGENTS (+ agente de contenido y multimedia), SKILLS (+ vídeos y audio), `.gitattributes` con vídeo y audio como binarios.
+
+## Fase 64 · Respuestas de Carmen en el README (22 dic 2026)
+
+- ✅ Carmen escribió los cambios manuales y las cinco respuestas de la comparación; se copian tal cual en el README. La PEC 3 de la versión con IA no tiene Figma: la hizo con Claude.
+
+## Fase 65 · La música sigue por donde iba en el móvil (22 dic 2026)
+
+- ✅ **Carmen:** en el móvil, al cambiar de página la canción se paraba y empezaba de nuevo.
+- ✅ Causa: mientras la canción esperaba al primer toque se guardaba un 0 cada segundo, y Safari ignora `currentTime` si se fija antes de tener los metadatos. Ahora el punto se aplica en `loadedmetadata` y justo antes de sonar, y solo se guarda si está sonando (también al pulsar un enlace, en `pagehide` y en `visibilitychange`). Probado: con la canción en el segundo 42, la página siguiente arranca en el 42.
+- ⏳ Que siga sonando sin un toque al cambiar de página no es posible con páginas separadas: Safari exige un gesto en cada carga. Se descartó convertir la web en una sola página el día de la entrega.
+
+## Fase 66 · Flechas en los comentarios de Del mes (22 dic 2026)
+
+- ✅ **Carmen:** una flecha a cada lado de la caja de comentarios para pasarlos más fácil.
+- ✅ Botones #qprev / #qnext con el estilo de los botones flotantes y flechas Remix, a medio salir del recuadro; dan la vuelta al llegar al final, actualizan los puntos y reinician el paso automático. Las comillas se han separado un poco de los bordes para que no se toquen, también en móvil.
+
+## Pendiente (Carmen)
+
+- [x] Diseño de la PEC 3: sin enlace de Figma (lo hizo con Claude); anotado en el README.
+- [x] «Cambios realizados manualmente» y las cinco respuestas de la comparación, escritas por Carmen y copiadas tal cual en el README.
+- [ ] Otras herramientas de IA, si has usado alguna.
+- [ ] `git add .`, commit y push; comprobar la web publicada en el iPhone.
+- [ ] Entregar en Classroom: enlace del repositorio, README y enlace de Figma.
+
+---
+
+### Cómo seguir este archivo
+
+Cada cambio nuevo se añade al final, en una fase nueva, con la fecha, quién lo pidió y qué se hizo. Haz también un commit de git con un mensaje que lo resuma.

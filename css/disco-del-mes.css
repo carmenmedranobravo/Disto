@@ -118,3 +118,12 @@
 .tl .vs{align-self:end}
 /* IA · fase 59: sin naranja pegado tras tocar en móvil */
 @media (hover:none){.tab a:hover{background:var(--ink);color:#fff;transform:none}.dm .go:hover{background:var(--ink);color:#fff}.tab a:active,.dm .go:active{background:var(--acc);color:var(--ink)}}
+
+/* IA · fase 66: flechas de los comentarios, a medio salir del recuadro para no pisar las comillas */
+.qt .qflecha{position:absolute;top:50%;margin-top:-23px;z-index:2;background:var(--paper)}
+.qt .qflecha.qa{left:-23px}.qt .qflecha.qs{right:-23px}
+.qt .qflecha .ri{width:22px;height:22px;fill:var(--ink)}
+.is-mobile .qt .qflecha{width:36px;height:36px;margin-top:-18px}
+.is-mobile .qt .qflecha.qa{left:-20px}.is-mobile .qt .qflecha.qs{right:-20px}
+.qt .q.a{left:44px}.qt .q.b{right:44px}
+.is-mobile .qt .q.a{left:24px}.is-mobile .qt .q.b{right:24px}

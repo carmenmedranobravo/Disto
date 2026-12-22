@@ -12,4 +12,6 @@ Reglas:
 
 Técnica: el lienzo `#lienzo` mide 17 400 × 1080 px y `js/inicio.js` lo escala a la altura de la ventana; la rueda del ratón lo mueve hacia la derecha. Las posiciones van en `style` en línea porque son coordenadas de la composición. El pie (`.dfoot.home`) está al final, en x = 16 780.
 
-Descartado por Carmen (fases 5–8 de `PLAN.md`): filtros de distorsión, desorden al azar, collage apretado alrededor del logo y el wireframe con elementos añadidos en los huecos.
+Distorsión del logo: solo un golpe corto de 1,4 s al volver el blanco (fase 50), nunca permanente.
+
+Descartado por Carmen (fases 5–8 de `PLAN.md`): filtros de distorsión permanentes, desorden al azar, collage apretado alrededor del logo y el wireframe con elementos añadidos en los huecos.

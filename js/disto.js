@@ -73,7 +73,8 @@
     mbtn.setAttribute('aria-expanded', 'true');
     mbtn.lastChild.textContent = 'Cerrar';
     veil.hidden = false;
-    var first = sb.querySelector('.nv');
+    /* IA · repaso final: al abrir el menú el foco va a la página actual, no siempre a «Discos» */
+    var first = sb.querySelector('.nv[aria-current="page"]') || sb.querySelector('.nv');
     if (first) first.focus();
   }
   function closeMenu() {
@@ -116,7 +117,18 @@
   musica.loop = true; musica.volume = 0.35; musica.preload = 'auto';
   var callada = false;
   try { callada = localStorage.drMute === '1'; } catch (e) {}
-  try { var tGuardado = parseFloat(sessionStorage.drMusicaNeoT); if (tGuardado > 0) musica.currentTime = tGuardado; } catch (e) {}
+  /* IA · fase 65: en iPhone se perdía el punto: Safari ignora currentTime antes de tener los metadatos,
+     y además se guardaba un 0 cada segundo mientras la canción esperaba al primer toque.
+     Ahora el punto se aplica al cargar los metadatos (y otra vez justo antes de sonar) y solo se guarda
+     cuando la canción está sonando de verdad. */
+  var tGuardado = 0, puesto = false;
+  try { tGuardado = parseFloat(sessionStorage.drMusicaNeoT) || 0; } catch (e) {}
+  function ponT() {
+    if (puesto || !(tGuardado > 0)) { puesto = true; return; }
+    try { musica.currentTime = tGuardado; puesto = musica.currentTime > 0; } catch (e) {}
+  }
+  musica.addEventListener('loadedmetadata', ponT);
+  if (musica.readyState >= 1) ponT();
   var mu = document.createElement('button');
   mu.className = 'fab'; mu.id = 'mu';
   var fabs = document.getElementById('fabs');
@@ -129,6 +141,7 @@
   }
   function suena() {
     if (callada) return;
+    ponT();
     var pr = musica.play();
     if (pr && pr.then) pr.then(pintaMu, function () { pintaMu(); });
   }
@@ -146,8 +159,13 @@
   });
   musica.addEventListener('play', pintaMu);
   musica.addEventListener('pause', pintaMu);
-  function guardaT() { try { sessionStorage.drMusicaNeoT = String(musica.currentTime || 0); } catch (e) {} }
+  function guardaT() {
+    if (musica.paused || !puesto) return; /* sin sonar todavía: se conserva el punto anterior */
+    try { sessionStorage.drMusicaNeoT = String(musica.currentTime || 0); } catch (e) {}
+  }
   addEventListener('pagehide', guardaT);
+  document.addEventListener('visibilitychange', function () { if (document.hidden) guardaT(); });
+  document.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('a[href]')) guardaT(); }, true);
   setInterval(guardaT, 1000);
   pintaMu();
   suena();

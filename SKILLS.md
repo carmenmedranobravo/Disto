@@ -10,4 +10,5 @@ Las *skills* son instrucciones reutilizables: describen **cómo** se hace cada t
 | [imagenes-y-portadas.md](skills/imagenes-y-portadas.md) | Al añadir carátulas o recortes |
 | [inicio-collage.md](skills/inicio-collage.md) | Al cambiar la composición del inicio |
 | [accesibilidad.md](skills/accesibilidad.md) | Antes de dar por buena cualquier página |
+| [videos-y-audio.md](skills/videos-y-audio.md) | Al añadir un vídeo o cambiar la música |
 | [git-y-documentacion.md](skills/git-y-documentacion.md) | Al terminar cada cambio |

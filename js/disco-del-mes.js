@@ -18,6 +18,9 @@
     [].forEach.call(qd.children,function(b,j){b.classList.toggle('on',j===i)})}
   function auto(){clearInterval(t);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)t=setInterval(function(){show((i+1)%C.length)},6500)}
   qd.onclick=function(e){var b=e.target.closest('button');if(!b)return;show([].indexOf.call(qd.children,b));auto()};
+  /* IA · fase 66: flechas anterior / siguiente; dan la vuelta y reinician la espera */
+  document.getElementById('qprev').onclick=function(){show((i-1+C.length)%C.length);auto()};
+  document.getElementById('qnext').onclick=function(){show((i+1)%C.length);auto()};
   show(0);auto();
   document.querySelectorAll('a[href="#"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault()})});
 })();
